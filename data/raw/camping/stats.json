@@ -1,0 +1,187 @@
+{
+  "slug": "camping",
+  "topic": "露营",
+  "generatedAt": "2026-11-20T05:41:50.418Z",
+  "years": [
+    {
+      "year": 2020,
+      "recalled": 11,
+      "deduped": 7,
+      "filtered": 5
+    },
+    {
+      "year": 2021,
+      "recalled": 45,
+      "deduped": 25,
+      "filtered": 23
+    },
+    {
+      "year": 2022,
+      "recalled": 64,
+      "deduped": 44,
+      "filtered": 41
+    },
+    {
+      "year": 2023,
+      "recalled": 31,
+      "deduped": 19,
+      "filtered": 18
+    },
+    {
+      "year": 2024,
+      "recalled": 25,
+      "deduped": 13,
+      "filtered": 11
+    },
+    {
+      "year": 2025,
+      "recalled": 14,
+      "deduped": 10,
+      "filtered": 8
+    },
+    {
+      "year": 2026,
+      "recalled": 17,
+      "deduped": 12,
+      "filtered": 12
+    }
+  ],
+  "queries": [
+    {
+      "year": 2020,
+      "variant": "露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "精致露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "户外露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "精致露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "户外露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "精致露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "户外露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "精致露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "户外露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "精致露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "户外露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "精致露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "户外露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "精致露营",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "户外露营",
+      "status": "fetched",
+      "recalled": 10
+    }
+  ],
+  "totals": {
+    "queries": 21,
+    "cached": 0,
+    "failed": 0,
+    "recalled": 207,
+    "deduped": 130,
+    "filtered": 118,
+    "outOfRange": 3,
+    "noDate": 0
+  }
+}

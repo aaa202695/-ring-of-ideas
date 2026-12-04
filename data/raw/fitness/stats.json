@@ -1,0 +1,283 @@
+{
+  "slug": "fitness",
+  "topic": "健身",
+  "generatedAt": "2026-11-20T05:43:11.078Z",
+  "years": [
+    {
+      "year": 2016,
+      "recalled": 3,
+      "deduped": 2,
+      "filtered": 2
+    },
+    {
+      "year": 2017,
+      "recalled": 27,
+      "deduped": 14,
+      "filtered": 11
+    },
+    {
+      "year": 2018,
+      "recalled": 28,
+      "deduped": 18,
+      "filtered": 14
+    },
+    {
+      "year": 2019,
+      "recalled": 29,
+      "deduped": 24,
+      "filtered": 22
+    },
+    {
+      "year": 2020,
+      "recalled": 19,
+      "deduped": 18,
+      "filtered": 14
+    },
+    {
+      "year": 2021,
+      "recalled": 33,
+      "deduped": 26,
+      "filtered": 21
+    },
+    {
+      "year": 2022,
+      "recalled": 26,
+      "deduped": 18,
+      "filtered": 15
+    },
+    {
+      "year": 2023,
+      "recalled": 29,
+      "deduped": 17,
+      "filtered": 15
+    },
+    {
+      "year": 2024,
+      "recalled": 27,
+      "deduped": 22,
+      "filtered": 19
+    },
+    {
+      "year": 2025,
+      "recalled": 56,
+      "deduped": 47,
+      "filtered": 42
+    },
+    {
+      "year": 2026,
+      "recalled": 53,
+      "deduped": 43,
+      "filtered": 30
+    }
+  ],
+  "queries": [
+    {
+      "year": 2016,
+      "variant": "健身",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2016,
+      "variant": "撸铁",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2016,
+      "variant": "增肌减脂",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2017,
+      "variant": "健身",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2017,
+      "variant": "撸铁",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2017,
+      "variant": "增肌减脂",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2018,
+      "variant": "健身",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2018,
+      "variant": "撸铁",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2018,
+      "variant": "增肌减脂",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2019,
+      "variant": "健身",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2019,
+      "variant": "撸铁",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2019,
+      "variant": "增肌减脂",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "健身",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "撸铁",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "增肌减脂",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "健身",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "撸铁",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "增肌减脂",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "健身",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "撸铁",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "增肌减脂",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "健身",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "撸铁",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "增肌减脂",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "健身",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "撸铁",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "增肌减脂",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "健身",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "撸铁",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "增肌减脂",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "健身",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "撸铁",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "增肌减脂",
+      "status": "fetched",
+      "recalled": 10
+    }
+  ],
+  "totals": {
+    "queries": 33,
+    "cached": 0,
+    "failed": 0,
+    "recalled": 330,
+    "deduped": 249,
+    "filtered": 205,
+    "outOfRange": 0,
+    "noDate": 0
+  }
+}

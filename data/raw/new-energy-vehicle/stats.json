@@ -1,0 +1,235 @@
+{
+  "slug": "new-energy-vehicle",
+  "topic": "新能源车",
+  "generatedAt": "2026-11-20T05:42:17.752Z",
+  "years": [
+    {
+      "year": 2018,
+      "recalled": 17,
+      "deduped": 11,
+      "filtered": 8
+    },
+    {
+      "year": 2019,
+      "recalled": 23,
+      "deduped": 14,
+      "filtered": 12
+    },
+    {
+      "year": 2020,
+      "recalled": 35,
+      "deduped": 24,
+      "filtered": 21
+    },
+    {
+      "year": 2021,
+      "recalled": 32,
+      "deduped": 21,
+      "filtered": 20
+    },
+    {
+      "year": 2022,
+      "recalled": 36,
+      "deduped": 24,
+      "filtered": 23
+    },
+    {
+      "year": 2023,
+      "recalled": 29,
+      "deduped": 16,
+      "filtered": 16
+    },
+    {
+      "year": 2024,
+      "recalled": 33,
+      "deduped": 24,
+      "filtered": 23
+    },
+    {
+      "year": 2025,
+      "recalled": 10,
+      "deduped": 9,
+      "filtered": 5
+    },
+    {
+      "year": 2026,
+      "recalled": 50,
+      "deduped": 33,
+      "filtered": 23
+    }
+  ],
+  "queries": [
+    {
+      "year": 2018,
+      "variant": "新能源车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2018,
+      "variant": "新能源汽车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2018,
+      "variant": "电动车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2019,
+      "variant": "新能源车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2019,
+      "variant": "新能源汽车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2019,
+      "variant": "电动车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "新能源车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "新能源汽车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "电动车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "新能源车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "新能源汽车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "电动车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "新能源车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "新能源汽车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "电动车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "新能源车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "新能源汽车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "电动车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "新能源车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "新能源汽车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "电动车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "新能源车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "新能源汽车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "电动车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "新能源车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "新能源汽车",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "电动车",
+      "status": "fetched",
+      "recalled": 10
+    }
+  ],
+  "totals": {
+    "queries": 27,
+    "cached": 0,
+    "failed": 0,
+    "recalled": 265,
+    "deduped": 176,
+    "filtered": 151,
+    "outOfRange": 5,
+    "noDate": 0
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "slug": "civil-service",
+  "topic": "考公",
+  "generatedAt": "2026-11-20T05:40:38.125Z",
+  "years": [
+    {
+      "year": 2016,
+      "recalled": 31,
+      "deduped": 20,
+      "filtered": 20
+    },
+    {
+      "year": 2017,
+      "recalled": 41,
+      "deduped": 22,
+      "filtered": 21
+    },
+    {
+      "year": 2018,
+      "recalled": 38,
+      "deduped": 25,
+      "filtered": 25
+    },
+    {
+      "year": 2019,
+      "recalled": 36,
+      "deduped": 23,
+      "filtered": 21
+    },
+    {
+      "year": 2020,
+      "recalled": 58,
+      "deduped": 36,
+      "filtered": 36
+    },
+    {
+      "year": 2021,
+      "recalled": 57,
+      "deduped": 30,
+      "filtered": 30
+    },
+    {
+      "year": 2022,
+      "recalled": 49,
+      "deduped": 36,
+      "filtered": 36
+    },
+    {
+      "year": 2023,
+      "recalled": 51,
+      "deduped": 27,
+      "filtered": 26
+    },
+    {
+      "year": 2024,
+      "recalled": 29,
+      "deduped": 21,
+      "filtered": 21
+    },
+    {
+      "year": 2025,
+      "recalled": 39,
+      "deduped": 22,
+      "filtered": 21
+    },
+    {
+      "year": 2026,
+      "recalled": 10,
+      "deduped": 9,
+      "filtered": 9
+    }
+  ],
+  "queries": [
+    {
+      "year": 2016,
+      "variant": "考公",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2016,
+      "variant": "国考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2016,
+      "variant": "省考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2016,
+      "variant": "公务员考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2017,
+      "variant": "考公",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2017,
+      "variant": "国考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2017,
+      "variant": "省考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2017,
+      "variant": "公务员考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2018,
+      "variant": "考公",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2018,
+      "variant": "国考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2018,
+      "variant": "省考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2018,
+      "variant": "公务员考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2019,
+      "variant": "考公",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2019,
+      "variant": "国考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2019,
+      "variant": "省考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2019,
+      "variant": "公务员考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "考公",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "国考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "省考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "公务员考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "考公",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "国考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "省考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "公务员考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "考公",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "国考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "省考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "公务员考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "考公",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "国考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "省考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "公务员考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "考公",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "国考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "省考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "公务员考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "考公",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "国考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "省考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "公务员考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "考公",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "国考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "省考",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "公务员考试",
+      "status": "fetched",
+      "recalled": 10
+    }
+  ],
+  "totals": {
+    "queries": 44,
+    "cached": 0,
+    "failed": 0,
+    "recalled": 439,
+    "deduped": 271,
+    "filtered": 266,
+    "outOfRange": 1,
+    "noDate": 0
+  }
+}

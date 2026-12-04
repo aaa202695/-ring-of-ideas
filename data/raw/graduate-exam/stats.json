@@ -1,0 +1,283 @@
+{
+  "slug": "graduate-exam",
+  "topic": "考研",
+  "generatedAt": "2026-11-20T05:41:11.352Z",
+  "years": [
+    {
+      "year": 2016,
+      "recalled": 31,
+      "deduped": 20,
+      "filtered": 16
+    },
+    {
+      "year": 2017,
+      "recalled": 32,
+      "deduped": 23,
+      "filtered": 20
+    },
+    {
+      "year": 2018,
+      "recalled": 32,
+      "deduped": 23,
+      "filtered": 22
+    },
+    {
+      "year": 2019,
+      "recalled": 29,
+      "deduped": 24,
+      "filtered": 22
+    },
+    {
+      "year": 2020,
+      "recalled": 41,
+      "deduped": 33,
+      "filtered": 29
+    },
+    {
+      "year": 2021,
+      "recalled": 47,
+      "deduped": 34,
+      "filtered": 33
+    },
+    {
+      "year": 2022,
+      "recalled": 35,
+      "deduped": 27,
+      "filtered": 25
+    },
+    {
+      "year": 2023,
+      "recalled": 32,
+      "deduped": 28,
+      "filtered": 17
+    },
+    {
+      "year": 2024,
+      "recalled": 19,
+      "deduped": 17,
+      "filtered": 14
+    },
+    {
+      "year": 2025,
+      "recalled": 21,
+      "deduped": 19,
+      "filtered": 14
+    },
+    {
+      "year": 2026,
+      "recalled": 9,
+      "deduped": 5,
+      "filtered": 3
+    }
+  ],
+  "queries": [
+    {
+      "year": 2016,
+      "variant": "考研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2016,
+      "variant": "读研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2016,
+      "variant": "研究生考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2017,
+      "variant": "考研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2017,
+      "variant": "读研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2017,
+      "variant": "研究生考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2018,
+      "variant": "考研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2018,
+      "variant": "读研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2018,
+      "variant": "研究生考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2019,
+      "variant": "考研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2019,
+      "variant": "读研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2019,
+      "variant": "研究生考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "考研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "读研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "研究生考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "考研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "读研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "研究生考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "考研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "读研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "研究生考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "考研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "读研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "研究生考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "考研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "读研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "研究生考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "考研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "读研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "研究生考试",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "考研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "读研",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "研究生考试",
+      "status": "fetched",
+      "recalled": 10
+    }
+  ],
+  "totals": {
+    "queries": 33,
+    "cached": 0,
+    "failed": 0,
+    "recalled": 328,
+    "deduped": 253,
+    "filtered": 215,
+    "outOfRange": 2,
+    "noDate": 0
+  }
+}

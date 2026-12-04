@@ -1,0 +1,18 @@
+{
+  "year": 2022,
+  "items": [
+    {
+      "itemId": "zhihu:-992937321542977098",
+      "contentId": "-992937321542977098",
+      "title": "GitHub原生AI代码生成工具Copilot,官方支持Visual Studio 2022",
+      "url": "https://zhuanlan.zhihu.com/p/491451017?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "author": "机器之心",
+      "votes": 22,
+      "comments": 8,
+      "createdAt": "2022-04-01",
+      "contentType": "Article",
+      "authority": 4,
+      "excerpt": "人工智能程序员 GitHub Copilot，在 Visual Studio 2022 中推出，不过用户必须在主页注册报名，才有机会访问试用。 机器之心报道，编辑：陈萍、杜伟。 现在，微软、OpenAI、GitHub 三家联合打造的 AI 编程辅助工具 GitHub Copilot 可用于 Visual Studio 2022 了。 去年 6 月 AI 代码补全工具 GitHub Copilot上"
+    }
+  ]
+}

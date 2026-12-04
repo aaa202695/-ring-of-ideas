@@ -1,0 +1,169 @@
+{
+  "slug": "ai-coding",
+  "topic": "AI 编程",
+  "generatedAt": "2026-11-20T05:42:37.822Z",
+  "years": [
+    {
+      "year": 2022,
+      "recalled": 7,
+      "deduped": 4,
+      "filtered": 1
+    },
+    {
+      "year": 2023,
+      "recalled": 17,
+      "deduped": 16,
+      "filtered": 13
+    },
+    {
+      "year": 2024,
+      "recalled": 27,
+      "deduped": 21,
+      "filtered": 15
+    },
+    {
+      "year": 2025,
+      "recalled": 55,
+      "deduped": 43,
+      "filtered": 37
+    },
+    {
+      "year": 2026,
+      "recalled": 94,
+      "deduped": 71,
+      "filtered": 56
+    }
+  ],
+  "queries": [
+    {
+      "year": 2022,
+      "variant": "AI 编程",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "AI 写代码",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "Copilot",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "Cursor",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "AI 编程",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "AI 写代码",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "Copilot",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "Cursor",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "AI 编程",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "AI 写代码",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "Copilot",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "Cursor",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "AI 编程",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "AI 写代码",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "Copilot",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "Cursor",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "AI 编程",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "AI 写代码",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "Copilot",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "Cursor",
+      "status": "fetched",
+      "recalled": 10
+    }
+  ],
+  "totals": {
+    "queries": 20,
+    "cached": 0,
+    "failed": 0,
+    "recalled": 200,
+    "deduped": 155,
+    "filtered": 122,
+    "outOfRange": 0,
+    "noDate": 0
+  }
+}

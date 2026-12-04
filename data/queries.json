@@ -1,0 +1,52 @@
+{
+  "topics": [
+    {
+      "slug": "remote-work",
+      "topic": "远程办公",
+      "range": [2019, 2026],
+      "variants": ["远程办公", "居家办公", "线上办公", "在家办公"]
+    },
+    {
+      "slug": "civil-service",
+      "topic": "考公",
+      "range": [2016, 2026],
+      "variants": ["考公", "国考", "省考", "公务员考试"]
+    },
+    {
+      "slug": "graduate-exam",
+      "topic": "考研",
+      "range": [2016, 2026],
+      "variants": ["考研", "读研", "研究生考试"]
+    },
+    {
+      "slug": "prepared-dish",
+      "topic": "预制菜",
+      "range": [2021, 2026],
+      "variants": ["预制菜", "半成品菜", "料理包"]
+    },
+    {
+      "slug": "camping",
+      "topic": "露营",
+      "range": [2020, 2026],
+      "variants": ["露营", "精致露营", "户外露营"]
+    },
+    {
+      "slug": "new-energy-vehicle",
+      "topic": "新能源车",
+      "range": [2018, 2026],
+      "variants": ["新能源车", "新能源汽车", "电动车"]
+    },
+    {
+      "slug": "ai-coding",
+      "topic": "AI 编程",
+      "range": [2022, 2026],
+      "variants": ["AI 编程", "AI 写代码", "Copilot", "Cursor"]
+    },
+    {
+      "slug": "fitness",
+      "topic": "健身",
+      "range": [2016, 2026],
+      "variants": ["健身", "撸铁", "增肌减脂"]
+    }
+  ]
+}

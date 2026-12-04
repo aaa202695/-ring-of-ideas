@@ -1,0 +1,163 @@
+{
+  "slug": "prepared-dish",
+  "topic": "预制菜",
+  "generatedAt": "2026-11-20T05:41:29.368Z",
+  "years": [
+    {
+      "year": 2021,
+      "recalled": 24,
+      "deduped": 20,
+      "filtered": 18
+    },
+    {
+      "year": 2022,
+      "recalled": 35,
+      "deduped": 32,
+      "filtered": 29
+    },
+    {
+      "year": 2023,
+      "recalled": 33,
+      "deduped": 24,
+      "filtered": 24
+    },
+    {
+      "year": 2024,
+      "recalled": 23,
+      "deduped": 21,
+      "filtered": 18
+    },
+    {
+      "year": 2025,
+      "recalled": 20,
+      "deduped": 14,
+      "filtered": 13
+    },
+    {
+      "year": 2026,
+      "recalled": 44,
+      "deduped": 41,
+      "filtered": 30
+    }
+  ],
+  "queries": [
+    {
+      "year": 2021,
+      "variant": "预制菜",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "半成品菜",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "料理包",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "预制菜",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "半成品菜",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "料理包",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "预制菜",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "半成品菜",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "料理包",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "预制菜",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "半成品菜",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "料理包",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "预制菜",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "半成品菜",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "料理包",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "预制菜",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "半成品菜",
+      "status": "fetched",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "料理包",
+      "status": "fetched",
+      "recalled": 10
+    }
+  ],
+  "totals": {
+    "queries": 18,
+    "cached": 0,
+    "failed": 0,
+    "recalled": 179,
+    "deduped": 152,
+    "filtered": 132,
+    "outOfRange": 1,
+    "noDate": 0
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "slug": "remote-work",
+  "topic": "远程办公",
+  "generatedAt": "2026-11-20T05:39:54.367Z",
+  "years": [
+    {
+      "year": 2019,
+      "recalled": 7,
+      "deduped": 2,
+      "filtered": 1
+    },
+    {
+      "year": 2020,
+      "recalled": 60,
+      "deduped": 41,
+      "filtered": 33
+    },
+    {
+      "year": 2021,
+      "recalled": 26,
+      "deduped": 18,
+      "filtered": 12
+    },
+    {
+      "year": 2022,
+      "recalled": 55,
+      "deduped": 38,
+      "filtered": 34
+    },
+    {
+      "year": 2023,
+      "recalled": 33,
+      "deduped": 25,
+      "filtered": 20
+    },
+    {
+      "year": 2024,
+      "recalled": 39,
+      "deduped": 21,
+      "filtered": 11
+    },
+    {
+      "year": 2025,
+      "recalled": 49,
+      "deduped": 31,
+      "filtered": 14
+    },
+    {
+      "year": 2026,
+      "recalled": 51,
+      "deduped": 36,
+      "filtered": 26
+    }
+  ],
+  "queries": [
+    {
+      "year": 2019,
+      "variant": "远程办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2019,
+      "variant": "居家办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2019,
+      "variant": "线上办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2019,
+      "variant": "在家办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "远程办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "居家办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "线上办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2020,
+      "variant": "在家办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "远程办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "居家办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "线上办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2021,
+      "variant": "在家办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "远程办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "居家办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "线上办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2022,
+      "variant": "在家办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "远程办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "居家办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "线上办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2023,
+      "variant": "在家办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "远程办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "居家办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "线上办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2024,
+      "variant": "在家办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "远程办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "居家办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "线上办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2025,
+      "variant": "在家办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "远程办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "居家办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "线上办公",
+      "status": "cache",
+      "recalled": 10
+    },
+    {
+      "year": 2026,
+      "variant": "在家办公",
+      "status": "cache",
+      "recalled": 10
+    }
+  ],
+  "totals": {
+    "queries": 32,
+    "cached": 32,
+    "failed": 0,
+    "recalled": 320,
+    "deduped": 212,
+    "filtered": 151,
+    "outOfRange": 0,
+    "noDate": 0
+  }
+}

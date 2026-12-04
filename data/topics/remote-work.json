@@ -1,0 +1,758 @@
+{
+  "slug": "remote-work",
+  "topic": "远程办公",
+  "range": [2019, 2026],
+  "summary": "远程办公从少数人的自由想象，变成全民应急、公司制度，最终被 AI 改写成团队规模问题。",
+  "themePalette": {
+    "尝鲜与自由": "#2F6F6B",
+    "被迫远程": "#8A6D3B",
+    "工具与协作": "#5B6C8F",
+    "混合与回归": "#9C4A4A",
+    "团队与AI": "#6E7F4E"
+  },
+  "layers": [
+    {
+      "year": 2019,
+      "sampleCount": 8,
+      "themes": [
+        {
+          "label": "尝鲜与自由",
+          "share": 0.5,
+          "summary": "数字游民与自由职业者视角，远程被视为一种生活方式选择。",
+          "itemIds": ["mock:rw-2019-c1", "mock:rw-2019-q2"]
+        },
+        {
+          "label": "工具与协作",
+          "share": 0.3,
+          "summary": "远程协作工具被当作新鲜事物，讨论停留在能不能用。",
+          "itemIds": ["mock:rw-2019-q3", "mock:rw-2019-c3"]
+        },
+        {
+          "label": "混合与回归",
+          "share": 0.2,
+          "summary": "少数公司试行弹性安排，争议集中在信任与考勤。",
+          "itemIds": ["mock:rw-2019-c2", "mock:rw-2019-q1"]
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "数字游民",
+          "why": "本语料集中首次出现，指向自由职业者的远程生活。",
+          "itemIds": ["mock:rw-2019-c1", "mock:rw-2019-q2"]
+        },
+        {
+          "term": "远程协作",
+          "why": "作为独立名词出现，此前多混用线上沟通的说法。",
+          "itemIds": ["mock:rw-2019-q3", "mock:rw-2019-c1"]
+        }
+      ],
+      "fadedTerms": [
+        {
+          "term": "SOHO一族",
+          "why": "上一代称呼，本语料本年未再出现。",
+          "itemIds": []
+        }
+      ],
+      "turningPoint": null,
+      "questions": [
+        {
+          "title": "现在的远程工作条件真的成熟了吗？",
+          "url": "https://example.com/zhihu/mock/remote-work/2019/q1",
+          "votes": 46,
+          "itemId": "mock:rw-2019-q1"
+        },
+        {
+          "title": "数字游民的生活方式可持续吗？",
+          "url": "https://example.com/zhihu/mock/remote-work/2019/q2",
+          "votes": 38,
+          "itemId": "mock:rw-2019-q2"
+        },
+        {
+          "title": "远程协作工具有没有必要全用一遍？",
+          "url": "https://example.com/zhihu/mock/remote-work/2019/q3",
+          "votes": 22,
+          "itemId": "mock:rw-2019-q3"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "[示例] 数字游民的生活不只是自由，还要自己安排收入和节奏，远程协作能力是前提。",
+          "author": "示例作者",
+          "votes": 52,
+          "date": "2019-03-14",
+          "url": "https://example.com/zhihu/mock/remote-work/2019/c1",
+          "itemId": "mock:rw-2019-c1"
+        },
+        {
+          "text": "[示例] 远程办公省下的通勤时间，常常被模糊的工作边界吃掉。",
+          "author": "示例作者",
+          "votes": 41,
+          "date": "2019-06-02",
+          "url": "https://example.com/zhihu/mock/remote-work/2019/c2",
+          "itemId": "mock:rw-2019-c2"
+        },
+        {
+          "text": "[示例] 对多数团队来说，远程还是很远的事，先用好协作文档再说。",
+          "author": "示例作者",
+          "votes": 33,
+          "date": "2019-11-20",
+          "url": "https://example.com/zhihu/mock/remote-work/2019/c3",
+          "itemId": "mock:rw-2019-c3"
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "sampleCount": 21,
+      "themes": [
+        {
+          "label": "被迫远程",
+          "share": 0.55,
+          "summary": "疫情之下仓促全员远程，讨论集中在如何维持运转。",
+          "itemIds": ["mock:rw-2020-q1", "mock:rw-2020-c1"]
+        },
+        {
+          "label": "工具与协作",
+          "share": 0.25,
+          "summary": "视频会议与文档协作成为刚需，工具使用集中爆发。",
+          "itemIds": ["mock:rw-2020-q2", "mock:rw-2020-c2"]
+        },
+        {
+          "label": "混合与回归",
+          "share": 0.2,
+          "summary": "何时能回办公室、远程能否长期持续成为争论点。",
+          "itemIds": ["mock:rw-2020-q3", "mock:rw-2020-c3"]
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "居家办公",
+          "why": "疫情语汇，本年在语料中首次大量出现。",
+          "itemIds": ["mock:rw-2020-q1", "mock:rw-2020-c1"]
+        },
+        {
+          "term": "云办公",
+          "why": "厂商与用户共同造出的新说法。",
+          "itemIds": ["mock:rw-2020-q2", "mock:rw-2020-c2"]
+        }
+      ],
+      "fadedTerms": [
+        {
+          "term": "数字游民",
+          "why": "浪漫叙事让位于应急讨论，本年语料几乎缺席。",
+          "itemIds": []
+        }
+      ],
+      "turningPoint": null,
+      "questions": [
+        {
+          "title": "居家办公期间如何保持效率？",
+          "url": "https://example.com/zhihu/mock/remote-work/2020/q1",
+          "votes": 87,
+          "itemId": "mock:rw-2020-q1"
+        },
+        {
+          "title": "云办公会成为常态吗？",
+          "url": "https://example.com/zhihu/mock/remote-work/2020/q2",
+          "votes": 64,
+          "itemId": "mock:rw-2020-q2"
+        },
+        {
+          "title": "全员远程之后，团队信任会出问题吗？",
+          "url": "https://example.com/zhihu/mock/remote-work/2020/q3",
+          "votes": 57,
+          "itemId": "mock:rw-2020-q3"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "[示例] 居家办公最大的敌人不是工具，是随时被打断的家庭空间。",
+          "author": "示例作者",
+          "votes": 91,
+          "date": "2020-02-10",
+          "url": "https://example.com/zhihu/mock/remote-work/2020/c1",
+          "itemId": "mock:rw-2020-c1"
+        },
+        {
+          "text": "[示例] 云办公把会议室搬进了浏览器，但议程和边界没人重新设计。",
+          "author": "示例作者",
+          "votes": 76,
+          "date": "2020-04-22",
+          "url": "https://example.com/zhihu/mock/remote-work/2020/c2",
+          "itemId": "mock:rw-2020-c2"
+        },
+        {
+          "text": "[示例] 等疫情过去，我们可能再也回不到全员坐班的日常了。",
+          "author": "示例作者",
+          "votes": 68,
+          "date": "2020-09-03",
+          "url": "https://example.com/zhihu/mock/remote-work/2020/c3",
+          "itemId": "mock:rw-2020-c3"
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "sampleCount": 17,
+      "themes": [
+        {
+          "label": "被迫远程",
+          "share": 0.4,
+          "summary": "远程从应急转为日常，疲倦感开始显现。",
+          "itemIds": ["mock:rw-2021-q3", "mock:rw-2021-c3"]
+        },
+        {
+          "label": "工具与协作",
+          "share": 0.35,
+          "summary": "异步协作与文档文化进入讨论中心。",
+          "itemIds": ["mock:rw-2021-q2", "mock:rw-2021-c2"]
+        },
+        {
+          "label": "混合与回归",
+          "share": 0.25,
+          "summary": "企业开始试点混合办公，回归与远程并存。",
+          "itemIds": ["mock:rw-2021-q1", "mock:rw-2021-c1"]
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "混合办公",
+          "why": "首次成规模出现，指远程与坐班按周切换。",
+          "itemIds": ["mock:rw-2021-q1", "mock:rw-2021-c1"]
+        },
+        {
+          "term": "异步协作",
+          "why": "进入讨论中心，强调把开会时间还给文档。",
+          "itemIds": ["mock:rw-2021-q2", "mock:rw-2021-c2"]
+        }
+      ],
+      "fadedTerms": [
+        {
+          "term": "云办公",
+          "why": "说法让位于居家办公与远程办公，本年不再单用。",
+          "itemIds": []
+        }
+      ],
+      "turningPoint": null,
+      "questions": [
+        {
+          "title": "混合办公会不会两头不讨好？",
+          "url": "https://example.com/zhihu/mock/remote-work/2021/q1",
+          "votes": 73,
+          "itemId": "mock:rw-2021-q1"
+        },
+        {
+          "title": "异步协作适合所有团队吗？",
+          "url": "https://example.com/zhihu/mock/remote-work/2021/q2",
+          "votes": 61,
+          "itemId": "mock:rw-2021-q2"
+        },
+        {
+          "title": "远程一年后，大家还愿意回办公室吗？",
+          "url": "https://example.com/zhihu/mock/remote-work/2021/q3",
+          "votes": 80,
+          "itemId": "mock:rw-2021-q3"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "[示例] 混合办公听起来是折中，实际是在考验每一家公司的管理能力。",
+          "author": "示例作者",
+          "votes": 95,
+          "date": "2021-05-18",
+          "url": "https://example.com/zhihu/mock/remote-work/2021/c1",
+          "itemId": "mock:rw-2021-c1"
+        },
+        {
+          "text": "[示例] 异步协作不是不回消息，而是把开会的时间还给写文档。",
+          "author": "示例作者",
+          "votes": 88,
+          "date": "2021-08-09",
+          "url": "https://example.com/zhihu/mock/remote-work/2021/c2",
+          "itemId": "mock:rw-2021-c2"
+        },
+        {
+          "text": "[示例] 远程一年后，我对办公室的记忆只剩下会议室的白板。",
+          "author": "示例作者",
+          "votes": 72,
+          "date": "2021-12-01",
+          "url": "https://example.com/zhihu/mock/remote-work/2021/c3",
+          "itemId": "mock:rw-2021-c3"
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "sampleCount": 12,
+      "themes": [
+        {
+          "label": "工具与协作",
+          "share": 0.45,
+          "summary": "讨论从能不能远程，转向工具如何沉淀为流程。",
+          "itemIds": ["mock:rw-2022-c1", "mock:rw-2022-c3"]
+        },
+        {
+          "label": "被迫远程",
+          "share": 0.3,
+          "summary": "长期远程带来的会议疲劳与边界问题集中出现。",
+          "itemIds": ["mock:rw-2022-q2", "mock:rw-2022-c2"]
+        },
+        {
+          "label": "混合与回归",
+          "share": 0.25,
+          "summary": "回归办公室的声音第一次成规模出现。",
+          "itemIds": ["mock:rw-2022-q3"]
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "远程优先",
+          "why": "新提法：先假设每个人不在同一间屋子里。",
+          "itemIds": ["mock:rw-2022-q1", "mock:rw-2022-c1"]
+        },
+        {
+          "term": "会议疲劳",
+          "why": "描述长期视频会议的倦怠感，本年语料首次出现。",
+          "itemIds": ["mock:rw-2022-q2", "mock:rw-2022-c2"]
+        }
+      ],
+      "fadedTerms": [
+        {
+          "term": "线上办公",
+          "why": "被居家办公与远程办公统一，本年语料不再单用。",
+          "itemIds": []
+        }
+      ],
+      "turningPoint": null,
+      "questions": [
+        {
+          "title": "远程优先的公司，面试流程该怎么设计？",
+          "url": "https://example.com/zhihu/mock/remote-work/2022/q1",
+          "votes": 58,
+          "itemId": "mock:rw-2022-q1"
+        },
+        {
+          "title": "会议疲劳是远程办公造成的吗？",
+          "url": "https://example.com/zhihu/mock/remote-work/2022/q2",
+          "votes": 66,
+          "itemId": "mock:rw-2022-q2"
+        },
+        {
+          "title": "为什么越来越多公司开始要求回归办公室？",
+          "url": "https://example.com/zhihu/mock/remote-work/2022/q3",
+          "votes": 79,
+          "itemId": "mock:rw-2022-q3"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "[示例] 远程优先不是把办公室关掉，而是先假设每个人不在同一间屋子里。",
+          "author": "示例作者",
+          "votes": 84,
+          "date": "2022-03-02",
+          "url": "https://example.com/zhihu/mock/remote-work/2022/c1",
+          "itemId": "mock:rw-2022-c1"
+        },
+        {
+          "text": "[示例] 会议疲劳的根源不是视频软件，是没人敢取消的例会。",
+          "author": "示例作者",
+          "votes": 91,
+          "date": "2022-06-15",
+          "url": "https://example.com/zhihu/mock/remote-work/2022/c2",
+          "itemId": "mock:rw-2022-c2"
+        },
+        {
+          "text": "[示例] 公司要求回办公室，往往发生在工具化完成之后，而不是之前。",
+          "author": "示例作者",
+          "votes": 63,
+          "date": "2022-10-27",
+          "url": "https://example.com/zhihu/mock/remote-work/2022/c3",
+          "itemId": "mock:rw-2022-c3"
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "sampleCount": 15,
+      "themes": [
+        {
+          "label": "混合与回归",
+          "share": 0.45,
+          "summary": "混合制落地为具体制度，回办公室令同时出现。",
+          "itemIds": ["mock:rw-2023-q1", "mock:rw-2023-c1", "mock:rw-2023-c2"]
+        },
+        {
+          "label": "被迫远程",
+          "share": 0.3,
+          "summary": "远程倦怠与职场安全感成为新焦虑。",
+          "itemIds": ["mock:rw-2023-q3"]
+        },
+        {
+          "label": "工具与协作",
+          "share": 0.25,
+          "summary": "讨论从工具选择转向默契：工具齐了，协作感反而变薄。",
+          "itemIds": ["mock:rw-2023-c3"]
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "混合制",
+          "why": "由混合办公收缩出的制度名词，本年讨论具体天数。",
+          "itemIds": ["mock:rw-2023-q1", "mock:rw-2023-c1"]
+        },
+        {
+          "term": "回办公室令",
+          "why": "公司层面的强制命令，本年语料首次出现。",
+          "itemIds": ["mock:rw-2023-q2", "mock:rw-2023-c2"]
+        }
+      ],
+      "fadedTerms": [
+        {
+          "term": "远程优先",
+          "why": "口号退潮，讨论转向具体制度设计。",
+          "itemIds": []
+        }
+      ],
+      "turningPoint": null,
+      "questions": [
+        {
+          "title": "混合制每周几天最合理？",
+          "url": "https://example.com/zhihu/mock/remote-work/2023/q1",
+          "votes": 62,
+          "itemId": "mock:rw-2023-q1"
+        },
+        {
+          "title": "回办公室令出台后，员工还能协商吗？",
+          "url": "https://example.com/zhihu/mock/remote-work/2023/q2",
+          "votes": 74,
+          "itemId": "mock:rw-2023-q2"
+        },
+        {
+          "title": "远程倦怠期该怎么度过？",
+          "url": "https://example.com/zhihu/mock/remote-work/2023/q3",
+          "votes": 49,
+          "itemId": "mock:rw-2023-q3"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "[示例] 混合制的关键不是天数，而是团队能否约好同一批核心时段。",
+          "author": "示例作者",
+          "votes": 81,
+          "date": "2023-02-20",
+          "url": "https://example.com/zhihu/mock/remote-work/2023/c1",
+          "itemId": "mock:rw-2023-c1"
+        },
+        {
+          "text": "[示例] 回办公室令最先改变的，是招聘时写在明面上的工作方式。",
+          "author": "示例作者",
+          "votes": 77,
+          "date": "2023-07-11",
+          "url": "https://example.com/zhihu/mock/remote-work/2023/c2",
+          "itemId": "mock:rw-2023-c2"
+        },
+        {
+          "text": "[示例] 远程三年之后，工具用得越来越顺，团队之间的默契却越来越薄。",
+          "author": "示例作者",
+          "votes": 69,
+          "date": "2023-11-05",
+          "url": "https://example.com/zhihu/mock/remote-work/2023/c3",
+          "itemId": "mock:rw-2023-c3"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "sampleCount": 19,
+      "themes": [
+        {
+          "label": "混合与回归",
+          "share": 0.4,
+          "summary": "混合与回归的矛盾公开化，制度摩擦成为主叙事。",
+          "itemIds": ["mock:rw-2024-q1", "mock:rw-2024-c1"]
+        },
+        {
+          "label": "团队与AI",
+          "share": 0.35,
+          "summary": "AI 进入工作流，工具议题让位于人机分工。",
+          "itemIds": ["mock:rw-2024-q2", "mock:rw-2024-c2"]
+        },
+        {
+          "label": "工具与协作",
+          "share": 0.25,
+          "summary": "工具讨论降温，注意力被效率与监督的立场之争吸走。",
+          "itemIds": ["mock:rw-2024-c3"]
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "回归办公室",
+          "why": "从回办公室令单用为名词，指制度性迁移。",
+          "itemIds": ["mock:rw-2024-q1", "mock:rw-2024-c1"]
+        },
+        {
+          "term": "AI 助手",
+          "why": "首次与本话题强绑定，进入协作流程讨论。",
+          "itemIds": ["mock:rw-2024-q2", "mock:rw-2024-c2"]
+        }
+      ],
+      "fadedTerms": [
+        {
+          "term": "异步协作",
+          "why": "讨论被立场之争与 AI 吸走，本年语料接近缺席。",
+          "itemIds": []
+        }
+      ],
+      "turningPoint": {
+        "title": "共识断裂：效率承诺与回归办公室",
+        "description": "同一批人开始用效率同时论证相反的制度：远程让少数人高效，回归让多数人安心。",
+        "prevYear": 2023,
+        "itemIds": ["mock:rw-2024-q1", "mock:rw-2024-c1", "mock:rw-2024-c3"]
+      },
+      "questions": [
+        {
+          "title": "回归办公室是效率回归还是权力回归？",
+          "url": "https://example.com/zhihu/mock/remote-work/2024/q1",
+          "votes": 96,
+          "itemId": "mock:rw-2024-q1"
+        },
+        {
+          "title": "AI 助手会先替掉远程协作的哪些环节？",
+          "url": "https://example.com/zhihu/mock/remote-work/2024/q2",
+          "votes": 71,
+          "itemId": "mock:rw-2024-q2"
+        },
+        {
+          "title": "为什么 2024 年效率这个词被两边同时使用？",
+          "url": "https://example.com/zhihu/mock/remote-work/2024/q3",
+          "votes": 58,
+          "itemId": "mock:rw-2024-q3"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "[示例] 回归办公室被包装成效率决策，但它先改变的其实是权力结构。",
+          "author": "示例作者",
+          "votes": 108,
+          "date": "2024-03-12",
+          "url": "https://example.com/zhihu/mock/remote-work/2024/c1",
+          "itemId": "mock:rw-2024-c1"
+        },
+        {
+          "text": "[示例] AI 助手接管会议纪要之后，远程协作的摩擦力突然变小了。",
+          "author": "示例作者",
+          "votes": 93,
+          "date": "2024-06-25",
+          "url": "https://example.com/zhihu/mock/remote-work/2024/c2",
+          "itemId": "mock:rw-2024-c2"
+        },
+        {
+          "text": "[示例] 争论双方都在谈效率，只是一边指向工具，一边指向监督。",
+          "author": "示例作者",
+          "votes": 88,
+          "date": "2024-09-18",
+          "url": "https://example.com/zhihu/mock/remote-work/2024/c3",
+          "itemId": "mock:rw-2024-c3"
+        }
+      ],
+      "contrast": {
+        "prevYear": 2023,
+        "note": "一年之内，讨论从制度细节转向立场之争：效率成了双方共用的词。",
+        "prevQuoteId": "mock:rw-2023-c2",
+        "currQuoteId": "mock:rw-2024-c1"
+      }
+    },
+    {
+      "year": 2025,
+      "sampleCount": 14,
+      "themes": [
+        {
+          "label": "团队与AI",
+          "share": 0.4,
+          "summary": "AI 协作成为默认前提，讨论转向团队规模。",
+          "itemIds": ["mock:rw-2025-q1", "mock:rw-2025-c1"]
+        },
+        {
+          "label": "混合与回归",
+          "share": 0.35,
+          "summary": "混合办公固化，回归争议降温，进入磨合期。",
+          "itemIds": ["mock:rw-2025-q3", "mock:rw-2025-c3"]
+        },
+        {
+          "label": "工具与协作",
+          "share": 0.25,
+          "summary": "工具讨论围绕 AI 插件与自动化重开。",
+          "itemIds": ["mock:rw-2025-q2", "mock:rw-2025-c2"]
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "一人团队",
+          "why": "描述以智能体补足人手的小团队形态。",
+          "itemIds": ["mock:rw-2025-q1", "mock:rw-2025-c1"]
+        },
+        {
+          "term": "智能体",
+          "why": "从工具名词变为协作主体的称呼。",
+          "itemIds": ["mock:rw-2025-q2", "mock:rw-2025-c2"]
+        }
+      ],
+      "fadedTerms": [
+        {
+          "term": "居家办公",
+          "why": "被混合办公吸纳为其中一种情形，不再单独讨论。",
+          "itemIds": []
+        }
+      ],
+      "turningPoint": null,
+      "questions": [
+        {
+          "title": "一人团队真的能承接完整项目吗？",
+          "url": "https://example.com/zhihu/mock/remote-work/2025/q1",
+          "votes": 82,
+          "itemId": "mock:rw-2025-q1"
+        },
+        {
+          "title": "智能体进入工作流后，中层管理者还剩什么？",
+          "url": "https://example.com/zhihu/mock/remote-work/2025/q2",
+          "votes": 90,
+          "itemId": "mock:rw-2025-q2"
+        },
+        {
+          "title": "混合办公稳定之后，办公室还有必要吗？",
+          "url": "https://example.com/zhihu/mock/remote-work/2025/q3",
+          "votes": 55,
+          "itemId": "mock:rw-2025-q3"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "[示例] 一人团队的实质不是一个人干完所有事，而是把可外包的部分交给智能体。",
+          "author": "示例作者",
+          "votes": 101,
+          "date": "2025-02-14",
+          "url": "https://example.com/zhihu/mock/remote-work/2025/c1",
+          "itemId": "mock:rw-2025-c1"
+        },
+        {
+          "text": "[示例] 智能体让周报和排期消失了，团队真正的瓶颈变成了判断力。",
+          "author": "示例作者",
+          "votes": 87,
+          "date": "2025-05-30",
+          "url": "https://example.com/zhihu/mock/remote-work/2025/c2",
+          "itemId": "mock:rw-2025-c2"
+        },
+        {
+          "text": "[示例] 混合办公稳定之后，办公室的功能只剩偶遇和仪式感。",
+          "author": "示例作者",
+          "votes": 76,
+          "date": "2025-10-08",
+          "url": "https://example.com/zhihu/mock/remote-work/2025/c3",
+          "itemId": "mock:rw-2025-c3"
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "sampleCount": 11,
+      "themes": [
+        {
+          "label": "团队与AI",
+          "share": 0.45,
+          "summary": "AI 直接改写团队规模与分工，办公形态被动跟随。",
+          "itemIds": ["mock:rw-2026-q1", "mock:rw-2026-c1"]
+        },
+        {
+          "label": "混合与回归",
+          "share": 0.3,
+          "summary": "办公空间被重新定义，会议室与客厅的边界消失。",
+          "itemIds": ["mock:rw-2026-q2", "mock:rw-2026-c2"]
+        },
+        {
+          "label": "工具与协作",
+          "share": 0.25,
+          "summary": "协作讨论围绕人机分工展开。",
+          "itemIds": ["mock:rw-2026-q3", "mock:rw-2026-c3"]
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "人机分工",
+          "why": "描述人与智能体共同承担流程的说法。",
+          "itemIds": ["mock:rw-2026-q1", "mock:rw-2026-c1"]
+        },
+        {
+          "term": "无办公室公司",
+          "why": "完全取消固定工位的组织形态。",
+          "itemIds": ["mock:rw-2026-q2", "mock:rw-2026-c2"]
+        }
+      ],
+      "fadedTerms": [
+        {
+          "term": "通勤",
+          "why": "本年语料几乎不再讨论，不再是选择工作方式的理由。",
+          "itemIds": []
+        },
+        {
+          "term": "远程会议",
+          "why": "被智能体会议纪要等新说法取代，原词缺席。",
+          "itemIds": []
+        }
+      ],
+      "turningPoint": null,
+      "questions": [
+        {
+          "title": "人机分工之后，招聘还看经验吗？",
+          "url": "https://example.com/zhihu/mock/remote-work/2026/q1",
+          "votes": 64,
+          "itemId": "mock:rw-2026-q1"
+        },
+        {
+          "title": "无办公室公司是不是远程的终点？",
+          "url": "https://example.com/zhihu/mock/remote-work/2026/q2",
+          "votes": 77,
+          "itemId": "mock:rw-2026-q2"
+        },
+        {
+          "title": "团队规模缩小后，剩下的岗位是什么？",
+          "url": "https://example.com/zhihu/mock/remote-work/2026/q3",
+          "votes": 59,
+          "itemId": "mock:rw-2026-q3"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "[示例] 人机分工以后，团队会议从讨论方案变成审核智能体的产出。",
+          "author": "示例作者",
+          "votes": 95,
+          "date": "2026-01-22",
+          "url": "https://example.com/zhihu/mock/remote-work/2026/c1",
+          "itemId": "mock:rw-2026-c1"
+        },
+        {
+          "text": "[示例] 无办公室公司的成本优势，来自不再租用长期工位。",
+          "author": "示例作者",
+          "votes": 84,
+          "date": "2026-05-16",
+          "url": "https://example.com/zhihu/mock/remote-work/2026/c2",
+          "itemId": "mock:rw-2026-c2"
+        },
+        {
+          "text": "[示例] 团队缩小之后，剩下的每个人都要同时懂业务和智能体。",
+          "author": "示例作者",
+          "votes": 71,
+          "date": "2026-09-03",
+          "url": "https://example.com/zhihu/mock/remote-work/2026/c3",
+          "itemId": "mock:rw-2026-c3"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "queries": 24,
+    "recalled": 183,
+    "selected": 117,
+    "note": "示例数据：仅用于界面开发与流程验证，不代表真实检索结果；所有条目均为虚构。"
+  },
+  "isMock": true
+}
