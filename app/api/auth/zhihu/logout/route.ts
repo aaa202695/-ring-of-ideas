@@ -1,14 +1,14 @@
 import { NextRequest, NextResponse } from "next/server";
 import {
-  clearZhihuOAuthSessionCookie,
-  logoutZhihuOAuth,
+  clearZhihuOAuthErrorCookie,
+  clearZhihuOAuthStateCookie,
+  clearZhihuProfileCookie,
 } from "@/lib/zhihu-oauth";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 
 export async function POST(request: NextRequest) {
-  logoutZhihuOAuth(request);
   const response = NextResponse.json(
     { ok: true },
     {
@@ -17,6 +17,8 @@ export async function POST(request: NextRequest) {
       },
     },
   );
-  clearZhihuOAuthSessionCookie(request, response);
+  clearZhihuProfileCookie(request, response);
+  clearZhihuOAuthStateCookie(request, response);
+  clearZhihuOAuthErrorCookie(request, response);
   return response;
 }

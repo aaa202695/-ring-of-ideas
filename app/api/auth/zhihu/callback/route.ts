@@ -1,10 +1,13 @@
 import { NextRequest, NextResponse } from "next/server";
 import {
   completeZhihuOAuth,
+  clearZhihuOAuthErrorCookie,
+  clearZhihuOAuthStateCookie,
   oauthReturnUrl,
-  recordZhihuOAuthError,
-  setZhihuOAuthSessionCookie,
-  ZHIHU_OAUTH_SESSION_COOKIE,
+  oauthStateMatches,
+  persistZhihuCompletion,
+  readZhihuOAuthState,
+  setZhihuOAuthErrorCookie,
 } from "@/lib/zhihu-oauth";
 
 export const dynamic = "force-dynamic";
@@ -18,34 +21,53 @@ function noStoreRedirect(destination: URL) {
 }
 
 export async function GET(request: NextRequest) {
-  const sessionId = request.cookies.get(ZHIHU_OAUTH_SESSION_COOKIE)?.value;
   const code =
     request.nextUrl.searchParams.get("authorization_code") ||
     request.nextUrl.searchParams.get("code");
   const returnedState = request.nextUrl.searchParams.get("state");
+  const expectedState = readZhihuOAuthState(request);
 
-  if (!sessionId) {
+  if (!expectedState) {
     const response = noStoreRedirect(oauthReturnUrl(request, "error"));
+    setZhihuOAuthErrorCookie(request, response, {
+      code: "state_cookie_missing",
+      message: "知乎登录会话已失效，请重新发起登录。",
+    });
     return response;
   }
 
   if (!code) {
-    recordZhihuOAuthError(sessionId, {
+    const response = noStoreRedirect(oauthReturnUrl(request, "error"));
+    setZhihuOAuthErrorCookie(request, response, {
       code: "code_missing",
       message: "知乎登录回调缺少 authorization_code。",
     });
+    return response;
+  }
+
+  if (returnedState && !oauthStateMatches(returnedState, expectedState)) {
     const response = noStoreRedirect(oauthReturnUrl(request, "error"));
-    setZhihuOAuthSessionCookie(request, response, sessionId);
+    setZhihuOAuthErrorCookie(request, response, {
+      code: "state_mismatch",
+      message: "知乎登录回调的 state 校验失败。",
+    });
+    clearZhihuOAuthStateCookie(request, response);
     return response;
   }
 
   try {
-    await completeZhihuOAuth(request, code, returnedState);
+    const completion = await completeZhihuOAuth(
+      code,
+      Boolean(returnedState),
+    );
     const response = noStoreRedirect(oauthReturnUrl(request, "success"));
-    setZhihuOAuthSessionCookie(request, response, sessionId);
+    persistZhihuCompletion(request, response, completion);
+    clearZhihuOAuthStateCookie(request, response);
+    clearZhihuOAuthErrorCookie(request, response);
     return response;
   } catch (error) {
-    recordZhihuOAuthError(sessionId, {
+    const response = noStoreRedirect(oauthReturnUrl(request, "error"));
+    setZhihuOAuthErrorCookie(request, response, {
       code:
         error instanceof Error && "code" in error
           ? String(error.code)
@@ -53,8 +75,7 @@ export async function GET(request: NextRequest) {
       message:
         error instanceof Error ? error.message : "知乎账号授权失败，请重试。",
     });
-    const response = noStoreRedirect(oauthReturnUrl(request, "error"));
-    setZhihuOAuthSessionCookie(request, response, sessionId);
+    clearZhihuOAuthStateCookie(request, response);
     return response;
   }
 }
