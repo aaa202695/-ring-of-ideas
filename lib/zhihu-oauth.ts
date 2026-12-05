@@ -1,13 +1,15 @@
 import { randomBytes, timingSafeEqual } from "node:crypto";
 import type { NextRequest, NextResponse } from "next/server";
 
-export const ZHIHU_OAUTH_SESSION_COOKIE = "rod_zhihu_oauth_session";
+export const ZHIHU_OAUTH_STATE_COOKIE = "rod_zhihu_oauth_state";
+const PROFILE_COOKIE = "rod_zhihu_oauth_profile";
+const ERROR_COOKIE = "rod_zhihu_oauth_error";
 
 const AUTHORIZE_URL = "https://openapi.zhihu.com/authorize";
 const ACCESS_TOKEN_URL = "https://openapi.zhihu.com/access_token";
 const USER_URL = "https://openapi.zhihu.com/user";
-const SESSION_TTL_MS = 8 * 60 * 60 * 1000;
-const SESSION_TTL_SECONDS = SESSION_TTL_MS / 1000;
+const SESSION_TTL_SECONDS = 8 * 60 * 60;
+const STATE_TTL_SECONDS = 10 * 60;
 
 export interface ZhihuOAuthError {
   code: string;
@@ -33,19 +35,6 @@ export interface ZhihuOAuthStatus {
   missingConfiguration: string[];
 }
 
-interface OAuthSession {
-  id: string;
-  state: string | null;
-  token: string | null;
-  expiresAt: number | null;
-  profile: ZhihuProfile | null;
-  profileWarning: string | null;
-  stateVerified: boolean | null;
-  error: ZhihuOAuthError | null;
-  createdAt: number;
-  touchedAt: number;
-}
-
 interface OAuthConfig {
   appId: string;
   appKey: string;
@@ -56,20 +45,18 @@ interface OAuthConfig {
   missingConfiguration: string[];
 }
 
-interface SessionContext {
-  id: string;
-  session: OAuthSession;
-  created: boolean;
+interface StoredProfileSession {
+  profile: ZhihuProfile | null;
+  profileWarning: string | null;
+  stateVerified: boolean;
+  expiresAt: number;
 }
 
-type OAuthGlobal = typeof globalThis & {
-  __ringsOfDiscourseZhihuSessions?: Map<string, OAuthSession>;
-};
-
-const oauthGlobal = globalThis as OAuthGlobal;
-const sessions =
-  oauthGlobal.__ringsOfDiscourseZhihuSessions ??
-  (oauthGlobal.__ringsOfDiscourseZhihuSessions = new Map());
+export interface OAuthCompletion {
+  profile: ZhihuProfile | null;
+  profileWarning: string | null;
+  stateVerified: boolean;
+}
 
 function envValue(name: string): string {
   return (process.env[name] || "").trim();
@@ -111,169 +98,187 @@ export function getZhihuOAuthConfig(): OAuthConfig {
   };
 }
 
-function pruneExpiredSessions(now = Date.now()): void {
-  for (const [id, session] of sessions) {
-    if (now - session.touchedAt > SESSION_TTL_MS) {
-      sessions.delete(id);
-    }
-  }
-}
-
-function newSession(id: string, now = Date.now()): OAuthSession {
-  return {
-    id,
-    state: null,
-    token: null,
-    expiresAt: null,
-    profile: null,
-    profileWarning: null,
-    stateVerified: null,
-    error: null,
-    createdAt: now,
-    touchedAt: now,
-  };
-}
-
-function getSession(id: string | undefined): OAuthSession | null {
-  if (!id) return null;
-  pruneExpiredSessions();
-  const session = sessions.get(id) || null;
-  if (session) session.touchedAt = Date.now();
-  return session;
-}
-
-function getOrCreateSession(request: NextRequest): SessionContext {
-  const cookieId = request.cookies.get(ZHIHU_OAUTH_SESSION_COOKIE)?.value;
-  const existing = getSession(cookieId);
-  if (existing) {
-    return { id: existing.id, session: existing, created: false };
-  }
-
-  const id = randomBytes(24).toString("base64url");
-  const session = newSession(id);
-  sessions.set(id, session);
-  return { id, session, created: true };
-}
-
 function secureCookies(request: NextRequest): boolean {
   const forwardedProto = request.headers.get("x-forwarded-proto");
   return request.nextUrl.protocol === "https:" || forwardedProto === "https";
 }
 
-export function setZhihuOAuthSessionCookie(
-  request: NextRequest,
-  response: NextResponse,
-  sessionId: string,
-): void {
-  response.cookies.set({
-    name: ZHIHU_OAUTH_SESSION_COOKIE,
-    value: sessionId,
+function cookieBase(request: NextRequest) {
+  return {
     httpOnly: true,
-    sameSite: "lax",
+    sameSite: "lax" as const,
     secure: secureCookies(request),
     path: "/",
-    maxAge: SESSION_TTL_SECONDS,
+  };
+}
+
+function encodeCookie(value: unknown): string {
+  return Buffer.from(JSON.stringify(value), "utf8").toString("base64url");
+}
+
+function decodeCookie<T>(value: string | undefined): T | null {
+  if (!value) return null;
+  try {
+    return JSON.parse(Buffer.from(value, "base64url").toString("utf8")) as T;
+  } catch {
+    return null;
+  }
+}
+
+function readProfileSession(
+  request: NextRequest,
+): StoredProfileSession | null {
+  const session = decodeCookie<StoredProfileSession>(
+    request.cookies.get(PROFILE_COOKIE)?.value,
+  );
+  if (!session || session.expiresAt <= Date.now()) return null;
+  return session;
+}
+
+export function setZhihuOAuthStateCookie(
+  request: NextRequest,
+  response: NextResponse,
+  state: string,
+): void {
+  response.cookies.set({
+    ...cookieBase(request),
+    name: ZHIHU_OAUTH_STATE_COOKIE,
+    value: state,
+    maxAge: STATE_TTL_SECONDS,
   });
 }
 
-export function clearZhihuOAuthSessionCookie(
+export function readZhihuOAuthState(request: NextRequest): string | null {
+  return request.cookies.get(ZHIHU_OAUTH_STATE_COOKIE)?.value || null;
+}
+
+export function clearZhihuOAuthStateCookie(
   request: NextRequest,
   response: NextResponse,
 ): void {
   response.cookies.set({
-    name: ZHIHU_OAUTH_SESSION_COOKIE,
+    ...cookieBase(request),
+    name: ZHIHU_OAUTH_STATE_COOKIE,
     value: "",
-    httpOnly: true,
-    sameSite: "lax",
-    secure: secureCookies(request),
-    path: "/",
     maxAge: 0,
   });
 }
 
-export function beginZhihuOAuth(request: NextRequest): {
-  sessionId: string;
-  sessionCreated: boolean;
+function setProfileCookie(
+  request: NextRequest,
+  response: NextResponse,
+  completion: OAuthCompletion,
+  expiresAt: number,
+): void {
+  const session: StoredProfileSession = {
+    profile: completion.profile,
+    profileWarning: completion.profileWarning,
+    stateVerified: completion.stateVerified,
+    expiresAt,
+  };
+  response.cookies.set({
+    ...cookieBase(request),
+    name: PROFILE_COOKIE,
+    value: encodeCookie(session),
+    maxAge: SESSION_TTL_SECONDS,
+  });
+}
+
+export function clearZhihuProfileCookie(
+  request: NextRequest,
+  response: NextResponse,
+): void {
+  response.cookies.set({
+    ...cookieBase(request),
+    name: PROFILE_COOKIE,
+    value: "",
+    maxAge: 0,
+  });
+}
+
+export function setZhihuOAuthErrorCookie(
+  request: NextRequest,
+  response: NextResponse,
+  error: ZhihuOAuthError,
+): void {
+  response.cookies.set({
+    ...cookieBase(request),
+    name: ERROR_COOKIE,
+    value: encodeCookie({
+      code: error.code.slice(0, 80),
+      message: error.message.slice(0, 240),
+    } satisfies ZhihuOAuthError),
+    maxAge: 5 * 60,
+  });
+}
+
+export function clearZhihuOAuthErrorCookie(
+  request: NextRequest,
+  response: NextResponse,
+): void {
+  response.cookies.set({
+    ...cookieBase(request),
+    name: ERROR_COOKIE,
+    value: "",
+    maxAge: 0,
+  });
+}
+
+export function getZhihuOAuthStatus(request: NextRequest): ZhihuOAuthStatus {
+  const config = getZhihuOAuthConfig();
+  const session = readProfileSession(request);
+  const error = decodeCookie<ZhihuOAuthError>(
+    request.cookies.get(ERROR_COOKIE)?.value,
+  );
+
+  return {
+    configured: config.configured,
+    callbackConfigured: config.callbackConfigured,
+    authorized: Boolean(session),
+    profile: session?.profile ?? null,
+    stateVerified: session?.stateVerified ?? null,
+    expiresAt: session ? new Date(session.expiresAt).toISOString() : null,
+    error,
+    profileWarning: session?.profileWarning ?? null,
+    missingConfiguration: config.missingConfiguration,
+  };
+}
+
+export function beginZhihuOAuth(): {
+  state: string | null;
   redirectUrl: string | null;
   error: ZhihuOAuthError | null;
 } {
-  const { id, session, created } = getOrCreateSession(request);
   const config = getZhihuOAuthConfig();
-
   if (!config.configured) {
-    session.error = {
-      code: "oauth_not_configured",
-      message: `知乎 OAuth 尚未配置完整：${config.missingConfiguration.join("、")}`,
+    return {
+      state: null,
+      redirectUrl: null,
+      error: {
+        code: "oauth_not_configured",
+        message: `知乎 OAuth 尚未配置完整：${config.missingConfiguration.join("、")}`,
+      },
     };
-    return { sessionId: id, sessionCreated: created, redirectUrl: null, error: session.error };
   }
 
-  session.state = randomBytes(32).toString("base64url");
-  session.error = null;
-  session.stateVerified = null;
-  session.touchedAt = Date.now();
-
+  const state = randomBytes(32).toString("base64url");
   const authorizeUrl = new URL(AUTHORIZE_URL);
   authorizeUrl.searchParams.set("redirect_uri", config.redirectUri);
   authorizeUrl.searchParams.set("app_id", config.appId);
   authorizeUrl.searchParams.set("response_type", "code");
-  authorizeUrl.searchParams.set("state", session.state);
+  authorizeUrl.searchParams.set("state", state);
 
   return {
-    sessionId: id,
-    sessionCreated: created,
+    state,
     redirectUrl: authorizeUrl.toString(),
     error: null,
   };
 }
 
-export function getZhihuOAuthStatus(request: NextRequest): ZhihuOAuthStatus {
-  const config = getZhihuOAuthConfig();
-  const session = getSession(
-    request.cookies.get(ZHIHU_OAUTH_SESSION_COOKIE)?.value,
-  );
-
-  if (!session) {
-    return {
-      configured: config.configured,
-      callbackConfigured: config.callbackConfigured,
-      authorized: false,
-      profile: null,
-      stateVerified: null,
-      expiresAt: null,
-      error: null,
-      profileWarning: null,
-      missingConfiguration: config.missingConfiguration,
-    };
-  }
-
-  if (session.expiresAt && session.expiresAt <= Date.now()) {
-    session.token = null;
-    session.expiresAt = null;
-    session.profile = null;
-    session.profileWarning = null;
-    session.error = {
-      code: "token_expired",
-      message: "知乎授权已过期，请重新登录。",
-    };
-  }
-
-  return {
-    configured: config.configured,
-    callbackConfigured: config.callbackConfigured,
-    authorized: Boolean(session.token),
-    profile: session.profile,
-    stateVerified: session.stateVerified,
-    expiresAt: session.expiresAt
-      ? new Date(session.expiresAt).toISOString()
-      : null,
-    error: session.error,
-    profileWarning: session.profileWarning,
-    missingConfiguration: config.missingConfiguration,
-  };
-}
-
-function stateMatches(received: string, expected: string | null): boolean {
+export function oauthStateMatches(
+  received: string,
+  expected: string | null,
+): boolean {
   if (!expected) return false;
   const receivedBuffer = Buffer.from(received);
   const expectedBuffer = Buffer.from(expected);
@@ -314,7 +319,7 @@ async function parseResponse(response: Response): Promise<unknown> {
 async function exchangeAuthorizationCode(
   config: OAuthConfig,
   code: string,
-): Promise<{ token: string; expiresIn: number | null }> {
+): Promise<string> {
   const body = new URLSearchParams({
     app_id: config.appId,
     app_key: config.appKey,
@@ -350,13 +355,7 @@ async function exchangeAuthorizationCode(
   if (!response.ok || typeof token !== "string" || !token) {
     throw new Error(responseMessage(payload, "未获得知乎 OAuth Access Token。"));
   }
-
-  const expiresValue = data.expires_in ?? record.expires_in ?? data.ExpiresIn;
-  const expiresIn = Number(expiresValue);
-  return {
-    token,
-    expiresIn: Number.isFinite(expiresIn) && expiresIn > 0 ? expiresIn : null,
-  };
+  return token;
 }
 
 function profileValue(
@@ -431,25 +430,9 @@ async function fetchZhihuProfile(
 }
 
 export async function completeZhihuOAuth(
-  request: NextRequest,
   code: string,
-  returnedState: string | null,
-): Promise<void> {
-  const session = getSession(
-    request.cookies.get(ZHIHU_OAUTH_SESSION_COOKIE)?.value,
-  );
-  if (!session) {
-    throw Object.assign(new Error("知乎登录会话已失效，请重新发起登录。"), {
-      code: "session_missing",
-    });
-  }
-
-  if (returnedState && !stateMatches(returnedState, session.state)) {
-    throw Object.assign(new Error("知乎登录回调的 state 校验失败。"), {
-      code: "state_mismatch",
-    });
-  }
-
+  stateVerified: boolean,
+): Promise<OAuthCompletion> {
   const config = getZhihuOAuthConfig();
   if (!config.configured) {
     throw Object.assign(new Error("知乎 OAuth 服务端配置不完整。"), {
@@ -457,42 +440,36 @@ export async function completeZhihuOAuth(
     });
   }
 
-  const { token, expiresIn } = await exchangeAuthorizationCode(config, code);
-  session.token = token;
-  session.expiresAt = Date.now() + (expiresIn ?? SESSION_TTL_SECONDS) * 1000;
-  session.stateVerified = Boolean(returnedState);
-  session.state = null;
-  session.error = null;
-  session.profileWarning = null;
-  session.touchedAt = Date.now();
-
+  const token = await exchangeAuthorizationCode(config, code);
   try {
-    session.profile = await fetchZhihuProfile(config, token);
-    if (!session.profile) {
-      session.profileWarning = "授权成功，但没有返回可展示的账号资料。";
-    }
+    const profile = await fetchZhihuProfile(config, token);
+    return {
+      profile,
+      profileWarning: profile
+        ? null
+        : "授权成功，但没有返回可展示的账号资料。",
+      stateVerified,
+    };
   } catch {
-    session.profile = null;
-    session.profileWarning = "授权成功，但暂时无法读取账号资料。";
+    return {
+      profile: null,
+      profileWarning: "授权成功，但暂时无法读取账号资料。",
+      stateVerified,
+    };
   }
 }
 
-export function recordZhihuOAuthError(
-  sessionId: string,
-  error: ZhihuOAuthError,
+export function persistZhihuCompletion(
+  request: NextRequest,
+  response: NextResponse,
+  completion: OAuthCompletion,
 ): void {
-  const session = getSession(sessionId);
-  if (!session) return;
-  session.error = {
-    code: error.code.slice(0, 80),
-    message: error.message.slice(0, 240),
-  };
-  session.touchedAt = Date.now();
-}
-
-export function logoutZhihuOAuth(request: NextRequest): void {
-  const id = request.cookies.get(ZHIHU_OAUTH_SESSION_COOKIE)?.value;
-  if (id) sessions.delete(id);
+  setProfileCookie(
+    request,
+    response,
+    completion,
+    Date.now() + SESSION_TTL_SECONDS * 1000,
+  );
 }
 
 export function oauthReturnUrl(
