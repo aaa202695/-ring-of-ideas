@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import TreeScene from "@/components/tree/TreeScene";
 import TopicPanel from "@/components/tree/TopicPanel";
 import RingsPreview from "@/components/rings/RingsPreview";
+import ZhihuAuth from "@/components/auth/ZhihuAuth";
 import type { TreeForm } from "@/lib/tree/generateTree";
 import type { Topic, TopicCatalogEntry } from "@/lib/types";
 import { renderRingsCanvas } from "@/lib/rings/renderRingsCanvas";
@@ -206,21 +207,24 @@ export default function TreePreview({ catalog }: TreePreviewProps) {
         </p>
       </header>
 
-      <div className="pointer-events-none absolute right-8 top-7 flex items-center gap-2 text-[10px] tracking-[0.18em] text-[#f2e8d5]/45">
-        <span
-          className={`inline-block h-1.5 w-1.5 rounded-full ${
-            backendState === "online"
-              ? "bg-[#9fc58c]"
-              : backendState === "offline"
-                ? "bg-[#d18b62]"
-                : "animate-pulse bg-[#e9b35f]"
-          }`}
-        />
-        {backendState === "online"
-          ? "后端已连接"
-          : backendState === "offline"
-            ? "后端未连接"
-            : "连接后端"}
+      <div className="absolute right-8 top-7 z-30 flex items-center gap-3">
+        <div className="pointer-events-none flex items-center gap-2 text-[10px] tracking-[0.18em] text-[#f2e8d5]/45">
+          <span
+            className={`inline-block h-1.5 w-1.5 rounded-full ${
+              backendState === "online"
+                ? "bg-[#9fc58c]"
+                : backendState === "offline"
+                  ? "bg-[#d18b62]"
+                  : "animate-pulse bg-[#e9b35f]"
+            }`}
+          />
+          {backendState === "online"
+            ? "后端已连接"
+            : backendState === "offline"
+              ? "后端未连接"
+              : "连接后端"}
+        </div>
+        <ZhihuAuth />
       </div>
 
       <TopicPanel

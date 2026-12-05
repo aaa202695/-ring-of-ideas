@@ -1,0 +1,4095 @@
+{
+  "slug": "prepared-dish",
+  "topic": "预制菜",
+  "range": [
+    2021,
+    2026
+  ],
+  "summary": "2021–2026 年共汇总 132 条可回溯讨论，按标题与摘录中的关键词分为 5 类；每段主题说明都对应本层原始条目。",
+  "themePalette": {
+    "消费与体验": "#2F6F6B",
+    "家庭与便利": "#8A6D3B",
+    "行业与标准": "#5B6C8F",
+    "其他讨论": "#9C4A4A",
+    "食品安全": "#6E7F4E"
+  },
+  "layers": [
+    {
+      "year": 2021,
+      "sampleCount": 18,
+      "themes": [
+        {
+          "label": "消费与体验",
+          "share": 0.5,
+          "summary": "2021 年，9 条讨论归入「消费与体验」，占本层样本 50%，主要涉及「外卖」、「口味」、「餐厅」。",
+          "itemIds": [
+            "zhihu:-2734816125366547379",
+            "zhihu:6530756524504549452",
+            "zhihu:-623172218397951129",
+            "zhihu:9140000589690992918",
+            "zhihu:-7449219230215535577",
+            "zhihu:6547324814348061440",
+            "zhihu:8555158634170399916",
+            "zhihu:3540642079355107212",
+            "zhihu:-2068722859950776299"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "使用料理包成外卖普遍现象,部分成本低至 3 元,保质期长达一年半。你能接受这样的外卖吗?",
+              "url": "https://www.zhihu.com/question/461747523/answer/1910715753?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2436,
+              "itemId": "zhihu:-2734816125366547379",
+              "contentType": "Answer"
+            },
+            {
+              "title": "2021年料理包时代自救指南",
+              "url": "https://zhuanlan.zhihu.com/p/380061798?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 74,
+              "itemId": "zhihu:6530756524504549452",
+              "contentType": "Article"
+            },
+            {
+              "title": "半成品菜是不是个“半成品”?一场由“精致懒”掀起的厨房革命",
+              "url": "https://zhuanlan.zhihu.com/p/382935943?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 16,
+              "itemId": "zhihu:-623172218397951129",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "使用料理包成外卖普遍现象,部分成本低至 3 元,保质期长达一年半。你能接受这样的外卖吗?",
+              "text": "补充一下利益相关啊：我昨天吃了料理包今天也吃了料理包，冰箱里现在还冻着若干料理包，这算不算利益贼相关？[白眼] 1.这个高赞回答非常不专业，拿谣言当论据，恶意抹黑我以及整个营养师群体，应该修改并道歉↓ 使用料理包成外卖普遍现象，部分成本低至",
+              "author": "芝麻酱",
+              "votes": 2436,
+              "date": "2021-05-28",
+              "url": "https://www.zhihu.com/question/461747523/answer/1910715753?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-2734816125366547379",
+              "contentType": "Answer"
+            },
+            {
+              "title": "2021年料理包时代自救指南",
+              "text": "吃饭重不重要？ 25岁北漂青年，租了一个没厨房的蜗居合租房，吃了两个月外卖吃死了！ 最初是偶尔轻微食物中毒，肠胃坏掉，动不动就跑厕所，夜里睡眠坏了，精神衰弱。 随后体质在肉眼可见的速度下降低，皮肤拉垮，变胖，精神消瘦。 最后终于在一次外卖饮",
+              "author": "VirtusYoung",
+              "votes": 74,
+              "date": "2021-06-12",
+              "url": "https://zhuanlan.zhihu.com/p/380061798?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:6530756524504549452",
+              "contentType": "Article"
+            },
+            {
+              "title": "半成品菜是不是个“半成品”?一场由“精致懒”掀起的厨房革命",
+              "text": "有网友建议下次把螺蛳粉也送上太空，还有网友表示，“太空外卖”多达120多种品类，只需简单加热即可食用，很是令人羡慕。 一听这话就知道，这位网友一定还没有体验过“半成品菜”。 半成品菜是什么 半成品菜属于预制菜中的即烹食品，是经过一定加工（腌",
+              "author": "我爱自有品牌",
+              "votes": 16,
+              "date": "2021-06-22",
+              "url": "https://zhuanlan.zhihu.com/p/382935943?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-623172218397951129",
+              "contentType": "Article"
+            },
+            {
+              "title": "私藏最新!2021年“半成品年夜饭”供应商大盘点!",
+              "text": "TOP4：萬阖源食品 主攻：蒸碗产品 他是永辉、盒马的供应商，蒸碗是他家的特色产品。他家有小酥肉蒸碗、梅干菜扣肉蒸碗、黄焖鸡蒸碗、八宝甜饭等等十几种，年夜饭必备菜品。由于是蒸碗包装就比较严实的，日期新鲜，食材蒸一下几分钟就熟，口感很不错，半",
+              "author": "弄堂阿飛",
+              "votes": 5,
+              "date": "2021-01-29",
+              "url": "https://zhuanlan.zhihu.com/p/347823856?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-2068722859950776299",
+              "contentType": "Article"
+            },
+            {
+              "title": "新闻报道十份外卖五份是料理包做的,该如何看待这样的行业现状?",
+              "text": "原创作者：秦.关中 2021年12月12日今日头条一篇题为：5块钱的料理包打败10000万中国厨师的文章一下子上了热搜，同时还引起了3700多条评论，两条不同意见的高赞评论相继排名第一和第二，紧随其后12月13日抖音也相继有两个不同意见的视",
+              "author": "秦.关中",
+              "votes": 2,
+              "date": "2021-12-29",
+              "url": "https://www.zhihu.com/question/465090563/answer/2289848894?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-7449219230215535577",
+              "contentType": "Answer"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "使用料理包成外卖普遍现象,部分成本低至 3 元,保质期长达一年半。你能接受这样的外卖吗?",
+              "url": "https://www.zhihu.com/question/461747523/answer/1910715753?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2436,
+              "itemId": "zhihu:-2734816125366547379",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "使用料理包成外卖普遍现象,部分成本低至 3 元,保质期长达一年半。你能接受这样的外卖吗?",
+                  "text": "补充一下利益相关啊：我昨天吃了料理包今天也吃了料理包，冰箱里现在还冻着若干料理包，这算不算利益贼相关？[白眼] 1.这个高赞回答非常不专业，拿谣言当论据，恶意抹黑我以及整个营养师群体，应该修改并道歉↓ 使用料理包成外卖普遍现象，部分成本低至",
+                  "author": "芝麻酱",
+                  "votes": 2436,
+                  "date": "2021-05-28",
+                  "url": "https://www.zhihu.com/question/461747523/answer/1910715753?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-2734816125366547379",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "2021年料理包时代自救指南",
+              "url": "https://zhuanlan.zhihu.com/p/380061798?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 74,
+              "itemId": "zhihu:6530756524504549452",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2021年料理包时代自救指南",
+                  "text": "吃饭重不重要？ 25岁北漂青年，租了一个没厨房的蜗居合租房，吃了两个月外卖吃死了！ 最初是偶尔轻微食物中毒，肠胃坏掉，动不动就跑厕所，夜里睡眠坏了，精神衰弱。 随后体质在肉眼可见的速度下降低，皮肤拉垮，变胖，精神消瘦。 最后终于在一次外卖饮",
+                  "author": "VirtusYoung",
+                  "votes": 74,
+                  "date": "2021-06-12",
+                  "url": "https://zhuanlan.zhihu.com/p/380061798?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:6530756524504549452",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "半成品菜是不是个“半成品”?一场由“精致懒”掀起的厨房革命",
+              "url": "https://zhuanlan.zhihu.com/p/382935943?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 16,
+              "itemId": "zhihu:-623172218397951129",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "半成品菜是不是个“半成品”?一场由“精致懒”掀起的厨房革命",
+                  "text": "有网友建议下次把螺蛳粉也送上太空，还有网友表示，“太空外卖”多达120多种品类，只需简单加热即可食用，很是令人羡慕。 一听这话就知道，这位网友一定还没有体验过“半成品菜”。 半成品菜是什么 半成品菜属于预制菜中的即烹食品，是经过一定加工（腌",
+                  "author": "我爱自有品牌",
+                  "votes": 16,
+                  "date": "2021-06-22",
+                  "url": "https://zhuanlan.zhihu.com/p/382935943?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-623172218397951129",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "私藏最新!2021年“半成品年夜饭”供应商大盘点!",
+              "url": "https://zhuanlan.zhihu.com/p/347823856?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 5,
+              "itemId": "zhihu:-2068722859950776299",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "私藏最新!2021年“半成品年夜饭”供应商大盘点!",
+                  "text": "TOP4：萬阖源食品 主攻：蒸碗产品 他是永辉、盒马的供应商，蒸碗是他家的特色产品。他家有小酥肉蒸碗、梅干菜扣肉蒸碗、黄焖鸡蒸碗、八宝甜饭等等十几种，年夜饭必备菜品。由于是蒸碗包装就比较严实的，日期新鲜，食材蒸一下几分钟就熟，口感很不错，半",
+                  "author": "弄堂阿飛",
+                  "votes": 5,
+                  "date": "2021-01-29",
+                  "url": "https://zhuanlan.zhihu.com/p/347823856?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-2068722859950776299",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "新闻报道十份外卖五份是料理包做的,该如何看待这样的行业现状?",
+              "url": "https://www.zhihu.com/question/465090563/answer/2289848894?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:-7449219230215535577",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "新闻报道十份外卖五份是料理包做的,该如何看待这样的行业现状?",
+                  "text": "原创作者：秦.关中 2021年12月12日今日头条一篇题为：5块钱的料理包打败10000万中国厨师的文章一下子上了热搜，同时还引起了3700多条评论，两条不同意见的高赞评论相继排名第一和第二，紧随其后12月13日抖音也相继有两个不同意见的视",
+                  "author": "秦.关中",
+                  "votes": 2,
+                  "date": "2021-12-29",
+                  "url": "https://www.zhihu.com/question/465090563/answer/2289848894?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-7449219230215535577",
+                  "contentType": "Answer"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "这一年讨论多围绕外卖、口味和餐厅展开，是样本中占比最高的一类。"
+        },
+        {
+          "label": "家庭与便利",
+          "share": 0.2778,
+          "summary": "2021 年，5 条讨论归入「家庭与便利」，占本层样本 28%，主要涉及「方便」、「做饭」、「厨房」。",
+          "itemIds": [
+            "zhihu:8875730552229265188",
+            "zhihu:3371929087343644998",
+            "zhihu:2918154383145123396",
+            "zhihu:-6567698960607588357",
+            "zhihu:8996939720747107421"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "居家囤粮指南 | 国货之光!2026年值得囤的冷冻预制菜品牌 / 速食半成品品牌推荐",
+              "url": "https://zhuanlan.zhihu.com/p/438447030?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 203,
+              "itemId": "zhihu:8875730552229265188",
+              "contentType": "Article"
+            },
+            {
+              "title": "2022年半成品年夜饭推荐!半成品年夜饭吃什么好?年夜饭半成品菜单菜谱有什么?值得收藏的年夜饭必备菜",
+              "url": "https://zhuanlan.zhihu.com/p/349927082?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 25,
+              "itemId": "zhihu:3371929087343644998",
+              "contentType": "Article"
+            },
+            {
+              "title": "半成品菜品牌推荐|半成品美食方便菜哪个好|早餐吃什么?半成品披萨懒人速食手抓饼、油条、鸡胸肉、面汤",
+              "url": "https://zhuanlan.zhihu.com/p/352294871?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 19,
+              "itemId": "zhihu:2918154383145123396",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "居家囤粮指南 | 国货之光!2026年值得囤的冷冻预制菜品牌 / 速食半成品品牌推荐",
+              "text": "虽然“家的味道”不可比拟，但预制菜真的是厨房小白的救星！尤其居家或特殊场合想小露一手，预制菜的优势就更明显，既能速度出餐，卖相又不露怯，从零基础到厨艺巅峰，分分钟～ 如果你对预制菜这个名字感觉陌生，那可以简单理解成通过加热或简单煎炒就能吃的",
+              "author": "宝藏小井",
+              "votes": 203,
+              "date": "2021-12-11",
+              "url": "https://zhuanlan.zhihu.com/p/438447030?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:8875730552229265188",
+              "contentType": "Article"
+            },
+            {
+              "title": "2022年半成品年夜饭推荐!半成品年夜饭吃什么好?年夜饭半成品菜单菜谱有什么?值得收藏的年夜饭必备菜",
+              "text": "年夜饭半成品首当其冲。今年受疫情影响，各地都响应号召，鼓励就地过年，面对补贴的实在，再加上假期时长也短，也就响应政策就地过年了。对于像我们这种不会做饭的小青年，面对即将到来的新年，要想吃上一顿有仪式感的年夜饭，还真得准备一些半成品年夜饭，到",
+              "author": "爱吃年夜饭",
+              "votes": 25,
+              "date": "2021-02-08",
+              "url": "https://zhuanlan.zhihu.com/p/349927082?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:3371929087343644998",
+              "contentType": "Article"
+            },
+            {
+              "title": "半成品菜品牌推荐|半成品美食方便菜哪个好|早餐吃什么?半成品披萨懒人速食手抓饼、油条、鸡胸肉、面汤",
+              "text": "高端些就是蟹状元和上海老饭店了，做了很多年，口碑满满，送礼自用都很合适。 一、半成品菜品牌、速食食品牌推荐 1、湘鄂情(目前只在上海和广州可以购买，其他地区暂时无法选购) 特色五道菜：梅菜扣肉、珍珠丸子、鱼香肉丝、小米海参粥和香锅鸭。 食用",
+              "author": "爱吃年夜饭",
+              "votes": 19,
+              "date": "2021-02-23",
+              "url": "https://zhuanlan.zhihu.com/p/352294871?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:2918154383145123396",
+              "contentType": "Article"
+            },
+            {
+              "title": "2023年夜饭吃什么?不回家过年年夜饭半成品菜单推荐。",
+              "text": "今年虽然已经放开了管控，能回家的尽量都回家过年，但是很多人留在了归属地过年，少了爸爸妈妈亲自做的年夜饭，确实不是滋味。 但是一个人在外面，没有了爸妈在家里默默的准备，也不要亏待自己哦 如果自己会下厨的，自己也可以准备一顿饱含故乡和时光味道的",
+              "author": "little 5",
+              "votes": 13,
+              "date": "2021-02-01",
+              "url": "https://zhuanlan.zhihu.com/p/348633817?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-6567698960607588357",
+              "contentType": "Article"
+            },
+            {
+              "title": "有什么速食料理包推荐?",
+              "text": "速食，怎么方便怎么来。咱就开整 老少爷们们，大姐大妹纸们 看看看，买买买，冲冲冲 1.松屋 熟制牛肉料理包135g*3袋 日式牛丼饭料理包 成品速食菜方便菜 加热即食熟菜 速冻快手菜肴包 2.米小福常温料理包10款试吃组合1920g外卖堂食",
+              "author": "沐也",
+              "votes": 4,
+              "date": "2021-10-20",
+              "url": "https://www.zhihu.com/question/474207504/answer/2179471481?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:8996939720747107421",
+              "contentType": "Answer"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "居家囤粮指南 | 国货之光!2026年值得囤的冷冻预制菜品牌 / 速食半成品品牌推荐",
+              "url": "https://zhuanlan.zhihu.com/p/438447030?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 203,
+              "itemId": "zhihu:8875730552229265188",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "居家囤粮指南 | 国货之光!2026年值得囤的冷冻预制菜品牌 / 速食半成品品牌推荐",
+                  "text": "虽然“家的味道”不可比拟，但预制菜真的是厨房小白的救星！尤其居家或特殊场合想小露一手，预制菜的优势就更明显，既能速度出餐，卖相又不露怯，从零基础到厨艺巅峰，分分钟～ 如果你对预制菜这个名字感觉陌生，那可以简单理解成通过加热或简单煎炒就能吃的",
+                  "author": "宝藏小井",
+                  "votes": 203,
+                  "date": "2021-12-11",
+                  "url": "https://zhuanlan.zhihu.com/p/438447030?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:8875730552229265188",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2022年半成品年夜饭推荐!半成品年夜饭吃什么好?年夜饭半成品菜单菜谱有什么?值得收藏的年夜饭必备菜",
+              "url": "https://zhuanlan.zhihu.com/p/349927082?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 25,
+              "itemId": "zhihu:3371929087343644998",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2022年半成品年夜饭推荐!半成品年夜饭吃什么好?年夜饭半成品菜单菜谱有什么?值得收藏的年夜饭必备菜",
+                  "text": "年夜饭半成品首当其冲。今年受疫情影响，各地都响应号召，鼓励就地过年，面对补贴的实在，再加上假期时长也短，也就响应政策就地过年了。对于像我们这种不会做饭的小青年，面对即将到来的新年，要想吃上一顿有仪式感的年夜饭，还真得准备一些半成品年夜饭，到",
+                  "author": "爱吃年夜饭",
+                  "votes": 25,
+                  "date": "2021-02-08",
+                  "url": "https://zhuanlan.zhihu.com/p/349927082?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:3371929087343644998",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "半成品菜品牌推荐|半成品美食方便菜哪个好|早餐吃什么?半成品披萨懒人速食手抓饼、油条、鸡胸肉、面汤",
+              "url": "https://zhuanlan.zhihu.com/p/352294871?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 19,
+              "itemId": "zhihu:2918154383145123396",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "半成品菜品牌推荐|半成品美食方便菜哪个好|早餐吃什么?半成品披萨懒人速食手抓饼、油条、鸡胸肉、面汤",
+                  "text": "高端些就是蟹状元和上海老饭店了，做了很多年，口碑满满，送礼自用都很合适。 一、半成品菜品牌、速食食品牌推荐 1、湘鄂情(目前只在上海和广州可以购买，其他地区暂时无法选购) 特色五道菜：梅菜扣肉、珍珠丸子、鱼香肉丝、小米海参粥和香锅鸭。 食用",
+                  "author": "爱吃年夜饭",
+                  "votes": 19,
+                  "date": "2021-02-23",
+                  "url": "https://zhuanlan.zhihu.com/p/352294871?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:2918154383145123396",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2023年夜饭吃什么?不回家过年年夜饭半成品菜单推荐。",
+              "url": "https://zhuanlan.zhihu.com/p/348633817?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 13,
+              "itemId": "zhihu:-6567698960607588357",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2023年夜饭吃什么?不回家过年年夜饭半成品菜单推荐。",
+                  "text": "今年虽然已经放开了管控，能回家的尽量都回家过年，但是很多人留在了归属地过年，少了爸爸妈妈亲自做的年夜饭，确实不是滋味。 但是一个人在外面，没有了爸妈在家里默默的准备，也不要亏待自己哦 如果自己会下厨的，自己也可以准备一顿饱含故乡和时光味道的",
+                  "author": "little 5",
+                  "votes": 13,
+                  "date": "2021-02-01",
+                  "url": "https://zhuanlan.zhihu.com/p/348633817?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-6567698960607588357",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "有什么速食料理包推荐?",
+              "url": "https://www.zhihu.com/question/474207504/answer/2179471481?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 4,
+              "itemId": "zhihu:8996939720747107421",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "有什么速食料理包推荐?",
+                  "text": "速食，怎么方便怎么来。咱就开整 老少爷们们，大姐大妹纸们 看看看，买买买，冲冲冲 1.松屋 熟制牛肉料理包135g*3袋 日式牛丼饭料理包 成品速食菜方便菜 加热即食熟菜 速冻快手菜肴包 2.米小福常温料理包10款试吃组合1920g外卖堂食",
+                  "author": "沐也",
+                  "votes": 4,
+                  "date": "2021-10-20",
+                  "url": "https://www.zhihu.com/question/474207504/answer/2179471481?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:8996939720747107421",
+                  "contentType": "Answer"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "方便、做饭、厨房是这一类的关键词，讨论偏向日常使用场景。"
+        },
+        {
+          "label": "行业与标准",
+          "share": 0.1667,
+          "summary": "2021 年，3 条讨论归入「行业与标准」，占本层样本 17%，主要涉及「行业」、「标准」、「企业」。",
+          "itemIds": [
+            "zhihu:3210090419464577991",
+            "zhihu:466607888910993621",
+            "zhihu:-1296624572188193294"
+          ],
+          "color": "#5B6C8F",
+          "questions": [
+            {
+              "title": "2021中国预制菜TOP10:味知香、安井、圣农、盖世等上榜",
+              "url": "https://zhuanlan.zhihu.com/p/451493351?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 6,
+              "itemId": "zhihu:3210090419464577991",
+              "contentType": "Article"
+            },
+            {
+              "title": "2021年度半成品菜行业品牌",
+              "url": "https://zhuanlan.zhihu.com/p/447472458?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 3,
+              "itemId": "zhihu:466607888910993621",
+              "contentType": "Article"
+            },
+            {
+              "title": "2021年爆火的餐饮好项目!做这一个项目就够了!",
+              "url": "https://zhuanlan.zhihu.com/p/369870079?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:-1296624572188193294",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2021中国预制菜TOP10:味知香、安井、圣农、盖世等上榜",
+              "text": "来源：餐宝典 近日，餐饮大数据研究与测评机构NCBD（餐宝典）正式发布“2021中国预制菜TOP10”榜单。本榜单由NCBD（餐宝典）依据企业综合实力、所服务客户知名度、客户数量、产品竞争力、创新性、媒体传播等指标，结合分析师评价选出。 上",
+              "author": "知乎用户",
+              "votes": 6,
+              "date": "2021-12-30",
+              "url": "https://zhuanlan.zhihu.com/p/451493351?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:3210090419464577991",
+              "contentType": "Article"
+            },
+            {
+              "title": "2021年度半成品菜行业品牌",
+              "text": "亚洲渔港（ASA），成立于2002年，标准化生鲜餐饮食材品牌供应商。公司依托供应链优势，为国内外众多知名餐饮企业/连锁超市提供生鲜食材一站式解决方案。业务涵盖集约化采购、标准化研发生产、冷链仓储物流、渠道运营、电商销售等领域，产品线囊括海水",
+              "author": "品牌之星",
+              "votes": 3,
+              "date": "2021-12-20",
+              "url": "https://zhuanlan.zhihu.com/p/447472458?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:466607888910993621",
+              "contentType": "Article"
+            },
+            {
+              "title": "2021年爆火的餐饮好项目!做这一个项目就够了!",
+              "text": "2021年最容易火爆的餐饮合作好项目！餐饮行业经过了多年的发展，越来越趋向于专业化、标准化！2021年有哪些餐饮合作的好项目呢？半成品菜是净菜与核心料包的结合，不论是从成本还是在产品价值上，半成品菜都要远远优势于净菜，也是因为如此，饭店、商",
+              "author": "知乎用户GgH5NE",
+              "votes": 1,
+              "date": "2021-05-05",
+              "url": "https://zhuanlan.zhihu.com/p/369870079?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1296624572188193294",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2021中国预制菜TOP10:味知香、安井、圣农、盖世等上榜",
+              "url": "https://zhuanlan.zhihu.com/p/451493351?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 6,
+              "itemId": "zhihu:3210090419464577991",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2021中国预制菜TOP10:味知香、安井、圣农、盖世等上榜",
+                  "text": "来源：餐宝典 近日，餐饮大数据研究与测评机构NCBD（餐宝典）正式发布“2021中国预制菜TOP10”榜单。本榜单由NCBD（餐宝典）依据企业综合实力、所服务客户知名度、客户数量、产品竞争力、创新性、媒体传播等指标，结合分析师评价选出。 上",
+                  "author": "知乎用户",
+                  "votes": 6,
+                  "date": "2021-12-30",
+                  "url": "https://zhuanlan.zhihu.com/p/451493351?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:3210090419464577991",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2021年度半成品菜行业品牌",
+              "url": "https://zhuanlan.zhihu.com/p/447472458?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 3,
+              "itemId": "zhihu:466607888910993621",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2021年度半成品菜行业品牌",
+                  "text": "亚洲渔港（ASA），成立于2002年，标准化生鲜餐饮食材品牌供应商。公司依托供应链优势，为国内外众多知名餐饮企业/连锁超市提供生鲜食材一站式解决方案。业务涵盖集约化采购、标准化研发生产、冷链仓储物流、渠道运营、电商销售等领域，产品线囊括海水",
+                  "author": "品牌之星",
+                  "votes": 3,
+                  "date": "2021-12-20",
+                  "url": "https://zhuanlan.zhihu.com/p/447472458?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:466607888910993621",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2021年爆火的餐饮好项目!做这一个项目就够了!",
+              "url": "https://zhuanlan.zhihu.com/p/369870079?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:-1296624572188193294",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2021年爆火的餐饮好项目!做这一个项目就够了!",
+                  "text": "2021年最容易火爆的餐饮合作好项目！餐饮行业经过了多年的发展，越来越趋向于专业化、标准化！2021年有哪些餐饮合作的好项目呢？半成品菜是净菜与核心料包的结合，不论是从成本还是在产品价值上，半成品菜都要远远优势于净菜，也是因为如此，饭店、商",
+                  "author": "知乎用户GgH5NE",
+                  "votes": 1,
+                  "date": "2021-05-05",
+                  "url": "https://zhuanlan.zhihu.com/p/369870079?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1296624572188193294",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "涉及行业、标准和企业的讨论在这一年样本中占比不高。"
+        },
+        {
+          "label": "其他讨论",
+          "share": 0.0556,
+          "summary": "2021 年，1 条讨论归入「其他讨论」，占本层样本 6%。",
+          "itemIds": [
+            "zhihu:3533866937470740586"
+          ],
+          "color": "#9C4A4A",
+          "questions": [
+            {
+              "title": "年夜饭的话用淘宝上的那种半成品菜怎么样,有推荐吗?",
+              "url": "https://www.zhihu.com/question/54352478/answer/1678525799?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 17,
+              "itemId": "zhihu:3533866937470740586",
+              "contentType": "Answer"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "年夜饭的话用淘宝上的那种半成品菜怎么样,有推荐吗?",
+              "text": "2022年1月16日 更新 可以选择大牌子的半成品菜，如当地的大酒店推出的半成品年夜饭，也可以选择一下其他城市的地方特色。现在冷链技术已经很成熟了，不用担心。下面是销量比较好，且知名的半成品家宴。 一、方琼代言的谷言家宴 六斤多的重量，现在",
+              "author": "爱吃年夜饭",
+              "votes": 17,
+              "date": "2021-01-15",
+              "url": "https://www.zhihu.com/question/54352478/answer/1678525799?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:3533866937470740586",
+              "contentType": "Answer"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "年夜饭的话用淘宝上的那种半成品菜怎么样,有推荐吗?",
+              "url": "https://www.zhihu.com/question/54352478/answer/1678525799?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 17,
+              "itemId": "zhihu:3533866937470740586",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "年夜饭的话用淘宝上的那种半成品菜怎么样,有推荐吗?",
+                  "text": "2022年1月16日 更新 可以选择大牌子的半成品菜，如当地的大酒店推出的半成品年夜饭，也可以选择一下其他城市的地方特色。现在冷链技术已经很成熟了，不用担心。下面是销量比较好，且知名的半成品家宴。 一、方琼代言的谷言家宴 六斤多的重量，现在",
+                  "author": "爱吃年夜饭",
+                  "votes": 17,
+                  "date": "2021-01-15",
+                  "url": "https://www.zhihu.com/question/54352478/answer/1678525799?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:3533866937470740586",
+                  "contentType": "Answer"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "少量讨论未归入上述类别。"
+        }
+      ],
+      "newTerms": [],
+      "fadedTerms": [],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "continuation",
+        "headline": "「消费与体验」仍是讨论主线",
+        "explanation": "2021 年，9 条讨论归入「消费与体验」，占本层样本 50%，主要涉及「外卖」、「口味」、「餐厅」。",
+        "tension": null,
+        "watch": null,
+        "evidenceIds": [
+          "zhihu:-2734816125366547379",
+          "zhihu:6530756524504549452",
+          "zhihu:-623172218397951129",
+          "zhihu:9140000589690992918",
+          "zhihu:-7449219230215535577",
+          "zhihu:6547324814348061440",
+          "zhihu:8555158634170399916",
+          "zhihu:3540642079355107212",
+          "zhihu:-2068722859950776299"
+        ],
+        "confidence": "medium"
+      },
+      "questions": [
+        {
+          "title": "使用料理包成外卖普遍现象,部分成本低至 3 元,保质期长达一年半。你能接受这样的外卖吗?",
+          "url": "https://www.zhihu.com/question/461747523/answer/1910715753?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 2436,
+          "itemId": "zhihu:-2734816125366547379",
+          "contentType": "Answer"
+        },
+        {
+          "title": "居家囤粮指南 | 国货之光!2026年值得囤的冷冻预制菜品牌 / 速食半成品品牌推荐",
+          "url": "https://zhuanlan.zhihu.com/p/438447030?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 203,
+          "itemId": "zhihu:8875730552229265188",
+          "contentType": "Article"
+        },
+        {
+          "title": "2021年料理包时代自救指南",
+          "url": "https://zhuanlan.zhihu.com/p/380061798?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 74,
+          "itemId": "zhihu:6530756524504549452",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "使用料理包成外卖普遍现象,部分成本低至 3 元,保质期长达一年半。你能接受这样的外卖吗?",
+          "text": "补充一下利益相关啊：我昨天吃了料理包今天也吃了料理包，冰箱里现在还冻着若干料理包，这算不算利益贼相关？[白眼] 1.这个高赞回答非常不专业，拿谣言当论据，恶意抹黑我以及整个营养师群体，应该修改并道歉↓ 使用料理包成外卖普遍现象，部分成本低至",
+          "author": "芝麻酱",
+          "votes": 2436,
+          "date": "2021-05-28",
+          "url": "https://www.zhihu.com/question/461747523/answer/1910715753?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-2734816125366547379",
+          "contentType": "Answer"
+        },
+        {
+          "title": "居家囤粮指南 | 国货之光!2026年值得囤的冷冻预制菜品牌 / 速食半成品品牌推荐",
+          "text": "虽然“家的味道”不可比拟，但预制菜真的是厨房小白的救星！尤其居家或特殊场合想小露一手，预制菜的优势就更明显，既能速度出餐，卖相又不露怯，从零基础到厨艺巅峰，分分钟～ 如果你对预制菜这个名字感觉陌生，那可以简单理解成通过加热或简单煎炒就能吃的",
+          "author": "宝藏小井",
+          "votes": 203,
+          "date": "2021-12-11",
+          "url": "https://zhuanlan.zhihu.com/p/438447030?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:8875730552229265188",
+          "contentType": "Article"
+        },
+        {
+          "title": "2021年料理包时代自救指南",
+          "text": "吃饭重不重要？ 25岁北漂青年，租了一个没厨房的蜗居合租房，吃了两个月外卖吃死了！ 最初是偶尔轻微食物中毒，肠胃坏掉，动不动就跑厕所，夜里睡眠坏了，精神衰弱。 随后体质在肉眼可见的速度下降低，皮肤拉垮，变胖，精神消瘦。 最后终于在一次外卖饮",
+          "author": "VirtusYoung",
+          "votes": 74,
+          "date": "2021-06-12",
+          "url": "https://zhuanlan.zhihu.com/p/380061798?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:6530756524504549452",
+          "contentType": "Article"
+        },
+        {
+          "title": "2022年半成品年夜饭推荐!半成品年夜饭吃什么好?年夜饭半成品菜单菜谱有什么?值得收藏的年夜饭必备菜",
+          "text": "年夜饭半成品首当其冲。今年受疫情影响，各地都响应号召，鼓励就地过年，面对补贴的实在，再加上假期时长也短，也就响应政策就地过年了。对于像我们这种不会做饭的小青年，面对即将到来的新年，要想吃上一顿有仪式感的年夜饭，还真得准备一些半成品年夜饭，到",
+          "author": "爱吃年夜饭",
+          "votes": 25,
+          "date": "2021-02-08",
+          "url": "https://zhuanlan.zhihu.com/p/349927082?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:3371929087343644998",
+          "contentType": "Article"
+        },
+        {
+          "title": "半成品菜品牌推荐|半成品美食方便菜哪个好|早餐吃什么?半成品披萨懒人速食手抓饼、油条、鸡胸肉、面汤",
+          "text": "高端些就是蟹状元和上海老饭店了，做了很多年，口碑满满，送礼自用都很合适。 一、半成品菜品牌、速食食品牌推荐 1、湘鄂情(目前只在上海和广州可以购买，其他地区暂时无法选购) 特色五道菜：梅菜扣肉、珍珠丸子、鱼香肉丝、小米海参粥和香锅鸭。 食用",
+          "author": "爱吃年夜饭",
+          "votes": 19,
+          "date": "2021-02-23",
+          "url": "https://zhuanlan.zhihu.com/p/352294871?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:2918154383145123396",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "2021 年关于预制菜的讨论里，消费与体验是主线，外卖、口味、餐厅被反复提到；家庭与便利也占一定比例，行业与标准的声音还不多。"
+    },
+    {
+      "year": 2022,
+      "sampleCount": 29,
+      "themes": [
+        {
+          "label": "行业与标准",
+          "share": 0.4828,
+          "summary": "2022 年，14 条讨论归入「行业与标准」，占本层样本 48%，主要涉及「行业」、「企业」、「产业」。",
+          "itemIds": [
+            "zhihu:-1426844148795187186",
+            "zhihu:-6191484254795538342",
+            "zhihu:-3061828962549195658",
+            "zhihu:185697633595165948",
+            "zhihu:-885430481157620291",
+            "zhihu:-7836569864828925647",
+            "zhihu:7626622197961710996",
+            "zhihu:-8175990309881257797",
+            "zhihu:4911193062733548675",
+            "zhihu:-4784233403111789584",
+            "zhihu:-3927319194042430012",
+            "zhihu:-471841045272228547",
+            "zhihu:-7514013522227406718",
+            "zhihu:4505425636772833809"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "2026年最新TOP预制菜品牌推荐:预制菜哪个品牌好?",
+              "url": "https://zhuanlan.zhihu.com/p/501409421?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 425,
+              "itemId": "zhihu:-1426844148795187186",
+              "contentType": "Article"
+            },
+            {
+              "title": "2022年预制菜行业竞品分析及预制菜项目创业计划书",
+              "url": "https://zhuanlan.zhihu.com/p/480801884?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 61,
+              "itemId": "zhihu:-6191484254795538342",
+              "contentType": "Article"
+            },
+            {
+              "title": "爆火的预制菜,深度分析预制菜产业的现状和未来趋势",
+              "url": "https://zhuanlan.zhihu.com/p/507702328?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 53,
+              "itemId": "zhihu:-3061828962549195658",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2026年最新TOP预制菜品牌推荐:预制菜哪个品牌好?",
+              "text": "知味观 品牌：成立于1998年，隶属于杭州饮食服务集团，专业从事青团、粽子、月饼、速冻点心、传统糕点等食品生产加工和销售的综合性企业。公司拥有150m省级农业企业科技研发中心和优秀的研发团队，在做好各式传统产品的同时，追求产品改良和创新。 ",
+              "author": "过日子的土豆",
+              "votes": 425,
+              "date": "2022-04-19",
+              "url": "https://zhuanlan.zhihu.com/p/501409421?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1426844148795187186",
+              "contentType": "Article"
+            },
+            {
+              "title": "2022年预制菜行业竞品分析及预制菜项目创业计划书",
+              "text": "1.20210809-光大证券-味知香-605089-投资价值分析报告：预制菜新秀，顺水泛轻舟.pdf 2.20210909-安信证券-其他食品行业海外公司巡礼系列：日本冷冻预制菜龙头日冷.pdf 3.20211105-柠檬品牌社-消费行业",
+              "author": "朱宝",
+              "votes": 61,
+              "date": "2022-03-14",
+              "url": "https://zhuanlan.zhihu.com/p/480801884?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-6191484254795538342",
+              "contentType": "Article"
+            },
+            {
+              "title": "爆火的预制菜,深度分析预制菜产业的现状和未来趋势",
+              "text": "预制菜为什么这么火爆？这个产业当下有哪些独特表现？未来又会出现哪些发展趋势？ 01 市场现状：热、散、大、新 长期关注预制菜产业的研究和发展，深入采访赛道内的企业、经销商和产业链人士，通过对市场的观察分析，总结出当前预制菜产业的市场现状，简",
+              "author": "知乎用户",
+              "votes": 53,
+              "date": "2022-04-30",
+              "url": "https://zhuanlan.zhihu.com/p/507702328?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-3061828962549195658",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜调研报告",
+              "text": "2.受新一轮新冠疫情影响，消费者的储备食物意识开始崛起，囤粮随疫情防控进入常态化，但是囤粮就会有食物不能长期储存和口味单一的问题，预制菜凭借烹饪简单快捷，便于存储的优势，逐渐成为了购物车里的新宠 预制菜行业现状 近年来我国预制菜大受欢迎，因",
+              "author": "知乎用户",
+              "votes": 40,
+              "date": "2022-07-26",
+              "url": "https://zhuanlan.zhihu.com/p/546212707?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:185697633595165948",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜-行业研究",
+              "text": "预制菜行业发展现状分析 懒宅经济-推动-预制菜行业高速发展 近年来，伴随“懒宅经济”的发展，预制菜开始从大型连锁餐饮企业的中央厨房渗透到外卖餐饮平台， 并逐渐从 B 端走向 C 端。今年双 11 期间，预制菜成为各大平台销售爆款，包括半成品",
+              "author": "知乎用户",
+              "votes": 27,
+              "date": "2022-01-23",
+              "url": "https://zhuanlan.zhihu.com/p/460957978?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-885430481157620291",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2026年最新TOP预制菜品牌推荐:预制菜哪个品牌好?",
+              "url": "https://zhuanlan.zhihu.com/p/501409421?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 425,
+              "itemId": "zhihu:-1426844148795187186",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2026年最新TOP预制菜品牌推荐:预制菜哪个品牌好?",
+                  "text": "知味观 品牌：成立于1998年，隶属于杭州饮食服务集团，专业从事青团、粽子、月饼、速冻点心、传统糕点等食品生产加工和销售的综合性企业。公司拥有150m省级农业企业科技研发中心和优秀的研发团队，在做好各式传统产品的同时，追求产品改良和创新。 ",
+                  "author": "过日子的土豆",
+                  "votes": 425,
+                  "date": "2022-04-19",
+                  "url": "https://zhuanlan.zhihu.com/p/501409421?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1426844148795187186",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2022年预制菜行业竞品分析及预制菜项目创业计划书",
+              "url": "https://zhuanlan.zhihu.com/p/480801884?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 61,
+              "itemId": "zhihu:-6191484254795538342",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2022年预制菜行业竞品分析及预制菜项目创业计划书",
+                  "text": "1.20210809-光大证券-味知香-605089-投资价值分析报告：预制菜新秀，顺水泛轻舟.pdf 2.20210909-安信证券-其他食品行业海外公司巡礼系列：日本冷冻预制菜龙头日冷.pdf 3.20211105-柠檬品牌社-消费行业",
+                  "author": "朱宝",
+                  "votes": 61,
+                  "date": "2022-03-14",
+                  "url": "https://zhuanlan.zhihu.com/p/480801884?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-6191484254795538342",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "爆火的预制菜,深度分析预制菜产业的现状和未来趋势",
+              "url": "https://zhuanlan.zhihu.com/p/507702328?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 53,
+              "itemId": "zhihu:-3061828962549195658",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "爆火的预制菜,深度分析预制菜产业的现状和未来趋势",
+                  "text": "预制菜为什么这么火爆？这个产业当下有哪些独特表现？未来又会出现哪些发展趋势？ 01 市场现状：热、散、大、新 长期关注预制菜产业的研究和发展，深入采访赛道内的企业、经销商和产业链人士，通过对市场的观察分析，总结出当前预制菜产业的市场现状，简",
+                  "author": "知乎用户",
+                  "votes": 53,
+                  "date": "2022-04-30",
+                  "url": "https://zhuanlan.zhihu.com/p/507702328?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-3061828962549195658",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "预制菜调研报告",
+              "url": "https://zhuanlan.zhihu.com/p/546212707?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 40,
+              "itemId": "zhihu:185697633595165948",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "预制菜调研报告",
+                  "text": "2.受新一轮新冠疫情影响，消费者的储备食物意识开始崛起，囤粮随疫情防控进入常态化，但是囤粮就会有食物不能长期储存和口味单一的问题，预制菜凭借烹饪简单快捷，便于存储的优势，逐渐成为了购物车里的新宠 预制菜行业现状 近年来我国预制菜大受欢迎，因",
+                  "author": "知乎用户",
+                  "votes": 40,
+                  "date": "2022-07-26",
+                  "url": "https://zhuanlan.zhihu.com/p/546212707?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:185697633595165948",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "预制菜-行业研究",
+              "url": "https://zhuanlan.zhihu.com/p/460957978?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 27,
+              "itemId": "zhihu:-885430481157620291",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "预制菜-行业研究",
+                  "text": "预制菜行业发展现状分析 懒宅经济-推动-预制菜行业高速发展 近年来，伴随“懒宅经济”的发展，预制菜开始从大型连锁餐饮企业的中央厨房渗透到外卖餐饮平台， 并逐渐从 B 端走向 C 端。今年双 11 期间，预制菜成为各大平台销售爆款，包括半成品",
+                  "author": "知乎用户",
+                  "votes": 27,
+                  "date": "2022-01-23",
+                  "url": "https://zhuanlan.zhihu.com/p/460957978?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-885430481157620291",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "行业、企业、产业是这一类的核心词，占比接近一半。"
+        },
+        {
+          "label": "消费与体验",
+          "share": 0.2414,
+          "summary": "2022 年，7 条讨论归入「消费与体验」，占本层样本 24%，主要涉及「外卖」、「口味」、「好吃」。",
+          "itemIds": [
+            "zhihu:-8421694529579427083",
+            "zhihu:9184351069643223118",
+            "zhihu:-2786636787671696207",
+            "zhihu:6041336947260706956",
+            "zhihu:7876001465412198101",
+            "zhihu:-2971673360689110289",
+            "zhihu:5073287389189481788"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "用外卖料理包做美团外卖能赚钱吗?",
+              "url": "https://www.zhihu.com/question/455136133/answer/2483185624?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 127,
+              "itemId": "zhihu:-8421694529579427083",
+              "contentType": "Answer"
+            },
+            {
+              "title": "2022中国预制菜品牌百强榜发布 2022年预制菜品牌有哪些",
+              "url": "https://zhuanlan.zhihu.com/p/528321776?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 10,
+              "itemId": "zhihu:9184351069643223118",
+              "contentType": "Article"
+            },
+            {
+              "title": "你说没吃过预制菜?餐馆老板表示“我不信”",
+              "url": "https://zhuanlan.zhihu.com/p/555486404?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-2786636787671696207",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "用外卖料理包做美团外卖能赚钱吗?",
+              "text": "2022年的餐饮业是绕不开料理包和预制菜这两样东西了，尤其是外卖行业。本篇文章不是软文，只是跟大家重新梳理一下料理包这个概念，因为这已经是大势所趋，无可逃避了。 有一件事可能会颠覆那些讲究现炒的餐饮店老板的认知，那就是：在美团和饿了么你的的",
+              "author": "老斯基-外卖玩家",
+              "votes": 127,
+              "date": "2022-05-13",
+              "url": "https://www.zhihu.com/question/455136133/answer/2483185624?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-8421694529579427083",
+              "contentType": "Answer"
+            },
+            {
+              "title": "2022中国预制菜品牌百强榜发布 2022年预制菜品牌有哪些",
+              "text": "总第 022期 预制菜 半成品 | 文 随着我国经济的飞速发展，居民生活节奏的加快，预制菜走向大众的视野。尤其在上海疫情物资如此紧张的当下，预制菜更是各个“团长”和居民们口口相传的紧俏物资。市场规模的扩大促使各品牌闻“香”而来，强势入局预制",
+              "author": "农村自建房",
+              "votes": 10,
+              "date": "2022-06-13",
+              "url": "https://zhuanlan.zhihu.com/p/528321776?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:9184351069643223118",
+              "contentType": "Article"
+            },
+            {
+              "title": "你说没吃过预制菜?餐馆老板表示“我不信”",
+              "text": "说起预制菜，很多消费者可能会说只听说过但没吃到过。实际上，只要你下过馆子或者点过外卖，就很可能吃到过预制菜。 预制菜也叫料理包，就是将可食用原料经过预加工，制成的半成品或成品产品。这些半成品或成品可能会使用食品添加剂，因此，具有保质期长、食",
+              "author": "苍穹利刃",
+              "votes": 0,
+              "date": "2022-08-19",
+              "url": "https://zhuanlan.zhihu.com/p/555486404?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-2786636787671696207",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜的2022,有几家能够迎来下一个春节?",
+              "text": "不过，与程晓等预制菜的年轻支持者不同，多次品尝预制菜之后的思思认为，目前很多预制菜不好吃且不新鲜，“这些批量生产的预制菜并不算美味，还缺乏烟火气，与普通外卖有何区别？” 跨年夜，00后大学生思思在室友的撺掇下第一次尝试了预制菜。俩人叫上了几",
+              "author": "懂懂笔记",
+              "votes": 0,
+              "date": "2022-02-14",
+              "url": "https://zhuanlan.zhihu.com/p/467281004?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:6041336947260706956",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜成2022“新宠”,背后“槽点”也不少!",
+              "text": "爱尝鲜的天津市民程女士今年春节期间请朋友来家里聚餐，在某品牌网上店铺买了一份花胶鸡海鲜打边炉。她满怀期待地在朋友面前展示买到的新玩意，结果有种被骗的感觉，“分量少、口味差，还不如一份30元的自热小火锅”。 “95后”孙初买了被“种草”许久的",
+              "author": "农村自建房",
+              "votes": 0,
+              "date": "2022-02-12",
+              "url": "https://zhuanlan.zhihu.com/p/466643947?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:7876001465412198101",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "用外卖料理包做美团外卖能赚钱吗?",
+              "url": "https://www.zhihu.com/question/455136133/answer/2483185624?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 127,
+              "itemId": "zhihu:-8421694529579427083",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "用外卖料理包做美团外卖能赚钱吗?",
+                  "text": "2022年的餐饮业是绕不开料理包和预制菜这两样东西了，尤其是外卖行业。本篇文章不是软文，只是跟大家重新梳理一下料理包这个概念，因为这已经是大势所趋，无可逃避了。 有一件事可能会颠覆那些讲究现炒的餐饮店老板的认知，那就是：在美团和饿了么你的的",
+                  "author": "老斯基-外卖玩家",
+                  "votes": 127,
+                  "date": "2022-05-13",
+                  "url": "https://www.zhihu.com/question/455136133/answer/2483185624?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-8421694529579427083",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "2022中国预制菜品牌百强榜发布 2022年预制菜品牌有哪些",
+              "url": "https://zhuanlan.zhihu.com/p/528321776?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 10,
+              "itemId": "zhihu:9184351069643223118",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2022中国预制菜品牌百强榜发布 2022年预制菜品牌有哪些",
+                  "text": "总第 022期 预制菜 半成品 | 文 随着我国经济的飞速发展，居民生活节奏的加快，预制菜走向大众的视野。尤其在上海疫情物资如此紧张的当下，预制菜更是各个“团长”和居民们口口相传的紧俏物资。市场规模的扩大促使各品牌闻“香”而来，强势入局预制",
+                  "author": "农村自建房",
+                  "votes": 10,
+                  "date": "2022-06-13",
+                  "url": "https://zhuanlan.zhihu.com/p/528321776?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:9184351069643223118",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "你说没吃过预制菜?餐馆老板表示“我不信”",
+              "url": "https://zhuanlan.zhihu.com/p/555486404?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-2786636787671696207",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "你说没吃过预制菜?餐馆老板表示“我不信”",
+                  "text": "说起预制菜，很多消费者可能会说只听说过但没吃到过。实际上，只要你下过馆子或者点过外卖，就很可能吃到过预制菜。 预制菜也叫料理包，就是将可食用原料经过预加工，制成的半成品或成品产品。这些半成品或成品可能会使用食品添加剂，因此，具有保质期长、食",
+                  "author": "苍穹利刃",
+                  "votes": 0,
+                  "date": "2022-08-19",
+                  "url": "https://zhuanlan.zhihu.com/p/555486404?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-2786636787671696207",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "预制菜的2022,有几家能够迎来下一个春节?",
+              "url": "https://zhuanlan.zhihu.com/p/467281004?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:6041336947260706956",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "预制菜的2022,有几家能够迎来下一个春节?",
+                  "text": "不过，与程晓等预制菜的年轻支持者不同，多次品尝预制菜之后的思思认为，目前很多预制菜不好吃且不新鲜，“这些批量生产的预制菜并不算美味，还缺乏烟火气，与普通外卖有何区别？” 跨年夜，00后大学生思思在室友的撺掇下第一次尝试了预制菜。俩人叫上了几",
+                  "author": "懂懂笔记",
+                  "votes": 0,
+                  "date": "2022-02-14",
+                  "url": "https://zhuanlan.zhihu.com/p/467281004?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:6041336947260706956",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "预制菜成2022“新宠”,背后“槽点”也不少!",
+              "url": "https://zhuanlan.zhihu.com/p/466643947?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:7876001465412198101",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "预制菜成2022“新宠”,背后“槽点”也不少!",
+                  "text": "爱尝鲜的天津市民程女士今年春节期间请朋友来家里聚餐，在某品牌网上店铺买了一份花胶鸡海鲜打边炉。她满怀期待地在朋友面前展示买到的新玩意，结果有种被骗的感觉，“分量少、口味差，还不如一份30元的自热小火锅”。 “95后”孙初买了被“种草”许久的",
+                  "author": "农村自建房",
+                  "votes": 0,
+                  "date": "2022-02-12",
+                  "url": "https://zhuanlan.zhihu.com/p/466643947?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:7876001465412198101",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "外卖、口味、好吃仍是讨论点，但热度较上一年回落。"
+        },
+        {
+          "label": "家庭与便利",
+          "share": 0.1034,
+          "summary": "2022 年，3 条讨论归入「家庭与便利」，占本层样本 10%，主要涉及「方便」、「省时」、「做饭」。",
+          "itemIds": [
+            "zhihu:7171790774616058183",
+            "zhihu:-3595638031896790773",
+            "zhihu:-2765776103798461265"
+          ],
+          "color": "#5B6C8F",
+          "questions": [
+            {
+              "title": "我们用预制菜做了一桌年夜饭——13款预制菜主观试吃报告",
+              "url": "https://zhuanlan.zhihu.com/p/462106844?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 73,
+              "itemId": "zhihu:7171790774616058183",
+              "contentType": "Article"
+            },
+            {
+              "title": "料理包“狗都不吃”,预制菜就是“真香”代替外卖的选择出现了?",
+              "url": "https://zhuanlan.zhihu.com/p/589918724?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-3595638031896790773",
+              "contentType": "Article"
+            },
+            {
+              "title": "2021年中国预制菜行业分析报告",
+              "url": "https://zhuanlan.zhihu.com/p/479376960?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-2765776103798461265",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "我们用预制菜做了一桌年夜饭——13款预制菜主观试吃报告",
+              "text": "在线拯救厨房小白、半小时搞定年夜饭、就地过年也潇洒……在虎年春节将至的当下，省时省力的预制菜正火速走红，成为年轻人餐桌的C位。 商务部数据显示，2021 网上年货节启动以来，年夜饭系类商品销售额同比增长96%，其中半成品增长380%以上。而",
+              "author": "消费者报道",
+              "votes": 73,
+              "date": "2022-01-26",
+              "url": "https://zhuanlan.zhihu.com/p/462106844?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:7171790774616058183",
+              "contentType": "Article"
+            },
+            {
+              "title": "料理包“狗都不吃”,预制菜就是“真香”代替外卖的选择出现了?",
+              "text": "前段时间，正合君受邀去一个基本不怎么做饭的朋友家吃饭，本来以为也就是简单的吃一口，没想到去了之后餐桌上小龙虾、小酥肉、鱼香肉丝各种“大菜”摆满了桌子，当时震惊的我心中冒出了一个想法“这小子去饭店干大厨了？”一开始朋友还不承认，一番逼问下才告",
+              "author": "正合知天下",
+              "votes": 0,
+              "date": "2022-12-07",
+              "url": "https://zhuanlan.zhihu.com/p/589918724?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-3595638031896790773",
+              "contentType": "Article"
+            },
+            {
+              "title": "2021年中国预制菜行业分析报告",
+              "text": "调研数据显示，节省时间是用户购买预制菜的主要目的，达71.9%，其次是美味和不喜欢做饭。艾媒咨询分析师认为，预制菜本质是减少菜品加工程序，方便用户更快捷地享用美食，七成用户购买预制菜的目的是节省时间，可见预制菜在C端存在较大的发展潜力。 7",
+              "author": "知乎用户",
+              "votes": 0,
+              "date": "2022-03-11",
+              "url": "https://zhuanlan.zhihu.com/p/479376960?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-2765776103798461265",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "我们用预制菜做了一桌年夜饭——13款预制菜主观试吃报告",
+              "url": "https://zhuanlan.zhihu.com/p/462106844?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 73,
+              "itemId": "zhihu:7171790774616058183",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "我们用预制菜做了一桌年夜饭——13款预制菜主观试吃报告",
+                  "text": "在线拯救厨房小白、半小时搞定年夜饭、就地过年也潇洒……在虎年春节将至的当下，省时省力的预制菜正火速走红，成为年轻人餐桌的C位。 商务部数据显示，2021 网上年货节启动以来，年夜饭系类商品销售额同比增长96%，其中半成品增长380%以上。而",
+                  "author": "消费者报道",
+                  "votes": 73,
+                  "date": "2022-01-26",
+                  "url": "https://zhuanlan.zhihu.com/p/462106844?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:7171790774616058183",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "料理包“狗都不吃”,预制菜就是“真香”代替外卖的选择出现了?",
+              "url": "https://zhuanlan.zhihu.com/p/589918724?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-3595638031896790773",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "料理包“狗都不吃”,预制菜就是“真香”代替外卖的选择出现了?",
+                  "text": "前段时间，正合君受邀去一个基本不怎么做饭的朋友家吃饭，本来以为也就是简单的吃一口，没想到去了之后餐桌上小龙虾、小酥肉、鱼香肉丝各种“大菜”摆满了桌子，当时震惊的我心中冒出了一个想法“这小子去饭店干大厨了？”一开始朋友还不承认，一番逼问下才告",
+                  "author": "正合知天下",
+                  "votes": 0,
+                  "date": "2022-12-07",
+                  "url": "https://zhuanlan.zhihu.com/p/589918724?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-3595638031896790773",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2021年中国预制菜行业分析报告",
+              "url": "https://zhuanlan.zhihu.com/p/479376960?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-2765776103798461265",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2021年中国预制菜行业分析报告",
+                  "text": "调研数据显示，节省时间是用户购买预制菜的主要目的，达71.9%，其次是美味和不喜欢做饭。艾媒咨询分析师认为，预制菜本质是减少菜品加工程序，方便用户更快捷地享用美食，七成用户购买预制菜的目的是节省时间，可见预制菜在C端存在较大的发展潜力。 7",
+                  "author": "知乎用户",
+                  "votes": 0,
+                  "date": "2022-03-11",
+                  "url": "https://zhuanlan.zhihu.com/p/479376960?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-2765776103798461265",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "方便、省时、做饭被提及，样本量不大。"
+        },
+        {
+          "label": "食品安全",
+          "share": 0.1034,
+          "summary": "2022 年，3 条讨论归入「食品安全」，占本层样本 10%，主要涉及「安全」、「健康」。",
+          "itemIds": [
+            "zhihu:-8897096272184062358",
+            "zhihu:-7368884872131850510",
+            "zhihu:-6002566936358077181"
+          ],
+          "color": "#9C4A4A",
+          "questions": [
+            {
+              "title": "2022年中国预制菜行业洞察报告",
+              "url": "https://zhuanlan.zhihu.com/p/466200990?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 9,
+              "itemId": "zhihu:-8897096272184062358",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜越来越火,对于你来说意味着什么?",
+              "url": "https://www.zhihu.com/question/542994379/answer/2625263385?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 5,
+              "itemId": "zhihu:-7368884872131850510",
+              "contentType": "Answer"
+            },
+            {
+              "title": "如何挑选预制菜?2022最新推荐:预制菜",
+              "url": "https://zhuanlan.zhihu.com/p/592142183?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-6002566936358077181",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2022年中国预制菜行业洞察报告",
+              "text": "C端：生活方式的改变和单身人数的增加共同驱动预制菜需求的提升。近年来，随着生活节奏的加快、健康意识的增强和可支配收入的提高等，人们对食品健康、质量要求愈加提升。外卖用料品质难控、居家烹饪过程繁琐等难以满足人们在快节奏生活下对于食品的要求。而",
+              "author": "农村自建房",
+              "votes": 9,
+              "date": "2022-02-11",
+              "url": "https://zhuanlan.zhihu.com/p/466200990?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-8897096272184062358",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜越来越火,对于你来说意味着什么?",
+              "text": "预制菜优点 ①预制菜和一般家庭做菜的区别就在于，免去了买菜、洗菜、切菜等程序，不需要花太多的时间准备食物和烹调，省去了很多的精力，十分便捷。 ②对于餐饮经营者来说，预制菜还能更大程度地节约人力、空间和成本，而且出餐快，食客无需等待过长时间，",
+              "author": "Eric",
+              "votes": 5,
+              "date": "2022-08-13",
+              "url": "https://www.zhihu.com/question/542994379/answer/2625263385?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-7368884872131850510",
+              "contentType": "Answer"
+            },
+            {
+              "title": "如何挑选预制菜?2022最新推荐:预制菜",
+              "text": "品牌：建于1989年，泰国正大集团旗下现代化大型食品加工企业，形成饲料生产、种禽繁育、畜禽养殖、屠宰加工、肉食品生产、国内外销售体系。经过二十年的发展，“安全食品，幸福生活\"已成为消费者推崇“正大食品”的至理信条。 面向未来，青岛正大将把发",
+              "author": "洋洋的爸爸",
+              "votes": 0,
+              "date": "2022-12-15",
+              "url": "https://zhuanlan.zhihu.com/p/592142183?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-6002566936358077181",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2022年中国预制菜行业洞察报告",
+              "url": "https://zhuanlan.zhihu.com/p/466200990?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 9,
+              "itemId": "zhihu:-8897096272184062358",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2022年中国预制菜行业洞察报告",
+                  "text": "C端：生活方式的改变和单身人数的增加共同驱动预制菜需求的提升。近年来，随着生活节奏的加快、健康意识的增强和可支配收入的提高等，人们对食品健康、质量要求愈加提升。外卖用料品质难控、居家烹饪过程繁琐等难以满足人们在快节奏生活下对于食品的要求。而",
+                  "author": "农村自建房",
+                  "votes": 9,
+                  "date": "2022-02-11",
+                  "url": "https://zhuanlan.zhihu.com/p/466200990?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-8897096272184062358",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "预制菜越来越火,对于你来说意味着什么?",
+              "url": "https://www.zhihu.com/question/542994379/answer/2625263385?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 5,
+              "itemId": "zhihu:-7368884872131850510",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "预制菜越来越火,对于你来说意味着什么?",
+                  "text": "预制菜优点 ①预制菜和一般家庭做菜的区别就在于，免去了买菜、洗菜、切菜等程序，不需要花太多的时间准备食物和烹调，省去了很多的精力，十分便捷。 ②对于餐饮经营者来说，预制菜还能更大程度地节约人力、空间和成本，而且出餐快，食客无需等待过长时间，",
+                  "author": "Eric",
+                  "votes": 5,
+                  "date": "2022-08-13",
+                  "url": "https://www.zhihu.com/question/542994379/answer/2625263385?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-7368884872131850510",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "如何挑选预制菜?2022最新推荐:预制菜",
+              "url": "https://zhuanlan.zhihu.com/p/592142183?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-6002566936358077181",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "如何挑选预制菜?2022最新推荐:预制菜",
+                  "text": "品牌：建于1989年，泰国正大集团旗下现代化大型食品加工企业，形成饲料生产、种禽繁育、畜禽养殖、屠宰加工、肉食品生产、国内外销售体系。经过二十年的发展，“安全食品，幸福生活\"已成为消费者推崇“正大食品”的至理信条。 面向未来，青岛正大将把发",
+                  "author": "洋洋的爸爸",
+                  "votes": 0,
+                  "date": "2022-12-15",
+                  "url": "https://zhuanlan.zhihu.com/p/592142183?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-6002566936358077181",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "安全、健康是这一类的关键词，占比与家庭与便利相近。"
+        },
+        {
+          "label": "其他讨论",
+          "share": 0.069,
+          "summary": "2022 年，2 条讨论归入「其他讨论」，占本层样本 7%。",
+          "itemIds": [
+            "zhihu:2201219881168053382",
+            "zhihu:-4350880045958960695"
+          ],
+          "color": "#6E7F4E",
+          "questions": [
+            {
+              "title": "梳理了全网在售的预制菜,我总结出5类玩家和6个爆品",
+              "url": "https://zhuanlan.zhihu.com/p/463129042?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 34,
+              "itemId": "zhihu:2201219881168053382",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜赛道价值几何?",
+              "url": "https://zhuanlan.zhihu.com/p/477434757?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-4350880045958960695",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "梳理了全网在售的预制菜,我总结出5类玩家和6个爆品",
+              "text": "想要“仪式感”的心到位了，但厨艺毕竟还在路上……为了减少外出，内参君决定，借此机会碰一碰声名大燥的预制菜年夜饭。 总第 3051 期 餐企老板内参 张鳗鱼 | 文 霸屏年夜饭的预制菜 都卖了啥？ 今年，是预制菜冲进年夜饭市场的第一年，内参君",
+              "author": "知乎用户",
+              "votes": 34,
+              "date": "2022-01-30",
+              "url": "https://zhuanlan.zhihu.com/p/463129042?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:2201219881168053382",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜赛道价值几何?",
+              "text": "随着疫情的持续影响，近两年春节期间呈现出一个典型现象：预制菜（半成品菜）在年夜饭以及春节期间的各类年饭占比持续增加。根据相关电商平台数据统计，2022年年货节中预制菜销售额同比增长近50%。同时国内两家生鲜电商巨头盒马和叮咚年夜饭预制菜销量",
+              "author": "佐佑顾问",
+              "votes": 0,
+              "date": "2022-03-08",
+              "url": "https://zhuanlan.zhihu.com/p/477434757?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4350880045958960695",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "梳理了全网在售的预制菜,我总结出5类玩家和6个爆品",
+              "url": "https://zhuanlan.zhihu.com/p/463129042?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 34,
+              "itemId": "zhihu:2201219881168053382",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "梳理了全网在售的预制菜,我总结出5类玩家和6个爆品",
+                  "text": "想要“仪式感”的心到位了，但厨艺毕竟还在路上……为了减少外出，内参君决定，借此机会碰一碰声名大燥的预制菜年夜饭。 总第 3051 期 餐企老板内参 张鳗鱼 | 文 霸屏年夜饭的预制菜 都卖了啥？ 今年，是预制菜冲进年夜饭市场的第一年，内参君",
+                  "author": "知乎用户",
+                  "votes": 34,
+                  "date": "2022-01-30",
+                  "url": "https://zhuanlan.zhihu.com/p/463129042?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:2201219881168053382",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "预制菜赛道价值几何?",
+              "url": "https://zhuanlan.zhihu.com/p/477434757?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-4350880045958960695",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "预制菜赛道价值几何?",
+                  "text": "随着疫情的持续影响，近两年春节期间呈现出一个典型现象：预制菜（半成品菜）在年夜饭以及春节期间的各类年饭占比持续增加。根据相关电商平台数据统计，2022年年货节中预制菜销售额同比增长近50%。同时国内两家生鲜电商巨头盒马和叮咚年夜饭预制菜销量",
+                  "author": "佐佑顾问",
+                  "votes": 0,
+                  "date": "2022-03-08",
+                  "url": "https://zhuanlan.zhihu.com/p/477434757?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4350880045958960695",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "少量讨论未归入上述类别。"
+        }
+      ],
+      "newTerms": [],
+      "fadedTerms": [],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "shift",
+        "headline": "讨论重心从「消费与体验」转向「行业与标准」",
+        "explanation": "2022 年，14 条讨论归入「行业与标准」，占本层样本 48%，主要涉及「行业」、「企业」、「产业」。",
+        "tension": null,
+        "watch": null,
+        "evidenceIds": [
+          "zhihu:-1426844148795187186",
+          "zhihu:-6191484254795538342",
+          "zhihu:-3061828962549195658",
+          "zhihu:185697633595165948",
+          "zhihu:-885430481157620291",
+          "zhihu:-7836569864828925647",
+          "zhihu:7626622197961710996",
+          "zhihu:-8175990309881257797",
+          "zhihu:4911193062733548675",
+          "zhihu:-4784233403111789584",
+          "zhihu:-3927319194042430012",
+          "zhihu:-471841045272228547"
+        ],
+        "confidence": "high"
+      },
+      "questions": [
+        {
+          "title": "2026年最新TOP预制菜品牌推荐:预制菜哪个品牌好?",
+          "url": "https://zhuanlan.zhihu.com/p/501409421?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 425,
+          "itemId": "zhihu:-1426844148795187186",
+          "contentType": "Article"
+        },
+        {
+          "title": "用外卖料理包做美团外卖能赚钱吗?",
+          "url": "https://www.zhihu.com/question/455136133/answer/2483185624?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 127,
+          "itemId": "zhihu:-8421694529579427083",
+          "contentType": "Answer"
+        },
+        {
+          "title": "我们用预制菜做了一桌年夜饭——13款预制菜主观试吃报告",
+          "url": "https://zhuanlan.zhihu.com/p/462106844?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 73,
+          "itemId": "zhihu:7171790774616058183",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "2026年最新TOP预制菜品牌推荐:预制菜哪个品牌好?",
+          "text": "知味观 品牌：成立于1998年，隶属于杭州饮食服务集团，专业从事青团、粽子、月饼、速冻点心、传统糕点等食品生产加工和销售的综合性企业。公司拥有150m省级农业企业科技研发中心和优秀的研发团队，在做好各式传统产品的同时，追求产品改良和创新。 ",
+          "author": "过日子的土豆",
+          "votes": 425,
+          "date": "2022-04-19",
+          "url": "https://zhuanlan.zhihu.com/p/501409421?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-1426844148795187186",
+          "contentType": "Article"
+        },
+        {
+          "title": "用外卖料理包做美团外卖能赚钱吗?",
+          "text": "2022年的餐饮业是绕不开料理包和预制菜这两样东西了，尤其是外卖行业。本篇文章不是软文，只是跟大家重新梳理一下料理包这个概念，因为这已经是大势所趋，无可逃避了。 有一件事可能会颠覆那些讲究现炒的餐饮店老板的认知，那就是：在美团和饿了么你的的",
+          "author": "老斯基-外卖玩家",
+          "votes": 127,
+          "date": "2022-05-13",
+          "url": "https://www.zhihu.com/question/455136133/answer/2483185624?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-8421694529579427083",
+          "contentType": "Answer"
+        },
+        {
+          "title": "我们用预制菜做了一桌年夜饭——13款预制菜主观试吃报告",
+          "text": "在线拯救厨房小白、半小时搞定年夜饭、就地过年也潇洒……在虎年春节将至的当下，省时省力的预制菜正火速走红，成为年轻人餐桌的C位。 商务部数据显示，2021 网上年货节启动以来，年夜饭系类商品销售额同比增长96%，其中半成品增长380%以上。而",
+          "author": "消费者报道",
+          "votes": 73,
+          "date": "2022-01-26",
+          "url": "https://zhuanlan.zhihu.com/p/462106844?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:7171790774616058183",
+          "contentType": "Article"
+        },
+        {
+          "title": "2022年预制菜行业竞品分析及预制菜项目创业计划书",
+          "text": "1.20210809-光大证券-味知香-605089-投资价值分析报告：预制菜新秀，顺水泛轻舟.pdf 2.20210909-安信证券-其他食品行业海外公司巡礼系列：日本冷冻预制菜龙头日冷.pdf 3.20211105-柠檬品牌社-消费行业",
+          "author": "朱宝",
+          "votes": 61,
+          "date": "2022-03-14",
+          "url": "https://zhuanlan.zhihu.com/p/480801884?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-6191484254795538342",
+          "contentType": "Article"
+        },
+        {
+          "title": "爆火的预制菜,深度分析预制菜产业的现状和未来趋势",
+          "text": "预制菜为什么这么火爆？这个产业当下有哪些独特表现？未来又会出现哪些发展趋势？ 01 市场现状：热、散、大、新 长期关注预制菜产业的研究和发展，深入采访赛道内的企业、经销商和产业链人士，通过对市场的观察分析，总结出当前预制菜产业的市场现状，简",
+          "author": "知乎用户",
+          "votes": 53,
+          "date": "2022-04-30",
+          "url": "https://zhuanlan.zhihu.com/p/507702328?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-3061828962549195658",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "讨论重心从消费与体验转向行业与标准，行业、企业、产业成为高频词；消费与体验仍有讨论，但占比明显下降。"
+    },
+    {
+      "year": 2023,
+      "sampleCount": 24,
+      "themes": [
+        {
+          "label": "行业与标准",
+          "share": 0.7083,
+          "summary": "2023 年，17 条讨论归入「行业与标准」，占本层样本 71%，主要涉及「产业」、「行业」、「标准」。",
+          "itemIds": [
+            "zhihu:-227821528846288493",
+            "zhihu:-5024937299203832647",
+            "zhihu:-7649802617706855681",
+            "zhihu:-4961515337996185197",
+            "zhihu:7261862880308087843",
+            "zhihu:-8255014318875324910",
+            "zhihu:7741624371153554820",
+            "zhihu:110628778852424383",
+            "zhihu:7508447929628503440",
+            "zhihu:5525485298263221748",
+            "zhihu:-8575773224195833461",
+            "zhihu:-4015180466837523399",
+            "zhihu:-7085340091909379814",
+            "zhihu:-4425698362797545846",
+            "zhihu:315094041092454005",
+            "zhihu:6934209258705301059",
+            "zhihu:-7327793464671029257"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "2023 年中央一号文件首提预制菜,如何看待预制菜市场前景?目前行业存在哪些问题需要完善?",
+              "url": "https://www.zhihu.com/question/584280924/answer/2899649191?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1303,
+              "itemId": "zhihu:-227821528846288493",
+              "contentType": "Answer"
+            },
+            {
+              "title": "预制菜首次写入中央一号文件,以后预制菜会经常出现在我们的餐桌,从普通人的角度,我们接纳与否?",
+              "url": "https://www.zhihu.com/question/620725781/answer/3211716082?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 167,
+              "itemId": "zhihu:-5024937299203832647",
+              "contentType": "Answer"
+            },
+            {
+              "title": "预制菜行业现状及未来发展趋势(2023-2028)",
+              "url": "https://zhuanlan.zhihu.com/p/624786363?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 37,
+              "itemId": "zhihu:-7649802617706855681",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2023 年中央一号文件首提预制菜,如何看待预制菜市场前景?目前行业存在哪些问题需要完善?",
+              "text": "在美国生活的时候，我大部分时间都在吃预制菜。 外国人看着咱们中国人天天炒菜，其实是很奇怪的。 比如他们在家里，很多时候也都是吃个盒装沙拉三明治。 哪怕是吃热餐，超市买来的预制披萨或者意面，塞进烤箱或者微波炉，差不多就可以了。 像中国人这种每",
+              "author": "王家CFA",
+              "votes": 1303,
+              "date": "2023-02-18",
+              "url": "https://www.zhihu.com/question/584280924/answer/2899649191?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-227821528846288493",
+              "contentType": "Answer"
+            },
+            {
+              "title": "预制菜首次写入中央一号文件,以后预制菜会经常出现在我们的餐桌,从普通人的角度,我们接纳与否?",
+              "text": "我不是太明白为什么中央会特意推广预制菜。于是去查了一下。 结果发现，这个文件叫“中共中央 国务院关于做好2023年全面推进乡村振兴重点工作的意见” 这里面，只有9个字提到了预制菜。 结果那些做预制菜的资本家就开始兴奋起来了，觉得自己做的料理",
+              "author": "医家故事",
+              "votes": 167,
+              "date": "2023-09-15",
+              "url": "https://www.zhihu.com/question/620725781/answer/3211716082?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-5024937299203832647",
+              "contentType": "Answer"
+            },
+            {
+              "title": "预制菜行业现状及未来发展趋势(2023-2028)",
+              "text": "四是我国餐饮行业正处在从手工制作转向工业化生产的过程中，近年来中国餐饮业标准化程度不断提高，有利于预制菜产业大规模发展。 此外，资本市场对预制菜的青睐也是重要原因。 二、预制菜行业现状 预制菜自2020年进入大众视野，产业持续扩容并受到社会",
+              "author": "Deng倒山",
+              "votes": 37,
+              "date": "2023-04-25",
+              "url": "https://zhuanlan.zhihu.com/p/624786363?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-7649802617706855681",
+              "contentType": "Article"
+            },
+            {
+              "title": "2023中国预制菜产业发展报告",
+              "text": "2023年初，预制菜首次被写入中央一号文件。 预制菜产业一头连着田间地头，一头连着消费者餐桌，其快速发展既顺应了需求侧的变化，满足了消费者对美食的多元需求，为助力乡村产业振兴、实现共同富裕发挥重要作用。 7月6日，2023华食产业新营销技能",
+              "author": "辰智大数据",
+              "votes": 21,
+              "date": "2023-07-19",
+              "url": "https://zhuanlan.zhihu.com/p/644470052?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4961515337996185197",
+              "contentType": "Article"
+            },
+            {
+              "title": "产业瞭望:预制菜的基本概念、优缺点、存在的问题及其“前世今生”",
+              "text": "6、以步步高、中百集团、三江购物、合肥百货、美团、盒马为代表的连锁商超、生鲜电商等零售企业，依托线上和线下平台拓展预制菜业务，线上平台如美团买菜、盒马鲜生、叮咚买菜等，线下如中百集团旗下中百大厨房进入预制菜领域，现有少量预制菜销售。 三、预",
+              "author": "知乎用户",
+              "votes": 18,
+              "date": "2023-11-29",
+              "url": "https://zhuanlan.zhihu.com/p/669357338?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:7261862880308087843",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2023 年中央一号文件首提预制菜,如何看待预制菜市场前景?目前行业存在哪些问题需要完善?",
+              "url": "https://www.zhihu.com/question/584280924/answer/2899649191?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1303,
+              "itemId": "zhihu:-227821528846288493",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "2023 年中央一号文件首提预制菜,如何看待预制菜市场前景?目前行业存在哪些问题需要完善?",
+                  "text": "在美国生活的时候，我大部分时间都在吃预制菜。 外国人看着咱们中国人天天炒菜，其实是很奇怪的。 比如他们在家里，很多时候也都是吃个盒装沙拉三明治。 哪怕是吃热餐，超市买来的预制披萨或者意面，塞进烤箱或者微波炉，差不多就可以了。 像中国人这种每",
+                  "author": "王家CFA",
+                  "votes": 1303,
+                  "date": "2023-02-18",
+                  "url": "https://www.zhihu.com/question/584280924/answer/2899649191?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-227821528846288493",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "预制菜首次写入中央一号文件,以后预制菜会经常出现在我们的餐桌,从普通人的角度,我们接纳与否?",
+              "url": "https://www.zhihu.com/question/620725781/answer/3211716082?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 167,
+              "itemId": "zhihu:-5024937299203832647",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "预制菜首次写入中央一号文件,以后预制菜会经常出现在我们的餐桌,从普通人的角度,我们接纳与否?",
+                  "text": "我不是太明白为什么中央会特意推广预制菜。于是去查了一下。 结果发现，这个文件叫“中共中央 国务院关于做好2023年全面推进乡村振兴重点工作的意见” 这里面，只有9个字提到了预制菜。 结果那些做预制菜的资本家就开始兴奋起来了，觉得自己做的料理",
+                  "author": "医家故事",
+                  "votes": 167,
+                  "date": "2023-09-15",
+                  "url": "https://www.zhihu.com/question/620725781/answer/3211716082?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-5024937299203832647",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "预制菜行业现状及未来发展趋势(2023-2028)",
+              "url": "https://zhuanlan.zhihu.com/p/624786363?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 37,
+              "itemId": "zhihu:-7649802617706855681",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "预制菜行业现状及未来发展趋势(2023-2028)",
+                  "text": "四是我国餐饮行业正处在从手工制作转向工业化生产的过程中，近年来中国餐饮业标准化程度不断提高，有利于预制菜产业大规模发展。 此外，资本市场对预制菜的青睐也是重要原因。 二、预制菜行业现状 预制菜自2020年进入大众视野，产业持续扩容并受到社会",
+                  "author": "Deng倒山",
+                  "votes": 37,
+                  "date": "2023-04-25",
+                  "url": "https://zhuanlan.zhihu.com/p/624786363?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-7649802617706855681",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2023中国预制菜产业发展报告",
+              "url": "https://zhuanlan.zhihu.com/p/644470052?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 21,
+              "itemId": "zhihu:-4961515337996185197",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2023中国预制菜产业发展报告",
+                  "text": "2023年初，预制菜首次被写入中央一号文件。 预制菜产业一头连着田间地头，一头连着消费者餐桌，其快速发展既顺应了需求侧的变化，满足了消费者对美食的多元需求，为助力乡村产业振兴、实现共同富裕发挥重要作用。 7月6日，2023华食产业新营销技能",
+                  "author": "辰智大数据",
+                  "votes": 21,
+                  "date": "2023-07-19",
+                  "url": "https://zhuanlan.zhihu.com/p/644470052?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4961515337996185197",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "产业瞭望:预制菜的基本概念、优缺点、存在的问题及其“前世今生”",
+              "url": "https://zhuanlan.zhihu.com/p/669357338?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 18,
+              "itemId": "zhihu:7261862880308087843",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "产业瞭望:预制菜的基本概念、优缺点、存在的问题及其“前世今生”",
+                  "text": "6、以步步高、中百集团、三江购物、合肥百货、美团、盒马为代表的连锁商超、生鲜电商等零售企业，依托线上和线下平台拓展预制菜业务，线上平台如美团买菜、盒马鲜生、叮咚买菜等，线下如中百集团旗下中百大厨房进入预制菜领域，现有少量预制菜销售。 三、预",
+                  "author": "知乎用户",
+                  "votes": 18,
+                  "date": "2023-11-29",
+                  "url": "https://zhuanlan.zhihu.com/p/669357338?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:7261862880308087843",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "产业、行业、标准是这一类的关键词，占比超过七成。"
+        },
+        {
+          "label": "其他讨论",
+          "share": 0.125,
+          "summary": "2023 年，3 条讨论归入「其他讨论」，占本层样本 12%。",
+          "itemIds": [
+            "zhihu:-8591229726028733385",
+            "zhihu:5555473312259699383",
+            "zhihu:1417606575223272942"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "进校园遭抵制,江苏省下狠心:预制菜的信任危机,解药在哪?",
+              "url": "https://zhuanlan.zhihu.com/p/656702426?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 141,
+              "itemId": "zhihu:-8591229726028733385",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜发展现状及政策",
+              "url": "https://zhuanlan.zhihu.com/p/652794292?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 15,
+              "itemId": "zhihu:5555473312259699383",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜进校园,我第一个站出来反对!信不过资本信不过人性!",
+              "url": "https://zhuanlan.zhihu.com/p/656720480?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 6,
+              "itemId": "zhihu:1417606575223272942",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "进校园遭抵制,江苏省下狠心:预制菜的信任危机,解药在哪?",
+              "text": "根据中国新闻周刊报道，近日，江西赣州蓉江新区多名中小学生家长发布视频，抱怨当地给学生统一配送的午餐存在质量差、口感不佳等问题。有家长在视频中晒出午餐，称菜叶发黄，腐竹很酸，孩子根本吃不下。也有几位家长反馈孩子吃完学校餐食后出现了腹泻等情况。",
+              "author": "王新喜",
+              "votes": 141,
+              "date": "2023-09-16",
+              "url": "https://zhuanlan.zhihu.com/p/656702426?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-8591229726028733385",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜发展现状及政策",
+              "text": "（一）市场规模 根据艾媒咨询数据显示，2021年中国预制菜市场规模为3459亿元，同比增长19.8%，预计未来中国预制菜市场保持较高的增长速度，2026年预制菜市场规模将达1.72万亿，2019-2026年年均复合增长率超过20%。根据《中",
+              "author": "知乎用户",
+              "votes": 15,
+              "date": "2023-08-28",
+              "url": "https://zhuanlan.zhihu.com/p/652794292?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:5555473312259699383",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜进校园,我第一个站出来反对!信不过资本信不过人性!",
+              "text": "大家好，我是金子。 最近，预制菜进校园引起了广泛的争议。 新学期开始，学生的伙食问题成了最让家长们牵挂的事情。 因为开学初期，全国一些学校悄悄地引入了预制菜，甚至关闭了食堂，通过配餐制度解决学生吃饭问题。 很多家长为了不让自己的孩子吃预制餐",
+              "author": "资笨家",
+              "votes": 6,
+              "date": "2023-09-17",
+              "url": "https://zhuanlan.zhihu.com/p/656720480?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:1417606575223272942",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "进校园遭抵制,江苏省下狠心:预制菜的信任危机,解药在哪?",
+              "url": "https://zhuanlan.zhihu.com/p/656702426?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 141,
+              "itemId": "zhihu:-8591229726028733385",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "进校园遭抵制,江苏省下狠心:预制菜的信任危机,解药在哪?",
+                  "text": "根据中国新闻周刊报道，近日，江西赣州蓉江新区多名中小学生家长发布视频，抱怨当地给学生统一配送的午餐存在质量差、口感不佳等问题。有家长在视频中晒出午餐，称菜叶发黄，腐竹很酸，孩子根本吃不下。也有几位家长反馈孩子吃完学校餐食后出现了腹泻等情况。",
+                  "author": "王新喜",
+                  "votes": 141,
+                  "date": "2023-09-16",
+                  "url": "https://zhuanlan.zhihu.com/p/656702426?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-8591229726028733385",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "预制菜发展现状及政策",
+              "url": "https://zhuanlan.zhihu.com/p/652794292?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 15,
+              "itemId": "zhihu:5555473312259699383",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "预制菜发展现状及政策",
+                  "text": "（一）市场规模 根据艾媒咨询数据显示，2021年中国预制菜市场规模为3459亿元，同比增长19.8%，预计未来中国预制菜市场保持较高的增长速度，2026年预制菜市场规模将达1.72万亿，2019-2026年年均复合增长率超过20%。根据《中",
+                  "author": "知乎用户",
+                  "votes": 15,
+                  "date": "2023-08-28",
+                  "url": "https://zhuanlan.zhihu.com/p/652794292?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:5555473312259699383",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "预制菜进校园,我第一个站出来反对!信不过资本信不过人性!",
+              "url": "https://zhuanlan.zhihu.com/p/656720480?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 6,
+              "itemId": "zhihu:1417606575223272942",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "预制菜进校园,我第一个站出来反对!信不过资本信不过人性!",
+                  "text": "大家好，我是金子。 最近，预制菜进校园引起了广泛的争议。 新学期开始，学生的伙食问题成了最让家长们牵挂的事情。 因为开学初期，全国一些学校悄悄地引入了预制菜，甚至关闭了食堂，通过配餐制度解决学生吃饭问题。 很多家长为了不让自己的孩子吃预制餐",
+                  "author": "资笨家",
+                  "votes": 6,
+                  "date": "2023-09-17",
+                  "url": "https://zhuanlan.zhihu.com/p/656720480?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:1417606575223272942",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "少量讨论未归入上述类别。"
+        },
+        {
+          "label": "食品安全",
+          "share": 0.125,
+          "summary": "2023 年，3 条讨论归入「食品安全」，占本层样本 12%，主要涉及「健康」、「安全」、「营养」。",
+          "itemIds": [
+            "zhihu:8558593653376839149",
+            "zhihu:-4639975417009319651",
+            "zhihu:2903926861073137951"
+          ],
+          "color": "#5B6C8F",
+          "questions": [
+            {
+              "title": "香精大米,鼠头鸭脖,预制菜进校园…2023 食品相关大事件盘点!",
+              "url": "https://zhuanlan.zhihu.com/p/675449849?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 35,
+              "itemId": "zhihu:8558593653376839149",
+              "contentType": "Article"
+            },
+            {
+              "title": "化解预制菜“信任危机” 实现菜品溯源是关键。",
+              "url": "https://zhuanlan.zhihu.com/p/664823010?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-4639975417009319651",
+              "contentType": "Article"
+            },
+            {
+              "title": "2023年有什么是安全干净的料理包推荐的?",
+              "url": "https://www.zhihu.com/question/618144898/answer/3337869298?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:2903926861073137951",
+              "contentType": "Answer"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "香精大米,鼠头鸭脖,预制菜进校园…2023 食品相关大事件盘点!",
+              "text": "今年7月，茉酸奶被质疑「使用冰淇淋奶浆代替酸奶，奶浆中含有植脂末」、「产品其实不是酸奶」、「热量高、不健康，与宣传不符」等。为回应质疑，7 月 15 日，茉酸奶发表长文，回应了相关的质疑，但仍被网友指责「避重就轻」。今年 8 月，茉酸奶进行",
+              "author": "钱程",
+              "votes": 35,
+              "date": "2023-12-31",
+              "url": "https://zhuanlan.zhihu.com/p/675449849?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:8558593653376839149",
+              "contentType": "Article"
+            },
+            {
+              "title": "化解预制菜“信任危机” 实现菜品溯源是关键。",
+              "text": "近日，“预制菜进校园”“线下餐厅也用预制菜”等话题持续引发热议。消费者普遍担忧是：预制菜安全吗？预制菜健康吗？消费者知情权如何保证？无论什么“菜”，首先都必须是“放心菜”。 究其原因，除了担忧预制菜有“科技与狠活”、“缺乏营养”、“生产运输",
+              "author": "无限云溯",
+              "votes": 0,
+              "date": "2023-11-03",
+              "url": "https://zhuanlan.zhihu.com/p/664823010?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4639975417009319651",
+              "contentType": "Article"
+            },
+            {
+              "title": "2023年有什么是安全干净的料理包推荐的?",
+              "text": "打开盒马，下单预制菜。 调料盐都用自家的，有些调味包这些预制菜里面也会配，还可以，反正油用自己的很健康。",
+              "author": "季锦书",
+              "votes": 0,
+              "date": "2023-12-25",
+              "url": "https://www.zhihu.com/question/618144898/answer/3337869298?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:2903926861073137951",
+              "contentType": "Answer"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "香精大米,鼠头鸭脖,预制菜进校园…2023 食品相关大事件盘点!",
+              "url": "https://zhuanlan.zhihu.com/p/675449849?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 35,
+              "itemId": "zhihu:8558593653376839149",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "香精大米,鼠头鸭脖,预制菜进校园…2023 食品相关大事件盘点!",
+                  "text": "今年7月，茉酸奶被质疑「使用冰淇淋奶浆代替酸奶，奶浆中含有植脂末」、「产品其实不是酸奶」、「热量高、不健康，与宣传不符」等。为回应质疑，7 月 15 日，茉酸奶发表长文，回应了相关的质疑，但仍被网友指责「避重就轻」。今年 8 月，茉酸奶进行",
+                  "author": "钱程",
+                  "votes": 35,
+                  "date": "2023-12-31",
+                  "url": "https://zhuanlan.zhihu.com/p/675449849?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:8558593653376839149",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "化解预制菜“信任危机” 实现菜品溯源是关键。",
+              "url": "https://zhuanlan.zhihu.com/p/664823010?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-4639975417009319651",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "化解预制菜“信任危机” 实现菜品溯源是关键。",
+                  "text": "近日，“预制菜进校园”“线下餐厅也用预制菜”等话题持续引发热议。消费者普遍担忧是：预制菜安全吗？预制菜健康吗？消费者知情权如何保证？无论什么“菜”，首先都必须是“放心菜”。 究其原因，除了担忧预制菜有“科技与狠活”、“缺乏营养”、“生产运输",
+                  "author": "无限云溯",
+                  "votes": 0,
+                  "date": "2023-11-03",
+                  "url": "https://zhuanlan.zhihu.com/p/664823010?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4639975417009319651",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2023年有什么是安全干净的料理包推荐的?",
+              "url": "https://www.zhihu.com/question/618144898/answer/3337869298?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:2903926861073137951",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "2023年有什么是安全干净的料理包推荐的?",
+                  "text": "打开盒马，下单预制菜。 调料盐都用自家的，有些调味包这些预制菜里面也会配，还可以，反正油用自己的很健康。",
+                  "author": "季锦书",
+                  "votes": 0,
+                  "date": "2023-12-25",
+                  "url": "https://www.zhihu.com/question/618144898/answer/3337869298?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:2903926861073137951",
+                  "contentType": "Answer"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "健康、安全、营养被提及，样本量有限。"
+        },
+        {
+          "label": "家庭与便利",
+          "share": 0.0417,
+          "summary": "2023 年，1 条讨论归入「家庭与便利」，占本层样本 4%，主要涉及「家庭」、「做饭」。",
+          "itemIds": [
+            "zhihu:-5300141819267744344"
+          ],
+          "color": "#9C4A4A",
+          "questions": [
+            {
+              "title": "人民日报崔斌:预制菜行业现状及宏观环境分析",
+              "url": "https://zhuanlan.zhihu.com/p/649580651?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 11,
+              "itemId": "zhihu:-5300141819267744344",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "人民日报崔斌:预制菜行业现状及宏观环境分析",
+              "text": "C 端预制菜可应用于家庭、一人食、夜宵、露营四种场景，其中家庭和一人食场景居多，C端用户更注重品质与性价比。 从消费群体特点来看，一二线城市、女性、在职消费者居多，以中青年和已婚人群为主。 消费主体为职场人士，该群体的占比位65.02%，预",
+              "author": "走着就不停了",
+              "votes": 11,
+              "date": "2023-08-12",
+              "url": "https://zhuanlan.zhihu.com/p/649580651?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-5300141819267744344",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "人民日报崔斌:预制菜行业现状及宏观环境分析",
+              "url": "https://zhuanlan.zhihu.com/p/649580651?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 11,
+              "itemId": "zhihu:-5300141819267744344",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "人民日报崔斌:预制菜行业现状及宏观环境分析",
+                  "text": "C 端预制菜可应用于家庭、一人食、夜宵、露营四种场景，其中家庭和一人食场景居多，C端用户更注重品质与性价比。 从消费群体特点来看，一二线城市、女性、在职消费者居多，以中青年和已婚人群为主。 消费主体为职场人士，该群体的占比位65.02%，预",
+                  "author": "走着就不停了",
+                  "votes": 11,
+                  "date": "2023-08-12",
+                  "url": "https://zhuanlan.zhihu.com/p/649580651?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-5300141819267744344",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "家庭、做饭是这一类的关键词，样本很少。"
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "餐厅",
+          "why": "本年在 2 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:-4425698362797545846",
+            "zhihu:-4639975417009319651"
+          ]
+        }
+      ],
+      "fadedTerms": [],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "new_variable",
+        "headline": "「餐厅」进入讨论视野",
+        "explanation": "2023 年，17 条讨论归入「行业与标准」，占本层样本 71%，主要涉及「产业」、「行业」、「标准」。新词「餐厅」进入讨论。相关样本较上年明显收缩，这一变化更适合作为方向信号。",
+        "tension": null,
+        "watch": "观察「餐厅」是否在后续年份持续出现",
+        "evidenceIds": [
+          "zhihu:-227821528846288493",
+          "zhihu:-5024937299203832647",
+          "zhihu:-7649802617706855681",
+          "zhihu:-4961515337996185197",
+          "zhihu:7261862880308087843",
+          "zhihu:-8255014318875324910",
+          "zhihu:7741624371153554820",
+          "zhihu:110628778852424383",
+          "zhihu:7508447929628503440",
+          "zhihu:5525485298263221748",
+          "zhihu:-8575773224195833461",
+          "zhihu:-4015180466837523399"
+        ],
+        "confidence": "high"
+      },
+      "questions": [
+        {
+          "title": "2023 年中央一号文件首提预制菜,如何看待预制菜市场前景?目前行业存在哪些问题需要完善?",
+          "url": "https://www.zhihu.com/question/584280924/answer/2899649191?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1303,
+          "itemId": "zhihu:-227821528846288493",
+          "contentType": "Answer"
+        },
+        {
+          "title": "预制菜首次写入中央一号文件,以后预制菜会经常出现在我们的餐桌,从普通人的角度,我们接纳与否?",
+          "url": "https://www.zhihu.com/question/620725781/answer/3211716082?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 167,
+          "itemId": "zhihu:-5024937299203832647",
+          "contentType": "Answer"
+        },
+        {
+          "title": "进校园遭抵制,江苏省下狠心:预制菜的信任危机,解药在哪?",
+          "url": "https://zhuanlan.zhihu.com/p/656702426?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 141,
+          "itemId": "zhihu:-8591229726028733385",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "2023 年中央一号文件首提预制菜,如何看待预制菜市场前景?目前行业存在哪些问题需要完善?",
+          "text": "在美国生活的时候，我大部分时间都在吃预制菜。 外国人看着咱们中国人天天炒菜，其实是很奇怪的。 比如他们在家里，很多时候也都是吃个盒装沙拉三明治。 哪怕是吃热餐，超市买来的预制披萨或者意面，塞进烤箱或者微波炉，差不多就可以了。 像中国人这种每",
+          "author": "王家CFA",
+          "votes": 1303,
+          "date": "2023-02-18",
+          "url": "https://www.zhihu.com/question/584280924/answer/2899649191?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-227821528846288493",
+          "contentType": "Answer"
+        },
+        {
+          "title": "预制菜首次写入中央一号文件,以后预制菜会经常出现在我们的餐桌,从普通人的角度,我们接纳与否?",
+          "text": "我不是太明白为什么中央会特意推广预制菜。于是去查了一下。 结果发现，这个文件叫“中共中央 国务院关于做好2023年全面推进乡村振兴重点工作的意见” 这里面，只有9个字提到了预制菜。 结果那些做预制菜的资本家就开始兴奋起来了，觉得自己做的料理",
+          "author": "医家故事",
+          "votes": 167,
+          "date": "2023-09-15",
+          "url": "https://www.zhihu.com/question/620725781/answer/3211716082?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-5024937299203832647",
+          "contentType": "Answer"
+        },
+        {
+          "title": "进校园遭抵制,江苏省下狠心:预制菜的信任危机,解药在哪?",
+          "text": "根据中国新闻周刊报道，近日，江西赣州蓉江新区多名中小学生家长发布视频，抱怨当地给学生统一配送的午餐存在质量差、口感不佳等问题。有家长在视频中晒出午餐，称菜叶发黄，腐竹很酸，孩子根本吃不下。也有几位家长反馈孩子吃完学校餐食后出现了腹泻等情况。",
+          "author": "王新喜",
+          "votes": 141,
+          "date": "2023-09-16",
+          "url": "https://zhuanlan.zhihu.com/p/656702426?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-8591229726028733385",
+          "contentType": "Article"
+        },
+        {
+          "title": "预制菜行业现状及未来发展趋势(2023-2028)",
+          "text": "四是我国餐饮行业正处在从手工制作转向工业化生产的过程中，近年来中国餐饮业标准化程度不断提高，有利于预制菜产业大规模发展。 此外，资本市场对预制菜的青睐也是重要原因。 二、预制菜行业现状 预制菜自2020年进入大众视野，产业持续扩容并受到社会",
+          "author": "Deng倒山",
+          "votes": 37,
+          "date": "2023-04-25",
+          "url": "https://zhuanlan.zhihu.com/p/624786363?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-7649802617706855681",
+          "contentType": "Article"
+        },
+        {
+          "title": "香精大米,鼠头鸭脖,预制菜进校园…2023 食品相关大事件盘点!",
+          "text": "今年7月，茉酸奶被质疑「使用冰淇淋奶浆代替酸奶，奶浆中含有植脂末」、「产品其实不是酸奶」、「热量高、不健康，与宣传不符」等。为回应质疑，7 月 15 日，茉酸奶发表长文，回应了相关的质疑，但仍被网友指责「避重就轻」。今年 8 月，茉酸奶进行",
+          "author": "钱程",
+          "votes": 35,
+          "date": "2023-12-31",
+          "url": "https://zhuanlan.zhihu.com/p/675449849?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:8558593653376839149",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "行业与标准进一步集中，产业、行业、标准是主要话题；新词「餐厅」进入讨论视野。样本较上年收缩，这一变化更适合作为方向信号。"
+    },
+    {
+      "year": 2024,
+      "sampleCount": 18,
+      "themes": [
+        {
+          "label": "行业与标准",
+          "share": 0.6667,
+          "summary": "2024 年，12 条讨论归入「行业与标准」，占本层样本 67%，主要涉及「产业」、「行业」、「企业」。",
+          "itemIds": [
+            "zhihu:-4627885076354305933",
+            "zhihu:-4898841260286169088",
+            "zhihu:-7441088168992352615",
+            "zhihu:4555898966855509166",
+            "zhihu:-586484380373565436",
+            "zhihu:-2932336651411211485",
+            "zhihu:-7372137232218217607",
+            "zhihu:7158007009758749162",
+            "zhihu:5788456832770300685",
+            "zhihu:4128725488471043965",
+            "zhihu:700816007455967214",
+            "zhihu:8621777401180486012"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "2024年,预制菜还能火下去吗?",
+              "url": "https://zhuanlan.zhihu.com/p/680702186?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 20,
+              "itemId": "zhihu:-4627885076354305933",
+              "contentType": "Article"
+            },
+            {
+              "title": "2024预制菜零售品牌TOP100揭晓!多个餐饮品牌上榜",
+              "url": "https://zhuanlan.zhihu.com/p/10029962974?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 8,
+              "itemId": "zhihu:-4898841260286169088",
+              "contentType": "Article"
+            },
+            {
+              "title": "中国预制菜行业发展规模及未来竞争趋势预测报告2024～2030年",
+              "url": "https://zhuanlan.zhihu.com/p/750352383?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:-7441088168992352615",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2024年,预制菜还能火下去吗?",
+              "text": "来源 | 伯虎财经（bohuFN） 作者 | 安晓 你能接受预制菜吗？ 经过去年“预制菜进校园”“6000元酒席七成是预制菜”等事件后，大众对预制菜的抵触情绪似乎到达了顶峰，市场内甚至冒出不少“预制菜就是猪狗食”、“人类饲料”、“垃圾食品”",
+              "author": "伯虎财经",
+              "votes": 20,
+              "date": "2024-01-31",
+              "url": "https://zhuanlan.zhihu.com/p/680702186?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4627885076354305933",
+              "contentType": "Article"
+            },
+            {
+              "title": "2024预制菜零售品牌TOP100揭晓!多个餐饮品牌上榜",
+              "text": "今年3月，市场监管总局等六部门联合印发了《关于加强预制菜食品安全监管 促进产业高质量发展的通知》，明确了预制菜的定义、分类和监管要求，为预制菜“正名”，给预制菜产业的健康发展提供了有力的政策保障。预制菜在C端市场的发展迎来了新的契机。 整体",
+              "author": "餐饮小诸葛",
+              "votes": 8,
+              "date": "2024-12-01",
+              "url": "https://zhuanlan.zhihu.com/p/10029962974?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4898841260286169088",
+              "contentType": "Article"
+            },
+            {
+              "title": "中国预制菜行业发展规模及未来竞争趋势预测报告2024～2030年",
+              "text": "3.4.4 餐饮连锁化进程持续提速 3.4.5 供应链助推餐饮行业发展 第四章 中国预制菜行业产业链分析 4.1 预制菜产业链概况 4.1.1 产业链基本概述 4.1.2 产业链增值环节 4.2 预制菜行业上游分析 4.2.1 畜牧养殖业 ",
+              "author": "华研中商研究网",
+              "votes": 1,
+              "date": "2024-09-29",
+              "url": "https://zhuanlan.zhihu.com/p/750352383?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-7441088168992352615",
+              "contentType": "Article"
+            },
+            {
+              "title": "超级单品TOP100榜单发布,带你找到2024预制菜破圈的终极密码",
+              "text": "近日，首届中国预制菜产业产品经理大会在成都举办，本次大会由中国预制菜行业壹号智库华食云创联合掌厨网-象手·生态预制菜三新展共同举办，深度聚焦预制菜领域，300余位预制菜产业经理人、餐饮负责人、行业IP大佬齐聚一堂，探讨行业现状、痛点以及创新",
+              "author": "有哥供应链",
+              "votes": 1,
+              "date": "2024-08-21",
+              "url": "https://zhuanlan.zhihu.com/p/715784169?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:4555898966855509166",
+              "contentType": "Article"
+            },
+            {
+              "title": "三松兄弟营销数据 | 2024年预制菜市场消费趋势分析报告",
+              "text": "一、前言 2024年，三松兄弟【脚踏“十”地】之《一二线市场预制菜C端产品8大洞察与营销建议》直播完美落幕。我们将直播中公布的调研报告整理成详实的报告分享给大家，内容包括一二线市场预制菜C端现象解读，给出相对应的营销决策建议。希望帮助企业出",
+              "author": "三松兄弟创意营销",
+              "votes": 1,
+              "date": "2024-07-04",
+              "url": "https://zhuanlan.zhihu.com/p/706982011?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-586484380373565436",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2024年,预制菜还能火下去吗?",
+              "url": "https://zhuanlan.zhihu.com/p/680702186?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 20,
+              "itemId": "zhihu:-4627885076354305933",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2024年,预制菜还能火下去吗?",
+                  "text": "来源 | 伯虎财经（bohuFN） 作者 | 安晓 你能接受预制菜吗？ 经过去年“预制菜进校园”“6000元酒席七成是预制菜”等事件后，大众对预制菜的抵触情绪似乎到达了顶峰，市场内甚至冒出不少“预制菜就是猪狗食”、“人类饲料”、“垃圾食品”",
+                  "author": "伯虎财经",
+                  "votes": 20,
+                  "date": "2024-01-31",
+                  "url": "https://zhuanlan.zhihu.com/p/680702186?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4627885076354305933",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2024预制菜零售品牌TOP100揭晓!多个餐饮品牌上榜",
+              "url": "https://zhuanlan.zhihu.com/p/10029962974?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 8,
+              "itemId": "zhihu:-4898841260286169088",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2024预制菜零售品牌TOP100揭晓!多个餐饮品牌上榜",
+                  "text": "今年3月，市场监管总局等六部门联合印发了《关于加强预制菜食品安全监管 促进产业高质量发展的通知》，明确了预制菜的定义、分类和监管要求，为预制菜“正名”，给预制菜产业的健康发展提供了有力的政策保障。预制菜在C端市场的发展迎来了新的契机。 整体",
+                  "author": "餐饮小诸葛",
+                  "votes": 8,
+                  "date": "2024-12-01",
+                  "url": "https://zhuanlan.zhihu.com/p/10029962974?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4898841260286169088",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "中国预制菜行业发展规模及未来竞争趋势预测报告2024～2030年",
+              "url": "https://zhuanlan.zhihu.com/p/750352383?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:-7441088168992352615",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "中国预制菜行业发展规模及未来竞争趋势预测报告2024～2030年",
+                  "text": "3.4.4 餐饮连锁化进程持续提速 3.4.5 供应链助推餐饮行业发展 第四章 中国预制菜行业产业链分析 4.1 预制菜产业链概况 4.1.1 产业链基本概述 4.1.2 产业链增值环节 4.2 预制菜行业上游分析 4.2.1 畜牧养殖业 ",
+                  "author": "华研中商研究网",
+                  "votes": 1,
+                  "date": "2024-09-29",
+                  "url": "https://zhuanlan.zhihu.com/p/750352383?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-7441088168992352615",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "超级单品TOP100榜单发布,带你找到2024预制菜破圈的终极密码",
+              "url": "https://zhuanlan.zhihu.com/p/715784169?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:4555898966855509166",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "超级单品TOP100榜单发布,带你找到2024预制菜破圈的终极密码",
+                  "text": "近日，首届中国预制菜产业产品经理大会在成都举办，本次大会由中国预制菜行业壹号智库华食云创联合掌厨网-象手·生态预制菜三新展共同举办，深度聚焦预制菜领域，300余位预制菜产业经理人、餐饮负责人、行业IP大佬齐聚一堂，探讨行业现状、痛点以及创新",
+                  "author": "有哥供应链",
+                  "votes": 1,
+                  "date": "2024-08-21",
+                  "url": "https://zhuanlan.zhihu.com/p/715784169?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:4555898966855509166",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "三松兄弟营销数据 | 2024年预制菜市场消费趋势分析报告",
+              "url": "https://zhuanlan.zhihu.com/p/706982011?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:-586484380373565436",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "三松兄弟营销数据 | 2024年预制菜市场消费趋势分析报告",
+                  "text": "一、前言 2024年，三松兄弟【脚踏“十”地】之《一二线市场预制菜C端产品8大洞察与营销建议》直播完美落幕。我们将直播中公布的调研报告整理成详实的报告分享给大家，内容包括一二线市场预制菜C端现象解读，给出相对应的营销决策建议。希望帮助企业出",
+                  "author": "三松兄弟创意营销",
+                  "votes": 1,
+                  "date": "2024-07-04",
+                  "url": "https://zhuanlan.zhihu.com/p/706982011?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-586484380373565436",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "产业、行业、企业是这一类的关键词，占比约三分之二。"
+        },
+        {
+          "label": "消费与体验",
+          "share": 0.1667,
+          "summary": "2024 年，3 条讨论归入「消费与体验」，占本层样本 17%，主要涉及「好吃」、「价格」、「餐厅」。",
+          "itemIds": [
+            "zhihu:-319170778156591893",
+            "zhihu:8254397306092469989",
+            "zhihu:-1158382115735926716"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "说好的“母亲的味道”,说好的“不使用预制菜”,你居然还给我吃预制菜?小菜园IPO:餐饮新龙头的科技与狠活",
+              "url": "https://zhuanlan.zhihu.com/p/713701680?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 8,
+              "itemId": "zhihu:-319170778156591893",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜缘何“抢占”年夜饭餐桌?",
+              "url": "https://zhuanlan.zhihu.com/p/681969860?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:8254397306092469989",
+              "contentType": "Article"
+            },
+            {
+              "title": "美团盒马开卖「年夜饭」,五成消费者选择就地过年,美团、盒马哪个好吃?",
+              "url": "https://www.zhihu.com/question/509987915/answer/3357226445?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-1158382115735926716",
+              "contentType": "Answer"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "说好的“母亲的味道”,说好的“不使用预制菜”,你居然还给我吃预制菜?小菜园IPO:餐饮新龙头的科技与狠活",
+              "text": "按2023年收入计，大众市场约占国内中式餐饮市场的55.2%。 （来源：公司招股书） “小菜园”定位为大众市场，即平均客单价在100元以内。 该市场的价格竞争围绕在50-100元这一区间，并且国内连锁餐饮巨头云集，2023年的CR5仅为0.",
+              "author": "市值风云APP",
+              "votes": 8,
+              "date": "2024-08-09",
+              "url": "https://zhuanlan.zhihu.com/p/713701680?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-319170778156591893",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜缘何“抢占”年夜饭餐桌?",
+              "text": "在广州珠江新城写字楼上班的小陈回忆起一次不愉快的餐饮体验：“有一次在广州一家韩式料理店吃辛拉面。本来以为是手工拉面，结果看到后厨服务员拿出一包方便面，在电磁炉上架了一口小锅，倒上水开始煮面，煮完了捞到小钵里挤入酱料，边拌边端给我。5元成本预",
+              "author": "Real静水",
+              "votes": 0,
+              "date": "2024-02-09",
+              "url": "https://zhuanlan.zhihu.com/p/681969860?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:8254397306092469989",
+              "contentType": "Article"
+            },
+            {
+              "title": "美团盒马开卖「年夜饭」,五成消费者选择就地过年,美团、盒马哪个好吃?",
+              "text": "【盒马2024年夜饭曝光：半成品预制菜受追捧】距离龙年春节即将来临，今年这个春节意义特殊，可以不再有任何顾虑的团聚了。满满一桌的年夜饭，肯定会成为年味的重要气氛组，而且今年的年夜饭预订肯定会爆单。 1月8日，盒马启动“年货节”，年菜、八宝饭",
+              "author": "宏民",
+              "votes": 0,
+              "date": "2024-01-10",
+              "url": "https://www.zhihu.com/question/509987915/answer/3357226445?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1158382115735926716",
+              "contentType": "Answer"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "说好的“母亲的味道”,说好的“不使用预制菜”,你居然还给我吃预制菜?小菜园IPO:餐饮新龙头的科技与狠活",
+              "url": "https://zhuanlan.zhihu.com/p/713701680?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 8,
+              "itemId": "zhihu:-319170778156591893",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "说好的“母亲的味道”,说好的“不使用预制菜”,你居然还给我吃预制菜?小菜园IPO:餐饮新龙头的科技与狠活",
+                  "text": "按2023年收入计，大众市场约占国内中式餐饮市场的55.2%。 （来源：公司招股书） “小菜园”定位为大众市场，即平均客单价在100元以内。 该市场的价格竞争围绕在50-100元这一区间，并且国内连锁餐饮巨头云集，2023年的CR5仅为0.",
+                  "author": "市值风云APP",
+                  "votes": 8,
+                  "date": "2024-08-09",
+                  "url": "https://zhuanlan.zhihu.com/p/713701680?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-319170778156591893",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "预制菜缘何“抢占”年夜饭餐桌?",
+              "url": "https://zhuanlan.zhihu.com/p/681969860?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:8254397306092469989",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "预制菜缘何“抢占”年夜饭餐桌?",
+                  "text": "在广州珠江新城写字楼上班的小陈回忆起一次不愉快的餐饮体验：“有一次在广州一家韩式料理店吃辛拉面。本来以为是手工拉面，结果看到后厨服务员拿出一包方便面，在电磁炉上架了一口小锅，倒上水开始煮面，煮完了捞到小钵里挤入酱料，边拌边端给我。5元成本预",
+                  "author": "Real静水",
+                  "votes": 0,
+                  "date": "2024-02-09",
+                  "url": "https://zhuanlan.zhihu.com/p/681969860?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:8254397306092469989",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "美团盒马开卖「年夜饭」,五成消费者选择就地过年,美团、盒马哪个好吃?",
+              "url": "https://www.zhihu.com/question/509987915/answer/3357226445?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-1158382115735926716",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "美团盒马开卖「年夜饭」,五成消费者选择就地过年,美团、盒马哪个好吃?",
+                  "text": "【盒马2024年夜饭曝光：半成品预制菜受追捧】距离龙年春节即将来临，今年这个春节意义特殊，可以不再有任何顾虑的团聚了。满满一桌的年夜饭，肯定会成为年味的重要气氛组，而且今年的年夜饭预订肯定会爆单。 1月8日，盒马启动“年货节”，年菜、八宝饭",
+                  "author": "宏民",
+                  "votes": 0,
+                  "date": "2024-01-10",
+                  "url": "https://www.zhihu.com/question/509987915/answer/3357226445?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1158382115735926716",
+                  "contentType": "Answer"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "好吃、价格、餐厅被提及，样本量不大。"
+        },
+        {
+          "label": "食品安全",
+          "share": 0.1111,
+          "summary": "2024 年，2 条讨论归入「食品安全」，占本层样本 11%，主要涉及「安全」、「添加剂」、「防腐」。",
+          "itemIds": [
+            "zhihu:-720710729302517262",
+            "zhihu:7742431498367617147"
+          ],
+          "color": "#5B6C8F",
+          "questions": [
+            {
+              "title": "2024 年有哪些是「因好奇」尝试制作或吃到的美食?味道怎么样?",
+              "url": "https://www.zhihu.com/question/6753845155/answer/63879471371?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 21,
+              "itemId": "zhihu:-720710729302517262",
+              "contentType": "Answer"
+            },
+            {
+              "title": "预制菜为何一边被喷一边火爆?2023年市场达5100亿,2025冲刺万亿",
+              "url": "https://zhuanlan.zhihu.com/p/14572654946?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 3,
+              "itemId": "zhihu:7742431498367617147",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2024 年有哪些是「因好奇」尝试制作或吃到的美食?味道怎么样?",
+              "text": "可能是遗传了中国胃的基因，之前一直对预制菜，料理包之类的食物非常反感。 直到我屈服于饭店好贵，外卖难吃的现实下，看到网上有人推荐快手菜料理包，出于好奇和超高的性价比，买了一份酸汤肥牛的料理包进行尝试，好家伙，直接打开了新世界的大门。 先抛开",
+              "author": "云中谁寄锦书来",
+              "votes": 21,
+              "date": "2024-12-25",
+              "url": "https://www.zhihu.com/question/6753845155/answer/63879471371?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-720710729302517262",
+              "contentType": "Answer"
+            },
+            {
+              "title": "预制菜为何一边被喷一边火爆?2023年市场达5100亿,2025冲刺万亿",
+              "text": "2023年，中国预制菜市场规模已达5100亿元，预计2025年将突破万亿级别，相关企业数量超过6.4万家。然而，预制菜在快速发展的同时，也面临着巨大的争议。消费者对其食品安全、营养价值以及口感等方面存在诸多质疑。尽管如此，预制菜在市场上依然",
+              "author": "中箸接头筷工厂",
+              "votes": 3,
+              "date": "2024-12-25",
+              "url": "https://zhuanlan.zhihu.com/p/14572654946?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:7742431498367617147",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2024 年有哪些是「因好奇」尝试制作或吃到的美食?味道怎么样?",
+              "url": "https://www.zhihu.com/question/6753845155/answer/63879471371?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 21,
+              "itemId": "zhihu:-720710729302517262",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "2024 年有哪些是「因好奇」尝试制作或吃到的美食?味道怎么样?",
+                  "text": "可能是遗传了中国胃的基因，之前一直对预制菜，料理包之类的食物非常反感。 直到我屈服于饭店好贵，外卖难吃的现实下，看到网上有人推荐快手菜料理包，出于好奇和超高的性价比，买了一份酸汤肥牛的料理包进行尝试，好家伙，直接打开了新世界的大门。 先抛开",
+                  "author": "云中谁寄锦书来",
+                  "votes": 21,
+                  "date": "2024-12-25",
+                  "url": "https://www.zhihu.com/question/6753845155/answer/63879471371?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-720710729302517262",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "预制菜为何一边被喷一边火爆?2023年市场达5100亿,2025冲刺万亿",
+              "url": "https://zhuanlan.zhihu.com/p/14572654946?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 3,
+              "itemId": "zhihu:7742431498367617147",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "预制菜为何一边被喷一边火爆?2023年市场达5100亿,2025冲刺万亿",
+                  "text": "2023年，中国预制菜市场规模已达5100亿元，预计2025年将突破万亿级别，相关企业数量超过6.4万家。然而，预制菜在快速发展的同时，也面临着巨大的争议。消费者对其食品安全、营养价值以及口感等方面存在诸多质疑。尽管如此，预制菜在市场上依然",
+                  "author": "中箸接头筷工厂",
+                  "votes": 3,
+                  "date": "2024-12-25",
+                  "url": "https://zhuanlan.zhihu.com/p/14572654946?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:7742431498367617147",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "安全、添加剂、防腐是这一类的关键词，样本较少。"
+        },
+        {
+          "label": "其他讨论",
+          "share": 0.0556,
+          "summary": "2024 年，1 条讨论归入「其他讨论」，占本层样本 6%。",
+          "itemIds": [
+            "zhihu:7935914271621975589"
+          ],
+          "color": "#9C4A4A",
+          "questions": [
+            {
+              "title": "占领年夜饭半壁江山,2024年预制菜能火下去吗?",
+              "url": "https://zhuanlan.zhihu.com/p/684211159?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:7935914271621975589",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "占领年夜饭半壁江山,2024年预制菜能火下去吗?",
+              "text": "2024年2月3日，国务院发布了中央一号文件《关于学习运用“千村示范、万村整治”工程经验有力有效推进乡村全面振兴的意见》，其中第三部分第十二条提到“推动农产品加工业优化升级。推进农产品生产和初加工、精深加工协同发展，促进就近就地转化增值。推",
+              "author": "辰智大数据",
+              "votes": 0,
+              "date": "2024-02-27",
+              "url": "https://zhuanlan.zhihu.com/p/684211159?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:7935914271621975589",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "占领年夜饭半壁江山,2024年预制菜能火下去吗?",
+              "url": "https://zhuanlan.zhihu.com/p/684211159?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:7935914271621975589",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "占领年夜饭半壁江山,2024年预制菜能火下去吗?",
+                  "text": "2024年2月3日，国务院发布了中央一号文件《关于学习运用“千村示范、万村整治”工程经验有力有效推进乡村全面振兴的意见》，其中第三部分第十二条提到“推动农产品加工业优化升级。推进农产品生产和初加工、精深加工协同发展，促进就近就地转化增值。推",
+                  "author": "辰智大数据",
+                  "votes": 0,
+                  "date": "2024-02-27",
+                  "url": "https://zhuanlan.zhihu.com/p/684211159?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:7935914271621975589",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "少量讨论未归入上述类别。"
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "监管",
+          "why": "本年在 3 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:-4898841260286169088",
+            "zhihu:-2932336651411211485",
+            "zhihu:5788456832770300685"
+          ]
+        },
+        {
+          "term": "防腐",
+          "why": "本年在 3 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:-720710729302517262",
+            "zhihu:-2932336651411211485",
+            "zhihu:5788456832770300685"
+          ]
+        }
+      ],
+      "fadedTerms": [
+        {
+          "term": "做饭",
+          "why": "上一年有 2 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:-227821528846288493",
+            "zhihu:-5300141819267744344"
+          ]
+        },
+        {
+          "term": "厨房",
+          "why": "上一年有 2 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:7261862880308087843",
+            "zhihu:-8255014318875324910"
+          ]
+        }
+      ],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "new_variable",
+        "headline": "「监管」进入讨论视野",
+        "explanation": "2024 年，12 条讨论归入「行业与标准」，占本层样本 67%，主要涉及「产业」、「行业」、「企业」。新词「监管」、「防腐」进入讨论，而「做饭」、「厨房」等说法退场。相关样本较上年明显收缩，这一变化更适合作为方向信号。",
+        "tension": null,
+        "watch": "观察「监管」是否在后续年份持续出现",
+        "evidenceIds": [
+          "zhihu:-4627885076354305933",
+          "zhihu:-4898841260286169088",
+          "zhihu:-7441088168992352615",
+          "zhihu:4555898966855509166",
+          "zhihu:-586484380373565436",
+          "zhihu:-2932336651411211485",
+          "zhihu:-7372137232218217607",
+          "zhihu:7158007009758749162",
+          "zhihu:5788456832770300685",
+          "zhihu:4128725488471043965",
+          "zhihu:700816007455967214",
+          "zhihu:8621777401180486012"
+        ],
+        "confidence": "medium"
+      },
+      "questions": [
+        {
+          "title": "2024 年有哪些是「因好奇」尝试制作或吃到的美食?味道怎么样?",
+          "url": "https://www.zhihu.com/question/6753845155/answer/63879471371?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 21,
+          "itemId": "zhihu:-720710729302517262",
+          "contentType": "Answer"
+        },
+        {
+          "title": "2024年,预制菜还能火下去吗?",
+          "url": "https://zhuanlan.zhihu.com/p/680702186?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 20,
+          "itemId": "zhihu:-4627885076354305933",
+          "contentType": "Article"
+        },
+        {
+          "title": "2024预制菜零售品牌TOP100揭晓!多个餐饮品牌上榜",
+          "url": "https://zhuanlan.zhihu.com/p/10029962974?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 8,
+          "itemId": "zhihu:-4898841260286169088",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "2024 年有哪些是「因好奇」尝试制作或吃到的美食?味道怎么样?",
+          "text": "可能是遗传了中国胃的基因，之前一直对预制菜，料理包之类的食物非常反感。 直到我屈服于饭店好贵，外卖难吃的现实下，看到网上有人推荐快手菜料理包，出于好奇和超高的性价比，买了一份酸汤肥牛的料理包进行尝试，好家伙，直接打开了新世界的大门。 先抛开",
+          "author": "云中谁寄锦书来",
+          "votes": 21,
+          "date": "2024-12-25",
+          "url": "https://www.zhihu.com/question/6753845155/answer/63879471371?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-720710729302517262",
+          "contentType": "Answer"
+        },
+        {
+          "title": "2024年,预制菜还能火下去吗?",
+          "text": "来源 | 伯虎财经（bohuFN） 作者 | 安晓 你能接受预制菜吗？ 经过去年“预制菜进校园”“6000元酒席七成是预制菜”等事件后，大众对预制菜的抵触情绪似乎到达了顶峰，市场内甚至冒出不少“预制菜就是猪狗食”、“人类饲料”、“垃圾食品”",
+          "author": "伯虎财经",
+          "votes": 20,
+          "date": "2024-01-31",
+          "url": "https://zhuanlan.zhihu.com/p/680702186?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-4627885076354305933",
+          "contentType": "Article"
+        },
+        {
+          "title": "2024预制菜零售品牌TOP100揭晓!多个餐饮品牌上榜",
+          "text": "今年3月，市场监管总局等六部门联合印发了《关于加强预制菜食品安全监管 促进产业高质量发展的通知》，明确了预制菜的定义、分类和监管要求，为预制菜“正名”，给预制菜产业的健康发展提供了有力的政策保障。预制菜在C端市场的发展迎来了新的契机。 整体",
+          "author": "餐饮小诸葛",
+          "votes": 8,
+          "date": "2024-12-01",
+          "url": "https://zhuanlan.zhihu.com/p/10029962974?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-4898841260286169088",
+          "contentType": "Article"
+        },
+        {
+          "title": "说好的“母亲的味道”,说好的“不使用预制菜”,你居然还给我吃预制菜?小菜园IPO:餐饮新龙头的科技与狠活",
+          "text": "按2023年收入计，大众市场约占国内中式餐饮市场的55.2%。 （来源：公司招股书） “小菜园”定位为大众市场，即平均客单价在100元以内。 该市场的价格竞争围绕在50-100元这一区间，并且国内连锁餐饮巨头云集，2023年的CR5仅为0.",
+          "author": "市值风云APP",
+          "votes": 8,
+          "date": "2024-08-09",
+          "url": "https://zhuanlan.zhihu.com/p/713701680?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-319170778156591893",
+          "contentType": "Article"
+        },
+        {
+          "title": "预制菜为何一边被喷一边火爆?2023年市场达5100亿,2025冲刺万亿",
+          "text": "2023年，中国预制菜市场规模已达5100亿元，预计2025年将突破万亿级别，相关企业数量超过6.4万家。然而，预制菜在快速发展的同时，也面临着巨大的争议。消费者对其食品安全、营养价值以及口感等方面存在诸多质疑。尽管如此，预制菜在市场上依然",
+          "author": "中箸接头筷工厂",
+          "votes": 3,
+          "date": "2024-12-25",
+          "url": "https://zhuanlan.zhihu.com/p/14572654946?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:7742431498367617147",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "行业与标准仍是讨论主体，产业、行业、企业被反复提到；新词「监管」「防腐」进入讨论，「做饭」「厨房」等说法退场。样本较上年收缩，这一变化更适合作为方向信号。"
+    },
+    {
+      "year": 2025,
+      "sampleCount": 13,
+      "themes": [
+        {
+          "label": "行业与标准",
+          "share": 0.4615,
+          "summary": "2025 年，6 条讨论归入「行业与标准」，占本层样本 46%，主要涉及「行业」、「标准」、「产业」。",
+          "itemIds": [
+            "zhihu:-6620713613957715029",
+            "zhihu:578164673913381573",
+            "zhihu:6169944439183421021",
+            "zhihu:-1948558869034008061",
+            "zhihu:9136427242869222130",
+            "zhihu:-6107356966003844528"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "最新发布|2025年中国预制菜产业发展报告",
+              "url": "https://zhuanlan.zhihu.com/p/1939392698609009863?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 4,
+              "itemId": "zhihu:-6620713613957715029",
+              "contentType": "Article"
+            },
+            {
+              "title": "“预制菜”国标将至,现状如何?一文读懂定义、标准与您的权利。",
+              "url": "https://zhuanlan.zhihu.com/p/1950265808455438945?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:6169944439183421021",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜禁止添加防腐剂,为你详细解读!.docx",
+              "url": "https://zhuanlan.zhihu.com/p/1962623807471715371?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:578164673913381573",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "最新发布|2025年中国预制菜产业发展报告",
+              "text": "国联水产集团相关负责人曾经公开表示，“国联水产在选品时，会考虑选择市场规模在千亿级以上的大单品。”国联水产选择打造的大单品，往往都是市场发展成熟的大单品，如烤鱼的市场规模达到千亿级别，而小龙虾的产值也有接近4000亿元的市场规模。 图片来源",
+              "author": "辰智大数据",
+              "votes": 4,
+              "date": "2025-08-14",
+              "url": "https://zhuanlan.zhihu.com/p/1939392698609009863?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-6620713613957715029",
+              "contentType": "Article"
+            },
+            {
+              "title": "“预制菜”国标将至,现状如何?一文读懂定义、标准与您的权利。",
+              "text": "预制菜也称预制菜肴，是指以一种或多种食用农产品及其制品为原料，使用或不使用调味料等辅料，不添加防腐剂，经工业化预加工（如搅拌、腌制、滚揉、成型、炒、炸、烤、煮、蒸等）制成，配以或不配以调味料包，符合产品标签标明的贮存、运输及销售条件，加热或",
+              "author": "杨海弢律师",
+              "votes": 2,
+              "date": "2025-09-13",
+              "url": "https://zhuanlan.zhihu.com/p/1950265808455438945?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:6169944439183421021",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜禁止添加防腐剂,为你详细解读!.docx",
+              "text": "今天我就作为行内人，来给大家解读一下这个通知，看看对消费者到底有什么好处，给行内人有什么样的启发。那首先来说新规的第一个要点，明确划分了预制菜的范围，跟我之前说的几乎是一模一样。 使用一种或多种农产品，使用或不使用调味料，不添加防腐剂，经过",
+              "author": "琪琪2",
+              "votes": 1,
+              "date": "2025-10-17",
+              "url": "https://zhuanlan.zhihu.com/p/1962623807471715371?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:578164673913381573",
+              "contentType": "Article"
+            },
+            {
+              "title": "2024食品行业预制菜趋势报告",
+              "text": "在货架电商领域，预制菜作为新兴品类正处于快速扩张的黄金期。尽管当前销售份额相对有限，但年同比增速超 30%，展现出强劲的增长活力。市场竞争热度逐年攀升，销售额、店铺数量与商品种类呈现爆发式增长。其中，包装速食菜 / 预制菜和猪肉类预制菜两大",
+              "author": "营销宝藏",
+              "votes": 1,
+              "date": "2025-02-06",
+              "url": "https://zhuanlan.zhihu.com/p/21618337324?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1948558869034008061",
+              "contentType": "Article"
+            },
+            {
+              "title": "事关预制菜 人民日报、新华社、央视集体发文",
+              "text": "通知中明确，大力推广餐饮环节使用预制菜明示，保障消费者的知情权和选择权。事实上，更多理性的消费者也并非反对预制，而是反对隐瞒和欺诈。 筑牢健康安心餐饮底线 讨论甚至争议背后一个不争的事实是预制菜是食品工业的重要组成部分，如何使其良性发展，满",
+              "author": "花海中的猪还是猪",
+              "votes": 0,
+              "date": "2025-09-15",
+              "url": "https://zhuanlan.zhihu.com/p/1950974764312167764?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:9136427242869222130",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "最新发布|2025年中国预制菜产业发展报告",
+              "url": "https://zhuanlan.zhihu.com/p/1939392698609009863?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 4,
+              "itemId": "zhihu:-6620713613957715029",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "最新发布|2025年中国预制菜产业发展报告",
+                  "text": "国联水产集团相关负责人曾经公开表示，“国联水产在选品时，会考虑选择市场规模在千亿级以上的大单品。”国联水产选择打造的大单品，往往都是市场发展成熟的大单品，如烤鱼的市场规模达到千亿级别，而小龙虾的产值也有接近4000亿元的市场规模。 图片来源",
+                  "author": "辰智大数据",
+                  "votes": 4,
+                  "date": "2025-08-14",
+                  "url": "https://zhuanlan.zhihu.com/p/1939392698609009863?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-6620713613957715029",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "“预制菜”国标将至,现状如何?一文读懂定义、标准与您的权利。",
+              "url": "https://zhuanlan.zhihu.com/p/1950265808455438945?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:6169944439183421021",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "“预制菜”国标将至,现状如何?一文读懂定义、标准与您的权利。",
+                  "text": "预制菜也称预制菜肴，是指以一种或多种食用农产品及其制品为原料，使用或不使用调味料等辅料，不添加防腐剂，经工业化预加工（如搅拌、腌制、滚揉、成型、炒、炸、烤、煮、蒸等）制成，配以或不配以调味料包，符合产品标签标明的贮存、运输及销售条件，加热或",
+                  "author": "杨海弢律师",
+                  "votes": 2,
+                  "date": "2025-09-13",
+                  "url": "https://zhuanlan.zhihu.com/p/1950265808455438945?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:6169944439183421021",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "预制菜禁止添加防腐剂,为你详细解读!.docx",
+              "url": "https://zhuanlan.zhihu.com/p/1962623807471715371?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:578164673913381573",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "预制菜禁止添加防腐剂,为你详细解读!.docx",
+                  "text": "今天我就作为行内人，来给大家解读一下这个通知，看看对消费者到底有什么好处，给行内人有什么样的启发。那首先来说新规的第一个要点，明确划分了预制菜的范围，跟我之前说的几乎是一模一样。 使用一种或多种农产品，使用或不使用调味料，不添加防腐剂，经过",
+                  "author": "琪琪2",
+                  "votes": 1,
+                  "date": "2025-10-17",
+                  "url": "https://zhuanlan.zhihu.com/p/1962623807471715371?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:578164673913381573",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2024食品行业预制菜趋势报告",
+              "url": "https://zhuanlan.zhihu.com/p/21618337324?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:-1948558869034008061",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2024食品行业预制菜趋势报告",
+                  "text": "在货架电商领域，预制菜作为新兴品类正处于快速扩张的黄金期。尽管当前销售份额相对有限，但年同比增速超 30%，展现出强劲的增长活力。市场竞争热度逐年攀升，销售额、店铺数量与商品种类呈现爆发式增长。其中，包装速食菜 / 预制菜和猪肉类预制菜两大",
+                  "author": "营销宝藏",
+                  "votes": 1,
+                  "date": "2025-02-06",
+                  "url": "https://zhuanlan.zhihu.com/p/21618337324?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1948558869034008061",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "事关预制菜 人民日报、新华社、央视集体发文",
+              "url": "https://zhuanlan.zhihu.com/p/1950974764312167764?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:9136427242869222130",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "事关预制菜 人民日报、新华社、央视集体发文",
+                  "text": "通知中明确，大力推广餐饮环节使用预制菜明示，保障消费者的知情权和选择权。事实上，更多理性的消费者也并非反对预制，而是反对隐瞒和欺诈。 筑牢健康安心餐饮底线 讨论甚至争议背后一个不争的事实是预制菜是食品工业的重要组成部分，如何使其良性发展，满",
+                  "author": "花海中的猪还是猪",
+                  "votes": 0,
+                  "date": "2025-09-15",
+                  "url": "https://zhuanlan.zhihu.com/p/1950974764312167764?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:9136427242869222130",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "行业、标准、产业是这一类的关键词，占比不足一半。"
+        },
+        {
+          "label": "其他讨论",
+          "share": 0.3077,
+          "summary": "2025 年，4 条讨论归入「其他讨论」，占本层样本 31%。",
+          "itemIds": [
+            "zhihu:6714228052772664512",
+            "zhihu:9185108377376603409",
+            "zhihu:-4742239460241502643",
+            "zhihu:-479745667025051792"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "2025 年年夜饭,预制菜在一片骂声中热销,背后原因有哪些?你能接受年夜饭吃预制菜吗?",
+              "url": "https://www.zhihu.com/question/11055714351/answer/91570053800?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 779,
+              "itemId": "zhihu:6714228052772664512",
+              "contentType": "Answer"
+            },
+            {
+              "title": "西贝怎么了?为什么没生意?",
+              "url": "https://www.zhihu.com/question/1953464772331831470/answer/1953941971975537603?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 74,
+              "itemId": "zhihu:9185108377376603409",
+              "contentType": "Answer"
+            },
+            {
+              "title": "西贝,给罗永浩上了一课",
+              "url": "https://zhuanlan.zhihu.com/p/1949890509255448204?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 40,
+              "itemId": "zhihu:-4742239460241502643",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2025 年年夜饭,预制菜在一片骂声中热销,背后原因有哪些?你能接受年夜饭吃预制菜吗?",
+              "text": "鱼是年前炸好的，鸡爪子是提前卤过的，烧鱼的时候多加了些汤，把鸡爪子摁在里面又煨了一下。烧鱼时还费了一翻周折，锅太小，鱼尾拱在锅外面，煨不住，只好把尾巴弄断烧好后又兑在一起。 牛肉也是年前卤好的，保鲜膜封着放在冰柜保鲜上。它是最早端上桌的，他",
+              "author": "大宝",
+              "votes": 779,
+              "date": "2025-02-02",
+              "url": "https://www.zhihu.com/question/11055714351/answer/91570053800?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:6714228052772664512",
+              "contentType": "Answer"
+            },
+            {
+              "title": "西贝怎么了?为什么没生意?",
+              "text": "西贝买的都是是三块钱一斤的临期料理冻包，2024年9月生产的料理包昨天刚到西贝。 料理包的原材料就是临期的冻肉，做成料理包后保质期又延长了一两年，最可怕的是西贝还买的是临期的料理包，食材得有多大年纪还真不好猜。 谁还敢去呢。",
+              "author": "进击的哞哞",
+              "votes": 74,
+              "date": "2025-09-23",
+              "url": "https://www.zhihu.com/question/1953464772331831470/answer/1953941971975537603?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:9185108377376603409",
+              "contentType": "Answer"
+            },
+            {
+              "title": "西贝,给罗永浩上了一课",
+              "text": "定焦One（dingjiaoone）原创 作者 | 金玙璠 李梦冉 编辑 | 魏佳 罗永浩，将本就“风评不好”的预制菜再次推上风口浪尖。 9月10日，罗永浩发博公开吐槽连锁餐饮品牌西贝：“好久没吃西贝了，今天下飞机跟同事吃了一顿，发现几乎全",
+              "author": "定焦One",
+              "votes": 40,
+              "date": "2025-09-12",
+              "url": "https://zhuanlan.zhihu.com/p/1949890509255448204?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4742239460241502643",
+              "contentType": "Article"
+            },
+            {
+              "title": "年味变了!2025年夜饭预制菜卖爆,资本又赢了?",
+              "text": "边骂边吃，预制菜成功混入年夜饭，资本又赢了？ 每年春节，年夜饭是家家户户最重要的仪式感，但今年情况有变，混进去了一个异类——预制菜。 无论多么复杂高端的食材，通通只需要打开包装，放进容器，热上几分钟，就能被端到年夜饭的餐桌上。 为此有人感叹",
+              "author": "北向财经",
+              "votes": 0,
+              "date": "2025-02-05",
+              "url": "https://zhuanlan.zhihu.com/p/21431781034?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-479745667025051792",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2025 年年夜饭,预制菜在一片骂声中热销,背后原因有哪些?你能接受年夜饭吃预制菜吗?",
+              "url": "https://www.zhihu.com/question/11055714351/answer/91570053800?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 779,
+              "itemId": "zhihu:6714228052772664512",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "2025 年年夜饭,预制菜在一片骂声中热销,背后原因有哪些?你能接受年夜饭吃预制菜吗?",
+                  "text": "鱼是年前炸好的，鸡爪子是提前卤过的，烧鱼的时候多加了些汤，把鸡爪子摁在里面又煨了一下。烧鱼时还费了一翻周折，锅太小，鱼尾拱在锅外面，煨不住，只好把尾巴弄断烧好后又兑在一起。 牛肉也是年前卤好的，保鲜膜封着放在冰柜保鲜上。它是最早端上桌的，他",
+                  "author": "大宝",
+                  "votes": 779,
+                  "date": "2025-02-02",
+                  "url": "https://www.zhihu.com/question/11055714351/answer/91570053800?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:6714228052772664512",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "西贝怎么了?为什么没生意?",
+              "url": "https://www.zhihu.com/question/1953464772331831470/answer/1953941971975537603?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 74,
+              "itemId": "zhihu:9185108377376603409",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "西贝怎么了?为什么没生意?",
+                  "text": "西贝买的都是是三块钱一斤的临期料理冻包，2024年9月生产的料理包昨天刚到西贝。 料理包的原材料就是临期的冻肉，做成料理包后保质期又延长了一两年，最可怕的是西贝还买的是临期的料理包，食材得有多大年纪还真不好猜。 谁还敢去呢。",
+                  "author": "进击的哞哞",
+                  "votes": 74,
+                  "date": "2025-09-23",
+                  "url": "https://www.zhihu.com/question/1953464772331831470/answer/1953941971975537603?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:9185108377376603409",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "西贝,给罗永浩上了一课",
+              "url": "https://zhuanlan.zhihu.com/p/1949890509255448204?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 40,
+              "itemId": "zhihu:-4742239460241502643",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "西贝,给罗永浩上了一课",
+                  "text": "定焦One（dingjiaoone）原创 作者 | 金玙璠 李梦冉 编辑 | 魏佳 罗永浩，将本就“风评不好”的预制菜再次推上风口浪尖。 9月10日，罗永浩发博公开吐槽连锁餐饮品牌西贝：“好久没吃西贝了，今天下飞机跟同事吃了一顿，发现几乎全",
+                  "author": "定焦One",
+                  "votes": 40,
+                  "date": "2025-09-12",
+                  "url": "https://zhuanlan.zhihu.com/p/1949890509255448204?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4742239460241502643",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "年味变了!2025年夜饭预制菜卖爆,资本又赢了?",
+              "url": "https://zhuanlan.zhihu.com/p/21431781034?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-479745667025051792",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "年味变了!2025年夜饭预制菜卖爆,资本又赢了?",
+                  "text": "边骂边吃，预制菜成功混入年夜饭，资本又赢了？ 每年春节，年夜饭是家家户户最重要的仪式感，但今年情况有变，混进去了一个异类——预制菜。 无论多么复杂高端的食材，通通只需要打开包装，放进容器，热上几分钟，就能被端到年夜饭的餐桌上。 为此有人感叹",
+                  "author": "北向财经",
+                  "votes": 0,
+                  "date": "2025-02-05",
+                  "url": "https://zhuanlan.zhihu.com/p/21431781034?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-479745667025051792",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "未归入上述类别的讨论占比有所上升。"
+        },
+        {
+          "label": "消费与体验",
+          "share": 0.1538,
+          "summary": "2025 年，2 条讨论归入「消费与体验」，占本层样本 15%，主要涉及「餐厅」、「外卖」。",
+          "itemIds": [
+            "zhihu:6883038003659131227",
+            "zhihu:2248417255095182575"
+          ],
+          "color": "#5B6C8F",
+          "questions": [
+            {
+              "title": "1分钟出餐的预制菜,你敢吃,他敢卖",
+              "url": "https://zhuanlan.zhihu.com/p/1898802517019701424?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 26,
+              "itemId": "zhihu:6883038003659131227",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜,没有什么可遮遮掩掩的",
+              "url": "https://zhuanlan.zhihu.com/p/1950510660292163485?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 3,
+              "itemId": "zhihu:2248417255095182575",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "1分钟出餐的预制菜,你敢吃,他敢卖",
+              "text": "文章开始前，可以先问自己几个问题： “平时吃的外卖，是预制菜吗？” “经常吃的早点，是预制菜吗？” “经常光顾的餐饮店，是否使用了预制菜？” 之所以这么问，是因为「预制菜」的大名早已人尽皆知，但许多人却对其一知半解，什么是预制菜、哪些是预制",
+              "author": "视觉志",
+              "votes": 26,
+              "date": "2025-04-24",
+              "url": "https://zhuanlan.zhihu.com/p/1898802517019701424?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:6883038003659131227",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜,没有什么可遮遮掩掩的",
+              "text": "2024年4月，老乡鸡发布《老乡鸡菜品溯源报告》，其中指出，老乡鸡的餐厅正餐菜品119个，其中“餐厅现做”84个，占比70.6%（生鲜现做30个、 生切现做29个、生调现做25个）；“半预制”33个，占比27.7%；“复热预制”2个，占比 ",
+              "author": "FBIF食品饮料创新",
+              "votes": 3,
+              "date": "2025-09-14",
+              "url": "https://zhuanlan.zhihu.com/p/1950510660292163485?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:2248417255095182575",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "1分钟出餐的预制菜,你敢吃,他敢卖",
+              "url": "https://zhuanlan.zhihu.com/p/1898802517019701424?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 26,
+              "itemId": "zhihu:6883038003659131227",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "1分钟出餐的预制菜,你敢吃,他敢卖",
+                  "text": "文章开始前，可以先问自己几个问题： “平时吃的外卖，是预制菜吗？” “经常吃的早点，是预制菜吗？” “经常光顾的餐饮店，是否使用了预制菜？” 之所以这么问，是因为「预制菜」的大名早已人尽皆知，但许多人却对其一知半解，什么是预制菜、哪些是预制",
+                  "author": "视觉志",
+                  "votes": 26,
+                  "date": "2025-04-24",
+                  "url": "https://zhuanlan.zhihu.com/p/1898802517019701424?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:6883038003659131227",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "预制菜,没有什么可遮遮掩掩的",
+              "url": "https://zhuanlan.zhihu.com/p/1950510660292163485?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 3,
+              "itemId": "zhihu:2248417255095182575",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "预制菜,没有什么可遮遮掩掩的",
+                  "text": "2024年4月，老乡鸡发布《老乡鸡菜品溯源报告》，其中指出，老乡鸡的餐厅正餐菜品119个，其中“餐厅现做”84个，占比70.6%（生鲜现做30个、 生切现做29个、生调现做25个）；“半预制”33个，占比27.7%；“复热预制”2个，占比 ",
+                  "author": "FBIF食品饮料创新",
+                  "votes": 3,
+                  "date": "2025-09-14",
+                  "url": "https://zhuanlan.zhihu.com/p/1950510660292163485?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:2248417255095182575",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "餐厅、外卖被提及，样本很少。"
+        },
+        {
+          "label": "食品安全",
+          "share": 0.0769,
+          "summary": "2025 年，1 条讨论归入「食品安全」，占本层样本 8%，主要涉及「安全」、「防腐」、「健康」。",
+          "itemIds": [
+            "zhihu:-1396246490107764007"
+          ],
+          "color": "#9C4A4A",
+          "questions": [
+            {
+              "title": "预制菜不得添加防腐剂,如何执行?",
+              "url": "https://zhuanlan.zhihu.com/p/1943434697934865348?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:-1396246490107764007",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "预制菜不得添加防腐剂,如何执行?",
+              "text": "2024年3月市场监管总局联合教育部、工业和信息化部、农业农村部、商务部、国家卫生健康委印发的《关于加强预制菜食品安全监管促进产业高质量发展的通知》，开篇给预制菜下定义时，就明确限定“不添加防腐剂”：预制菜也称预制菜肴，是以一种或多种食用农",
+              "author": "黄璞琳",
+              "votes": 2,
+              "date": "2025-09-01",
+              "url": "https://zhuanlan.zhihu.com/p/1943434697934865348?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1396246490107764007",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "预制菜不得添加防腐剂,如何执行?",
+              "url": "https://zhuanlan.zhihu.com/p/1943434697934865348?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:-1396246490107764007",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "预制菜不得添加防腐剂,如何执行?",
+                  "text": "2024年3月市场监管总局联合教育部、工业和信息化部、农业农村部、商务部、国家卫生健康委印发的《关于加强预制菜食品安全监管促进产业高质量发展的通知》，开篇给预制菜下定义时，就明确限定“不添加防腐剂”：预制菜也称预制菜肴，是以一种或多种食用农",
+                  "author": "黄璞琳",
+                  "votes": 2,
+                  "date": "2025-09-01",
+                  "url": "https://zhuanlan.zhihu.com/p/1943434697934865348?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1396246490107764007",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "安全、防腐、健康是这一类的关键词，样本很少。"
+        }
+      ],
+      "newTerms": [],
+      "fadedTerms": [
+        {
+          "term": "企业",
+          "why": "上一年有 6 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:7742431498367617147",
+            "zhihu:-586484380373565436",
+            "zhihu:-7372137232218217607",
+            "zhihu:7158007009758749162",
+            "zhihu:5788456832770300685",
+            "zhihu:700816007455967214"
+          ]
+        },
+        {
+          "term": "TOP100",
+          "why": "上一年有 2 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:-4898841260286169088",
+            "zhihu:4555898966855509166"
+          ]
+        }
+      ],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "decline",
+        "headline": "「行业与标准」讨论明显收缩",
+        "explanation": "2025 年，6 条讨论归入「行业与标准」，占本层样本 46%，主要涉及「行业」、「标准」、「产业」。「企业」、「TOP100」等说法退场。相关样本较上年明显收缩，这一变化更适合作为方向信号。",
+        "tension": null,
+        "watch": null,
+        "evidenceIds": [
+          "zhihu:-6620713613957715029",
+          "zhihu:578164673913381573",
+          "zhihu:6169944439183421021",
+          "zhihu:-1948558869034008061",
+          "zhihu:9136427242869222130",
+          "zhihu:-6107356966003844528"
+        ],
+        "confidence": "medium"
+      },
+      "questions": [
+        {
+          "title": "2025 年年夜饭,预制菜在一片骂声中热销,背后原因有哪些?你能接受年夜饭吃预制菜吗?",
+          "url": "https://www.zhihu.com/question/11055714351/answer/91570053800?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 779,
+          "itemId": "zhihu:6714228052772664512",
+          "contentType": "Answer"
+        },
+        {
+          "title": "西贝怎么了?为什么没生意?",
+          "url": "https://www.zhihu.com/question/1953464772331831470/answer/1953941971975537603?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 74,
+          "itemId": "zhihu:9185108377376603409",
+          "contentType": "Answer"
+        },
+        {
+          "title": "西贝,给罗永浩上了一课",
+          "url": "https://zhuanlan.zhihu.com/p/1949890509255448204?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 40,
+          "itemId": "zhihu:-4742239460241502643",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "2025 年年夜饭,预制菜在一片骂声中热销,背后原因有哪些?你能接受年夜饭吃预制菜吗?",
+          "text": "鱼是年前炸好的，鸡爪子是提前卤过的，烧鱼的时候多加了些汤，把鸡爪子摁在里面又煨了一下。烧鱼时还费了一翻周折，锅太小，鱼尾拱在锅外面，煨不住，只好把尾巴弄断烧好后又兑在一起。 牛肉也是年前卤好的，保鲜膜封着放在冰柜保鲜上。它是最早端上桌的，他",
+          "author": "大宝",
+          "votes": 779,
+          "date": "2025-02-02",
+          "url": "https://www.zhihu.com/question/11055714351/answer/91570053800?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:6714228052772664512",
+          "contentType": "Answer"
+        },
+        {
+          "title": "西贝怎么了?为什么没生意?",
+          "text": "西贝买的都是是三块钱一斤的临期料理冻包，2024年9月生产的料理包昨天刚到西贝。 料理包的原材料就是临期的冻肉，做成料理包后保质期又延长了一两年，最可怕的是西贝还买的是临期的料理包，食材得有多大年纪还真不好猜。 谁还敢去呢。",
+          "author": "进击的哞哞",
+          "votes": 74,
+          "date": "2025-09-23",
+          "url": "https://www.zhihu.com/question/1953464772331831470/answer/1953941971975537603?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:9185108377376603409",
+          "contentType": "Answer"
+        },
+        {
+          "title": "西贝,给罗永浩上了一课",
+          "text": "定焦One（dingjiaoone）原创 作者 | 金玙璠 李梦冉 编辑 | 魏佳 罗永浩，将本就“风评不好”的预制菜再次推上风口浪尖。 9月10日，罗永浩发博公开吐槽连锁餐饮品牌西贝：“好久没吃西贝了，今天下飞机跟同事吃了一顿，发现几乎全",
+          "author": "定焦One",
+          "votes": 40,
+          "date": "2025-09-12",
+          "url": "https://zhuanlan.zhihu.com/p/1949890509255448204?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-4742239460241502643",
+          "contentType": "Article"
+        },
+        {
+          "title": "1分钟出餐的预制菜,你敢吃,他敢卖",
+          "text": "文章开始前，可以先问自己几个问题： “平时吃的外卖，是预制菜吗？” “经常吃的早点，是预制菜吗？” “经常光顾的餐饮店，是否使用了预制菜？” 之所以这么问，是因为「预制菜」的大名早已人尽皆知，但许多人却对其一知半解，什么是预制菜、哪些是预制",
+          "author": "视觉志",
+          "votes": 26,
+          "date": "2025-04-24",
+          "url": "https://zhuanlan.zhihu.com/p/1898802517019701424?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:6883038003659131227",
+          "contentType": "Article"
+        },
+        {
+          "title": "最新发布|2025年中国预制菜产业发展报告",
+          "text": "国联水产集团相关负责人曾经公开表示，“国联水产在选品时，会考虑选择市场规模在千亿级以上的大单品。”国联水产选择打造的大单品，往往都是市场发展成熟的大单品，如烤鱼的市场规模达到千亿级别，而小龙虾的产值也有接近4000亿元的市场规模。 图片来源",
+          "author": "辰智大数据",
+          "votes": 4,
+          "date": "2025-08-14",
+          "url": "https://zhuanlan.zhihu.com/p/1939392698609009863?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-6620713613957715029",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "行业与标准的讨论明显收缩，行业、标准、产业仍是主要话题；「企业」「TOP100」等说法退场。样本较上年继续减少，这一变化更适合作为方向信号。"
+    },
+    {
+      "year": 2026,
+      "sampleCount": 30,
+      "themes": [
+        {
+          "label": "行业与标准",
+          "share": 0.6667,
+          "summary": "2026 年，20 条讨论归入「行业与标准」，占本层样本 67%，主要涉及「行业」、「标准」、「供应链」。",
+          "itemIds": [
+            "zhihu:-5381591489932535794",
+            "zhihu:-6766589329960668268",
+            "zhihu:-6547360079827983838",
+            "zhihu:5280647052977987427",
+            "zhihu:1811847343652327226",
+            "zhihu:-6958042943286515690",
+            "zhihu:-8337440419152175638",
+            "zhihu:-6085198528261897198",
+            "zhihu:-5253951611239687902",
+            "zhihu:7098297961926215560",
+            "zhihu:-4950704190811856167",
+            "zhihu:-5617267354230830652",
+            "zhihu:6773835892607565346",
+            "zhihu:612722615657154324",
+            "zhihu:-5397237722954431458",
+            "zhihu:-2545020346665787652",
+            "zhihu:1556378778065102838",
+            "zhihu:4011215469612898206",
+            "zhihu:-3320786506710233231",
+            "zhihu:-8447420059305826077"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "国家卫健委就预制菜国标公开征求意见,主要包括不得使用防腐剂、保质期不应超一年等,你最关注哪方面的内容?",
+              "url": "https://www.zhihu.com/question/2003137951832494513/answer/2003159276437390759?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 60,
+              "itemId": "zhihu:-5381591489932535794",
+              "contentType": "Answer"
+            },
+            {
+              "title": "传统米面承压,预制菜肴走强:半年报透露速冻食品增长新方向",
+              "url": "https://zhuanlan.zhihu.com/p/2080666466576250580?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:-6766589329960668268",
+              "contentType": "Article"
+            },
+            {
+              "title": "官方出手!不被原谅的预制菜,将迎“国标”",
+              "url": "https://zhuanlan.zhihu.com/p/1998669175296651723?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:5280647052977987427",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "国家卫健委就预制菜国标公开征求意见,主要包括不得使用防腐剂、保质期不应超一年等,你最关注哪方面的内容?",
+              "text": "1. 以一种或多种食用农产品及其制品为原料 2. 使用或不使用调味料等辅料 3.不添加防腐剂 4. 经工业化预加工（如搅拌、腌制、滚揉、成型、炒、炸、烤、煮、蒸等）制成 5. 配以或不配以调味料包 6.加热或熟制后方可食用的 7.预包装菜肴",
+              "author": "林正阳",
+              "votes": 60,
+              "date": "2026-02-06",
+              "url": "https://www.zhihu.com/question/2003137951832494513/answer/2003159276437390759?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-5381591489932535794",
+              "contentType": "Answer"
+            },
+            {
+              "title": "传统米面承压,预制菜肴走强:半年报透露速冻食品增长新方向",
+              "text": "从餐饮端看，2026年1—6月，全国餐饮收入累计28255亿元，同比增长2.8%，增速高于同期社会消费品零售总额增速1.5个百分点，占社零总额比重11.4%。餐饮连锁化率的持续提升、后厨标准化的刚性需求、团餐市场的稳健扩张，共同构成了预制菜",
+              "author": "DLF冻博会",
+              "votes": 2,
+              "date": "2026-09-08",
+              "url": "https://zhuanlan.zhihu.com/p/2080666466576250580?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-6766589329960668268",
+              "contentType": "Article"
+            },
+            {
+              "title": "官方出手!不被原谅的预制菜,将迎“国标”",
+              "text": "预制菜，似乎一直在迷雾中前行。信息渠道碎片化、负面舆论影响、行业透明度不足等多种原因交织，让这个品类饱受争议，被贴上“劣质”“廉价”的标签。消费者一度“谈预制色变”，而餐饮品牌们，也默契的“避之不及”。 从这个角度来看，预制菜行业，确实到了",
+              "author": "餐饮老板内参",
+              "votes": 2,
+              "date": "2026-01-25",
+              "url": "https://zhuanlan.zhihu.com/p/1998669175296651723?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:5280647052977987427",
+              "contentType": "Article"
+            },
+            {
+              "title": "连锁餐饮选用半成品菜要关注哪些点?合肥供应链从业者的实操观察",
+              "text": "一、为什么 B 端餐饮越来越依赖半成品浇头 先看一组行业数据。艾瑞咨询报告显示，2024 年中国团餐市场规模约 2.7 万亿元，预计 2026 年将超过 3.5 万亿元。团餐、连锁快餐、外卖品牌的快速扩张，直接拉动了上游标准化食材的需求。红",
+              "author": "fudesi",
+              "votes": 2,
+              "date": "2026-09-01",
+              "url": "https://zhuanlan.zhihu.com/p/2078170812159415026?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-5253951611239687902",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜是不是就是低端食品?",
+              "text": "结论先行：预制菜不是低端食品。但你现在吃到的大多数，确实是低端的。低端的是这门生意现在的做法，跟这个工艺没关系。 先别着急否认，好像我说你们吃的都是低端预制菜，吃不起高端的，不是这个事儿，你往下看。 （后边大概 1100 字，预计阅读时间 ",
+              "author": "子言的小酒馆",
+              "votes": 1,
+              "date": "2026-11-09",
+              "url": "https://www.zhihu.com/question/1949831586477499958/answer/2103182094608380543?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-6547360079827983838",
+              "contentType": "Answer"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "国家卫健委就预制菜国标公开征求意见,主要包括不得使用防腐剂、保质期不应超一年等,你最关注哪方面的内容?",
+              "url": "https://www.zhihu.com/question/2003137951832494513/answer/2003159276437390759?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 60,
+              "itemId": "zhihu:-5381591489932535794",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "国家卫健委就预制菜国标公开征求意见,主要包括不得使用防腐剂、保质期不应超一年等,你最关注哪方面的内容?",
+                  "text": "1. 以一种或多种食用农产品及其制品为原料 2. 使用或不使用调味料等辅料 3.不添加防腐剂 4. 经工业化预加工（如搅拌、腌制、滚揉、成型、炒、炸、烤、煮、蒸等）制成 5. 配以或不配以调味料包 6.加热或熟制后方可食用的 7.预包装菜肴",
+                  "author": "林正阳",
+                  "votes": 60,
+                  "date": "2026-02-06",
+                  "url": "https://www.zhihu.com/question/2003137951832494513/answer/2003159276437390759?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-5381591489932535794",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "传统米面承压,预制菜肴走强:半年报透露速冻食品增长新方向",
+              "url": "https://zhuanlan.zhihu.com/p/2080666466576250580?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:-6766589329960668268",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "传统米面承压,预制菜肴走强:半年报透露速冻食品增长新方向",
+                  "text": "从餐饮端看，2026年1—6月，全国餐饮收入累计28255亿元，同比增长2.8%，增速高于同期社会消费品零售总额增速1.5个百分点，占社零总额比重11.4%。餐饮连锁化率的持续提升、后厨标准化的刚性需求、团餐市场的稳健扩张，共同构成了预制菜",
+                  "author": "DLF冻博会",
+                  "votes": 2,
+                  "date": "2026-09-08",
+                  "url": "https://zhuanlan.zhihu.com/p/2080666466576250580?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-6766589329960668268",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "官方出手!不被原谅的预制菜,将迎“国标”",
+              "url": "https://zhuanlan.zhihu.com/p/1998669175296651723?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:5280647052977987427",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "官方出手!不被原谅的预制菜,将迎“国标”",
+                  "text": "预制菜，似乎一直在迷雾中前行。信息渠道碎片化、负面舆论影响、行业透明度不足等多种原因交织，让这个品类饱受争议，被贴上“劣质”“廉价”的标签。消费者一度“谈预制色变”，而餐饮品牌们，也默契的“避之不及”。 从这个角度来看，预制菜行业，确实到了",
+                  "author": "餐饮老板内参",
+                  "votes": 2,
+                  "date": "2026-01-25",
+                  "url": "https://zhuanlan.zhihu.com/p/1998669175296651723?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:5280647052977987427",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "连锁餐饮选用半成品菜要关注哪些点?合肥供应链从业者的实操观察",
+              "url": "https://zhuanlan.zhihu.com/p/2078170812159415026?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:-5253951611239687902",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "连锁餐饮选用半成品菜要关注哪些点?合肥供应链从业者的实操观察",
+                  "text": "一、为什么 B 端餐饮越来越依赖半成品浇头 先看一组行业数据。艾瑞咨询报告显示，2024 年中国团餐市场规模约 2.7 万亿元，预计 2026 年将超过 3.5 万亿元。团餐、连锁快餐、外卖品牌的快速扩张，直接拉动了上游标准化食材的需求。红",
+                  "author": "fudesi",
+                  "votes": 2,
+                  "date": "2026-09-01",
+                  "url": "https://zhuanlan.zhihu.com/p/2078170812159415026?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-5253951611239687902",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "预制菜是不是就是低端食品?",
+              "url": "https://www.zhihu.com/question/1949831586477499958/answer/2103182094608380543?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:-6547360079827983838",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "预制菜是不是就是低端食品?",
+                  "text": "结论先行：预制菜不是低端食品。但你现在吃到的大多数，确实是低端的。低端的是这门生意现在的做法，跟这个工艺没关系。 先别着急否认，好像我说你们吃的都是低端预制菜，吃不起高端的，不是这个事儿，你往下看。 （后边大概 1100 字，预计阅读时间 ",
+                  "author": "子言的小酒馆",
+                  "votes": 1,
+                  "date": "2026-11-09",
+                  "url": "https://www.zhihu.com/question/1949831586477499958/answer/2103182094608380543?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-6547360079827983838",
+                  "contentType": "Answer"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "行业、标准、供应链是这一类的关键词，占比约三分之二。"
+        },
+        {
+          "label": "食品安全",
+          "share": 0.1667,
+          "summary": "2026 年，5 条讨论归入「食品安全」，占本层样本 17%，主要涉及「安全」、「防腐」、「健康」。",
+          "itemIds": [
+            "zhihu:8508661504764923779",
+            "zhihu:2167777554947822357",
+            "zhihu:1650462579780451759",
+            "zhihu:-1471660019267603421",
+            "zhihu:4332783485510209597"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "卫健委发布预制菜国标的征求意见稿,称「不包含中央厨房制作的菜肴」,西贝菜品是否还属预制菜?",
+              "url": "https://www.zhihu.com/question/2003149354576344860/answer/2003237665953293993?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 6,
+              "itemId": "zhihu:8508661504764923779",
+              "contentType": "Answer"
+            },
+            {
+              "title": "预制菜国家标准来了!FBIF总结10大要点",
+              "url": "https://zhuanlan.zhihu.com/p/2003548934010864408?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 3,
+              "itemId": "zhihu:1650462579780451759",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜国家标准(征求意见稿)发布!禁用防腐剂、保质期有上限!这四类常见食品被排除在外!",
+              "url": "https://zhuanlan.zhihu.com/p/2004508637733856563?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:-1471660019267603421",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "卫健委发布预制菜国标的征求意见稿,称「不包含中央厨房制作的菜肴」,西贝菜品是否还属预制菜?",
+              "text": "大家还记得去年蜜雪冰城的隔夜柠檬吗？ 仅隔了一夜的柠檬就上了315晚会！而西贝有些食品保质期远超1年，比如羊排和西兰花保质期24个月，烤鱼保质期18个月。24个月的羊排，两年啊！你搁这腌菜呢！明显就不符合此次的国标意见稿！ 如果隔夜的柠檬违",
+              "author": "鹏程万里路",
+              "votes": 6,
+              "date": "2026-02-06",
+              "url": "https://www.zhihu.com/question/2003149354576344860/answer/2003237665953293993?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:8508661504764923779",
+              "contentType": "Answer"
+            },
+            {
+              "title": "预制菜国家标准来了!FBIF总结10大要点",
+              "text": "七、预制菜也要“鲜” 八、预制菜安全也将有“国标” 九、预制菜的吃法要更“清晰” 十、餐厅哪些是预制菜？官方推广“自主明示” 一、预制菜的身份有了“统一说法” 根据《食品安全国家标准 预制菜》（征求意见稿），预制菜又称“预制菜肴”，定义如下",
+              "author": "FBIF食品饮料创新",
+              "votes": 3,
+              "date": "2026-02-07",
+              "url": "https://zhuanlan.zhihu.com/p/2003548934010864408?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:1650462579780451759",
+              "contentType": "Article"
+            },
+            {
+              "title": "预制菜国家标准(征求意见稿)发布!禁用防腐剂、保质期有上限!这四类常见食品被排除在外!",
+              "text": "2026年2月6日，国家卫生健康委员会发布《食品安全国家标准 预制菜》（征求意见稿），面向全社会公开征求意见。这份“千呼万唤始出来”的国家标准草案，旨在为近年来迅猛发展却又争议不断的预制菜产业划定清晰的跑道，确立统一的安全与品质底线。它不仅",
+              "author": "奥克泰士生态消毒",
+              "votes": 1,
+              "date": "2026-02-10",
+              "url": "https://zhuanlan.zhihu.com/p/2004508637733856563?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1471660019267603421",
+              "contentType": "Article"
+            },
+            {
+              "title": "为什么厂家不把预制菜直接卖给c端用户?省得我叫外卖了?",
+              "text": "很多人会把罐头和预制菜混为一谈，但从国家标准和工艺上看，它们是两种不同的东西。根据2024年国家的定义，罐头甚至被明确排除在“预制菜”的范畴之外，属于“即食食品”。 它们的核心区别在于防腐逻辑和包装形态： 对比维度 罐头 塑料袋装预制菜（料",
+              "author": "菠萝蜜",
+              "votes": 0,
+              "date": "2026-10-22",
+              "url": "https://www.zhihu.com/question/1952882788639417778/answer/2096573996519236024?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:2167777554947822357",
+              "contentType": "Answer"
+            },
+            {
+              "title": "在大学宿舍料理包或预制菜值得吃吗?有推荐的吗?",
+              "text": "月底经济紧张的时候，吃一点毫无问题。 不过尽量买大厂的，添加剂少一点的。 可以直接去网上买料理包，牌子也不少，可以买试吃装试一下再确定。",
+              "author": "张帆",
+              "votes": 0,
+              "date": "2026-09-26",
+              "url": "https://www.zhihu.com/question/2086970310008517317/answer/2086971250337904292?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:4332783485510209597",
+              "contentType": "Answer"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "卫健委发布预制菜国标的征求意见稿,称「不包含中央厨房制作的菜肴」,西贝菜品是否还属预制菜?",
+              "url": "https://www.zhihu.com/question/2003149354576344860/answer/2003237665953293993?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 6,
+              "itemId": "zhihu:8508661504764923779",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "卫健委发布预制菜国标的征求意见稿,称「不包含中央厨房制作的菜肴」,西贝菜品是否还属预制菜?",
+                  "text": "大家还记得去年蜜雪冰城的隔夜柠檬吗？ 仅隔了一夜的柠檬就上了315晚会！而西贝有些食品保质期远超1年，比如羊排和西兰花保质期24个月，烤鱼保质期18个月。24个月的羊排，两年啊！你搁这腌菜呢！明显就不符合此次的国标意见稿！ 如果隔夜的柠檬违",
+                  "author": "鹏程万里路",
+                  "votes": 6,
+                  "date": "2026-02-06",
+                  "url": "https://www.zhihu.com/question/2003149354576344860/answer/2003237665953293993?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:8508661504764923779",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "预制菜国家标准来了!FBIF总结10大要点",
+              "url": "https://zhuanlan.zhihu.com/p/2003548934010864408?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 3,
+              "itemId": "zhihu:1650462579780451759",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "预制菜国家标准来了!FBIF总结10大要点",
+                  "text": "七、预制菜也要“鲜” 八、预制菜安全也将有“国标” 九、预制菜的吃法要更“清晰” 十、餐厅哪些是预制菜？官方推广“自主明示” 一、预制菜的身份有了“统一说法” 根据《食品安全国家标准 预制菜》（征求意见稿），预制菜又称“预制菜肴”，定义如下",
+                  "author": "FBIF食品饮料创新",
+                  "votes": 3,
+                  "date": "2026-02-07",
+                  "url": "https://zhuanlan.zhihu.com/p/2003548934010864408?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:1650462579780451759",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "预制菜国家标准(征求意见稿)发布!禁用防腐剂、保质期有上限!这四类常见食品被排除在外!",
+              "url": "https://zhuanlan.zhihu.com/p/2004508637733856563?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:-1471660019267603421",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "预制菜国家标准(征求意见稿)发布!禁用防腐剂、保质期有上限!这四类常见食品被排除在外!",
+                  "text": "2026年2月6日，国家卫生健康委员会发布《食品安全国家标准 预制菜》（征求意见稿），面向全社会公开征求意见。这份“千呼万唤始出来”的国家标准草案，旨在为近年来迅猛发展却又争议不断的预制菜产业划定清晰的跑道，确立统一的安全与品质底线。它不仅",
+                  "author": "奥克泰士生态消毒",
+                  "votes": 1,
+                  "date": "2026-02-10",
+                  "url": "https://zhuanlan.zhihu.com/p/2004508637733856563?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1471660019267603421",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "为什么厂家不把预制菜直接卖给c端用户?省得我叫外卖了?",
+              "url": "https://www.zhihu.com/question/1952882788639417778/answer/2096573996519236024?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:2167777554947822357",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "为什么厂家不把预制菜直接卖给c端用户?省得我叫外卖了?",
+                  "text": "很多人会把罐头和预制菜混为一谈，但从国家标准和工艺上看，它们是两种不同的东西。根据2024年国家的定义，罐头甚至被明确排除在“预制菜”的范畴之外，属于“即食食品”。 它们的核心区别在于防腐逻辑和包装形态： 对比维度 罐头 塑料袋装预制菜（料",
+                  "author": "菠萝蜜",
+                  "votes": 0,
+                  "date": "2026-10-22",
+                  "url": "https://www.zhihu.com/question/1952882788639417778/answer/2096573996519236024?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:2167777554947822357",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "在大学宿舍料理包或预制菜值得吃吗?有推荐的吗?",
+              "url": "https://www.zhihu.com/question/2086970310008517317/answer/2086971250337904292?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:4332783485510209597",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "在大学宿舍料理包或预制菜值得吃吗?有推荐的吗?",
+                  "text": "月底经济紧张的时候，吃一点毫无问题。 不过尽量买大厂的，添加剂少一点的。 可以直接去网上买料理包，牌子也不少，可以买试吃装试一下再确定。",
+                  "author": "张帆",
+                  "votes": 0,
+                  "date": "2026-09-26",
+                  "url": "https://www.zhihu.com/question/2086970310008517317/answer/2086971250337904292?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:4332783485510209597",
+                  "contentType": "Answer"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "安全、防腐、健康被提及，占比次之。"
+        },
+        {
+          "label": "消费与体验",
+          "share": 0.1,
+          "summary": "2026 年，3 条讨论归入「消费与体验」，占本层样本 10%，主要涉及「口味」、「餐厅」、「外卖」。",
+          "itemIds": [
+            "zhihu:8766604451945294626",
+            "zhihu:-3193256547357258531",
+            "zhihu:2900094710079117595"
+          ],
+          "color": "#5B6C8F",
+          "questions": [
+            {
+              "title": "王慧文,也救不了西贝",
+              "url": "https://zhuanlan.zhihu.com/p/2086548268792730513?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 28,
+              "itemId": "zhihu:8766604451945294626",
+              "contentType": "Article"
+            },
+            {
+              "title": "还是外卖店用的预制菜有性价比~",
+              "url": "https://zhuanlan.zhihu.com/p/2102678310488634194?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:-3193256547357258531",
+              "contentType": "Article"
+            },
+            {
+              "title": "换名“快手菜”引爆C端:预制菜的透明化革命与消费形态重构",
+              "url": "https://zhuanlan.zhihu.com/p/2067923193445328870?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:2900094710079117595",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "王慧文,也救不了西贝",
+              "text": "2026年9月23日，美团联合创始人王慧文在社交平台“即刻”发了一段话：“听说西贝要倒闭了，有没有人要组局把西贝买下来？我还是挺喜欢西贝的，我才不管是不是预制菜呢，反正卫生过硬，口味我也觉得不错。” 这段话的背景是，此前有自媒体博主爆料称西",
+              "author": "新商业派",
+              "votes": 28,
+              "date": "2026-09-24",
+              "url": "https://zhuanlan.zhihu.com/p/2086548268792730513?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:8766604451945294626",
+              "contentType": "Article"
+            },
+            {
+              "title": "还是外卖店用的预制菜有性价比~",
+              "text": "很多人点外卖爱选便宜的小碗菜套餐，觉得性价比很高。我拆过这套生意的全部成本逻辑，不需要后厨不需要厨师，普通人靠微波炉和网购进货就能跑通整个流程。 拼多多进货的料理包成本到底有多低 我所有货全是在拼多多采购的，这个平台的餐饮供应链有独立的定价",
+              "author": "克里斯日记",
+              "votes": 1,
+              "date": "2026-11-08",
+              "url": "https://zhuanlan.zhihu.com/p/2102678310488634194?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-3193256547357258531",
+              "contentType": "Article"
+            },
+            {
+              "title": "换名“快手菜”引爆C端:预制菜的透明化革命与消费形态重构",
+              "text": "“同一盘糖醋里脊，餐厅端上来我如临大敌，但自己从冰箱里拿出来下锅翻炒，却觉得踏实又划算。” 一位95后消费者的真实心声，精准道出了当下C端预制菜市场的微妙消费心态。 近两年，各大零售终端悄然掀起一场品类更名潮：传统“预制菜”标签快速被快手菜",
+              "author": "工业化餐饮联盟",
+              "votes": 1,
+              "date": "2026-08-04",
+              "url": "https://zhuanlan.zhihu.com/p/2067923193445328870?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:2900094710079117595",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "王慧文,也救不了西贝",
+              "url": "https://zhuanlan.zhihu.com/p/2086548268792730513?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 28,
+              "itemId": "zhihu:8766604451945294626",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "王慧文,也救不了西贝",
+                  "text": "2026年9月23日，美团联合创始人王慧文在社交平台“即刻”发了一段话：“听说西贝要倒闭了，有没有人要组局把西贝买下来？我还是挺喜欢西贝的，我才不管是不是预制菜呢，反正卫生过硬，口味我也觉得不错。” 这段话的背景是，此前有自媒体博主爆料称西",
+                  "author": "新商业派",
+                  "votes": 28,
+                  "date": "2026-09-24",
+                  "url": "https://zhuanlan.zhihu.com/p/2086548268792730513?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:8766604451945294626",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "还是外卖店用的预制菜有性价比~",
+              "url": "https://zhuanlan.zhihu.com/p/2102678310488634194?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:-3193256547357258531",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "还是外卖店用的预制菜有性价比~",
+                  "text": "很多人点外卖爱选便宜的小碗菜套餐，觉得性价比很高。我拆过这套生意的全部成本逻辑，不需要后厨不需要厨师，普通人靠微波炉和网购进货就能跑通整个流程。 拼多多进货的料理包成本到底有多低 我所有货全是在拼多多采购的，这个平台的餐饮供应链有独立的定价",
+                  "author": "克里斯日记",
+                  "votes": 1,
+                  "date": "2026-11-08",
+                  "url": "https://zhuanlan.zhihu.com/p/2102678310488634194?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-3193256547357258531",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "换名“快手菜”引爆C端:预制菜的透明化革命与消费形态重构",
+              "url": "https://zhuanlan.zhihu.com/p/2067923193445328870?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:2900094710079117595",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "换名“快手菜”引爆C端:预制菜的透明化革命与消费形态重构",
+                  "text": "“同一盘糖醋里脊，餐厅端上来我如临大敌，但自己从冰箱里拿出来下锅翻炒，却觉得踏实又划算。” 一位95后消费者的真实心声，精准道出了当下C端预制菜市场的微妙消费心态。 近两年，各大零售终端悄然掀起一场品类更名潮：传统“预制菜”标签快速被快手菜",
+                  "author": "工业化餐饮联盟",
+                  "votes": 1,
+                  "date": "2026-08-04",
+                  "url": "https://zhuanlan.zhihu.com/p/2067923193445328870?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:2900094710079117595",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "口味、餐厅、外卖是这一类的关键词，样本量不大。"
+        },
+        {
+          "label": "其他讨论",
+          "share": 0.0333,
+          "summary": "2026 年，1 条讨论归入「其他讨论」，占本层样本 3%。",
+          "itemIds": [
+            "zhihu:4930142496131902671"
+          ],
+          "color": "#9C4A4A",
+          "questions": [
+            {
+              "title": "预制菜税率大揭秘!2026新增值税法实施:6%、9%、13%怎么选?",
+              "url": "https://zhuanlan.zhihu.com/p/2017911156283557771?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:4930142496131902671",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "预制菜税率大揭秘!2026新增值税法实施:6%、9%、13%怎么选?",
+              "text": "核心逻辑：餐饮服务6%｜农产品初加工9%｜食品深加工13%，预制菜本身没有专属税率，需按属性与场景“对号入座”。 对于财务人员来说，这可不是一道简单的选择题。因为预制菜横跨“农产品初加工”、“深加工食品”和“餐饮服务”三大领域，税率从6%到",
+              "author": "财米笔记",
+              "votes": 1,
+              "date": "2026-03-19",
+              "url": "https://zhuanlan.zhihu.com/p/2017911156283557771?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:4930142496131902671",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "预制菜税率大揭秘!2026新增值税法实施:6%、9%、13%怎么选?",
+              "url": "https://zhuanlan.zhihu.com/p/2017911156283557771?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:4930142496131902671",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "预制菜税率大揭秘!2026新增值税法实施:6%、9%、13%怎么选?",
+                  "text": "核心逻辑：餐饮服务6%｜农产品初加工9%｜食品深加工13%，预制菜本身没有专属税率，需按属性与场景“对号入座”。 对于财务人员来说，这可不是一道简单的选择题。因为预制菜横跨“农产品初加工”、“深加工食品”和“餐饮服务”三大领域，税率从6%到",
+                  "author": "财米笔记",
+                  "votes": 1,
+                  "date": "2026-03-19",
+                  "url": "https://zhuanlan.zhihu.com/p/2017911156283557771?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:4930142496131902671",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "少量讨论未归入上述类别。"
+        },
+        {
+          "label": "家庭与便利",
+          "share": 0.0333,
+          "summary": "2026 年，1 条讨论归入「家庭与便利」，占本层样本 3%，主要涉及「家庭」。",
+          "itemIds": [
+            "zhihu:6441956385539655675"
+          ],
+          "color": "#6E7F4E",
+          "questions": [
+            {
+              "title": "从争议到主流:预制菜的春节“翻身仗”",
+              "url": "https://zhuanlan.zhihu.com/p/2010407605839882219?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:6441956385539655675",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "从争议到主流:预制菜的春节“翻身仗”",
+              "text": "图片由豆包AI生成 去年争着骂，今年抢着买 撰文/ 孟会缘 编辑/ 黎文婕 排版/ Annalee 随着春节假期的落幕，各种消费数据也陆续出炉，关于“国人过年都把钱花到哪儿了”这个问题，年年都有不一样的答案，却也总透露出一些相似的消费趋势与",
+              "author": "锌刻度",
+              "votes": 1,
+              "date": "2026-02-26",
+              "url": "https://zhuanlan.zhihu.com/p/2010407605839882219?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:6441956385539655675",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "从争议到主流:预制菜的春节“翻身仗”",
+              "url": "https://zhuanlan.zhihu.com/p/2010407605839882219?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:6441956385539655675",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "从争议到主流:预制菜的春节“翻身仗”",
+                  "text": "图片由豆包AI生成 去年争着骂，今年抢着买 撰文/ 孟会缘 编辑/ 黎文婕 排版/ Annalee 随着春节假期的落幕，各种消费数据也陆续出炉，关于“国人过年都把钱花到哪儿了”这个问题，年年都有不一样的答案，却也总透露出一些相似的消费趋势与",
+                  "author": "锌刻度",
+                  "votes": 1,
+                  "date": "2026-02-26",
+                  "url": "https://zhuanlan.zhihu.com/p/2010407605839882219?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:6441956385539655675",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "家庭是这一类的关键词，样本很少。"
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "供应链",
+          "why": "本年在 9 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:-3193256547357258531",
+            "zhihu:1811847343652327226",
+            "zhihu:-6958042943286515690",
+            "zhihu:-5253951611239687902",
+            "zhihu:7098297961926215560",
+            "zhihu:-5617267354230830652",
+            "zhihu:6773835892607565346",
+            "zhihu:612722615657154324"
+          ]
+        },
+        {
+          "term": "家庭",
+          "why": "本年在 4 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:-6766589329960668268",
+            "zhihu:2900094710079117595",
+            "zhihu:6441956385539655675",
+            "zhihu:-4950704190811856167"
+          ]
+        }
+      ],
+      "fadedTerms": [],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "new_variable",
+        "headline": "「供应链」进入讨论视野",
+        "explanation": "2026 年，20 条讨论归入「行业与标准」，占本层样本 67%，主要涉及「行业」、「标准」、「供应链」。新词「供应链」、「家庭」进入讨论。",
+        "tension": null,
+        "watch": "观察「供应链」是否在后续年份持续出现",
+        "evidenceIds": [
+          "zhihu:-5381591489932535794",
+          "zhihu:-6766589329960668268",
+          "zhihu:-6547360079827983838",
+          "zhihu:5280647052977987427",
+          "zhihu:1811847343652327226",
+          "zhihu:-6958042943286515690",
+          "zhihu:-8337440419152175638",
+          "zhihu:-6085198528261897198",
+          "zhihu:-5253951611239687902",
+          "zhihu:7098297961926215560",
+          "zhihu:-4950704190811856167",
+          "zhihu:-5617267354230830652"
+        ],
+        "confidence": "high"
+      },
+      "questions": [
+        {
+          "title": "国家卫健委就预制菜国标公开征求意见,主要包括不得使用防腐剂、保质期不应超一年等,你最关注哪方面的内容?",
+          "url": "https://www.zhihu.com/question/2003137951832494513/answer/2003159276437390759?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 60,
+          "itemId": "zhihu:-5381591489932535794",
+          "contentType": "Answer"
+        },
+        {
+          "title": "王慧文,也救不了西贝",
+          "url": "https://zhuanlan.zhihu.com/p/2086548268792730513?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 28,
+          "itemId": "zhihu:8766604451945294626",
+          "contentType": "Article"
+        },
+        {
+          "title": "卫健委发布预制菜国标的征求意见稿,称「不包含中央厨房制作的菜肴」,西贝菜品是否还属预制菜?",
+          "url": "https://www.zhihu.com/question/2003149354576344860/answer/2003237665953293993?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 6,
+          "itemId": "zhihu:8508661504764923779",
+          "contentType": "Answer"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "国家卫健委就预制菜国标公开征求意见,主要包括不得使用防腐剂、保质期不应超一年等,你最关注哪方面的内容?",
+          "text": "1. 以一种或多种食用农产品及其制品为原料 2. 使用或不使用调味料等辅料 3.不添加防腐剂 4. 经工业化预加工（如搅拌、腌制、滚揉、成型、炒、炸、烤、煮、蒸等）制成 5. 配以或不配以调味料包 6.加热或熟制后方可食用的 7.预包装菜肴",
+          "author": "林正阳",
+          "votes": 60,
+          "date": "2026-02-06",
+          "url": "https://www.zhihu.com/question/2003137951832494513/answer/2003159276437390759?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-5381591489932535794",
+          "contentType": "Answer"
+        },
+        {
+          "title": "王慧文,也救不了西贝",
+          "text": "2026年9月23日，美团联合创始人王慧文在社交平台“即刻”发了一段话：“听说西贝要倒闭了，有没有人要组局把西贝买下来？我还是挺喜欢西贝的，我才不管是不是预制菜呢，反正卫生过硬，口味我也觉得不错。” 这段话的背景是，此前有自媒体博主爆料称西",
+          "author": "新商业派",
+          "votes": 28,
+          "date": "2026-09-24",
+          "url": "https://zhuanlan.zhihu.com/p/2086548268792730513?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:8766604451945294626",
+          "contentType": "Article"
+        },
+        {
+          "title": "卫健委发布预制菜国标的征求意见稿,称「不包含中央厨房制作的菜肴」,西贝菜品是否还属预制菜?",
+          "text": "大家还记得去年蜜雪冰城的隔夜柠檬吗？ 仅隔了一夜的柠檬就上了315晚会！而西贝有些食品保质期远超1年，比如羊排和西兰花保质期24个月，烤鱼保质期18个月。24个月的羊排，两年啊！你搁这腌菜呢！明显就不符合此次的国标意见稿！ 如果隔夜的柠檬违",
+          "author": "鹏程万里路",
+          "votes": 6,
+          "date": "2026-02-06",
+          "url": "https://www.zhihu.com/question/2003149354576344860/answer/2003237665953293993?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:8508661504764923779",
+          "contentType": "Answer"
+        },
+        {
+          "title": "预制菜国家标准来了!FBIF总结10大要点",
+          "text": "七、预制菜也要“鲜” 八、预制菜安全也将有“国标” 九、预制菜的吃法要更“清晰” 十、餐厅哪些是预制菜？官方推广“自主明示” 一、预制菜的身份有了“统一说法” 根据《食品安全国家标准 预制菜》（征求意见稿），预制菜又称“预制菜肴”，定义如下",
+          "author": "FBIF食品饮料创新",
+          "votes": 3,
+          "date": "2026-02-07",
+          "url": "https://zhuanlan.zhihu.com/p/2003548934010864408?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:1650462579780451759",
+          "contentType": "Article"
+        },
+        {
+          "title": "传统米面承压,预制菜肴走强:半年报透露速冻食品增长新方向",
+          "text": "从餐饮端看，2026年1—6月，全国餐饮收入累计28255亿元，同比增长2.8%，增速高于同期社会消费品零售总额增速1.5个百分点，占社零总额比重11.4%。餐饮连锁化率的持续提升、后厨标准化的刚性需求、团餐市场的稳健扩张，共同构成了预制菜",
+          "author": "DLF冻博会",
+          "votes": 2,
+          "date": "2026-09-08",
+          "url": "https://zhuanlan.zhihu.com/p/2080666466576250580?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-6766589329960668268",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "行业与标准重新集中，行业、标准、供应链是主要话题；新词「供应链」「家庭」进入讨论。"
+    }
+  ],
+  "method": {
+    "queries": 18,
+    "recalled": 179,
+    "selected": 132,
+    "note": "由后端从 data/raw 下的真实采集条目动态汇总。主题为关键词分类，新词与转折判断仅在数据满足规则时生成。"
+  },
+  "isMock": false,
+  "provenance": {
+    "source": "data/raw",
+    "analysis": "keyword",
+    "generatedAt": "2026-12-05T15:23:54.149434+00:00"
+  }
+}

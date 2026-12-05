@@ -1,0 +1,3224 @@
+{
+  "slug": "camping",
+  "topic": "露营",
+  "range": [
+    2020,
+    2026
+  ],
+  "summary": "2020–2026 年共汇总 118 条可回溯讨论，按标题与摘录中的关键词分为 3 类；每段主题说明都对应本层原始条目。",
+  "themePalette": {
+    "装备攻略": "#2F6F6B",
+    "户外体验": "#8A6D3B",
+    "行业与趋势": "#5B6C8F"
+  },
+  "layers": [
+    {
+      "year": 2020,
+      "sampleCount": 5,
+      "themes": [
+        {
+          "label": "装备攻略",
+          "share": 0.6,
+          "summary": "2020 年，3 条讨论归入「装备攻略」，占本层样本 60%，主要涉及「帐篷」、「装备」、「天幕」。",
+          "itemIds": [
+            "zhihu:-2377613494563622168",
+            "zhihu:2295578013442211136",
+            "zhihu:-4922799545639225384"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "2026年公园露营帐篷怎么选?户外帐篷品牌推荐清单,挪客|牧高笛|骆驼|京东京造|凯乐石等帐篷品牌推荐",
+              "url": "https://zhuanlan.zhihu.com/p/269484590?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 751,
+              "itemId": "zhihu:-2377613494563622168",
+              "contentType": "Article"
+            },
+            {
+              "title": "户外帐篷推荐:2024户外野营帐篷怎么选购?各类帐篷推荐及科普",
+              "url": "https://zhuanlan.zhihu.com/p/166659853?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 259,
+              "itemId": "zhihu:2295578013442211136",
+              "contentType": "Article"
+            },
+            {
+              "title": "成都崇州白塔湖野营",
+              "url": "https://zhuanlan.zhihu.com/p/159864164?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 15,
+              "itemId": "zhihu:-4922799545639225384",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2026年公园露营帐篷怎么选?户外帐篷品牌推荐清单,挪客|牧高笛|骆驼|京东京造|凯乐石等帐篷品牌推荐",
+              "text": "D是化学纤维的一种细度表达方法，D越大，表示纱线越粗，代表粗线。T表示单位面积的面料中，有多少根纱。T数越大，在单位面积中的纱线越多，代表密度、 一块面料一定要有D和T两种指标，光有一种不能代表面料的好坏，市场上大多只有一种D指标，不是专业",
+              "author": "叫我阿蓓",
+              "votes": 751,
+              "date": "2020-10-29",
+              "url": "https://zhuanlan.zhihu.com/p/269484590?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-2377613494563622168",
+              "contentType": "Article"
+            },
+            {
+              "title": "户外帐篷推荐:2024户外野营帐篷怎么选购?各类帐篷推荐及科普",
+              "text": "・超大空间足足4.63平米，完美适家庭休闲 ・帐篷顶部设计有窗口，更加透气，遮阳门厅打开后更能坐在帐篷下看风景 ・缺点：自动打开的帐篷重量都比较重 ・这款是也是牧高笛的产品不仅仅是帐篷，是一个前庭凉亭用来烧烤看风景，后室可用来住宿休息的组合",
+              "author": "皓昊学长",
+              "votes": 259,
+              "date": "2020-08-04",
+              "url": "https://zhuanlan.zhihu.com/p/166659853?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:2295578013442211136",
+              "contentType": "Article"
+            },
+            {
+              "title": "成都崇州白塔湖野营",
+              "text": "崇州白塔湖露营 2020.07.11（周六） 天气晴转雨 露营装备： 双人帐篷，气垫床，气垫枕头，被子，防潮垫，天幕，夜灯，驱蚊器，椅子，桌子，炉子，锅。（装备是在迪卡龙、咸鱼、天猫买的） 攻略：在百度、知乎、大众点评、微信公众号、马蜂窝旅",
+              "author": "左右",
+              "votes": 15,
+              "date": "2020-07-15",
+              "url": "https://zhuanlan.zhihu.com/p/159864164?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4922799545639225384",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2026年公园露营帐篷怎么选?户外帐篷品牌推荐清单,挪客|牧高笛|骆驼|京东京造|凯乐石等帐篷品牌推荐",
+              "url": "https://zhuanlan.zhihu.com/p/269484590?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 751,
+              "itemId": "zhihu:-2377613494563622168",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2026年公园露营帐篷怎么选?户外帐篷品牌推荐清单,挪客|牧高笛|骆驼|京东京造|凯乐石等帐篷品牌推荐",
+                  "text": "D是化学纤维的一种细度表达方法，D越大，表示纱线越粗，代表粗线。T表示单位面积的面料中，有多少根纱。T数越大，在单位面积中的纱线越多，代表密度、 一块面料一定要有D和T两种指标，光有一种不能代表面料的好坏，市场上大多只有一种D指标，不是专业",
+                  "author": "叫我阿蓓",
+                  "votes": 751,
+                  "date": "2020-10-29",
+                  "url": "https://zhuanlan.zhihu.com/p/269484590?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-2377613494563622168",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "户外帐篷推荐:2024户外野营帐篷怎么选购?各类帐篷推荐及科普",
+              "url": "https://zhuanlan.zhihu.com/p/166659853?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 259,
+              "itemId": "zhihu:2295578013442211136",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "户外帐篷推荐:2024户外野营帐篷怎么选购?各类帐篷推荐及科普",
+                  "text": "・超大空间足足4.63平米，完美适家庭休闲 ・帐篷顶部设计有窗口，更加透气，遮阳门厅打开后更能坐在帐篷下看风景 ・缺点：自动打开的帐篷重量都比较重 ・这款是也是牧高笛的产品不仅仅是帐篷，是一个前庭凉亭用来烧烤看风景，后室可用来住宿休息的组合",
+                  "author": "皓昊学长",
+                  "votes": 259,
+                  "date": "2020-08-04",
+                  "url": "https://zhuanlan.zhihu.com/p/166659853?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:2295578013442211136",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "成都崇州白塔湖野营",
+              "url": "https://zhuanlan.zhihu.com/p/159864164?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 15,
+              "itemId": "zhihu:-4922799545639225384",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "成都崇州白塔湖野营",
+                  "text": "崇州白塔湖露营 2020.07.11（周六） 天气晴转雨 露营装备： 双人帐篷，气垫床，气垫枕头，被子，防潮垫，天幕，夜灯，驱蚊器，椅子，桌子，炉子，锅。（装备是在迪卡龙、咸鱼、天猫买的） 攻略：在百度、知乎、大众点评、微信公众号、马蜂窝旅",
+                  "author": "左右",
+                  "votes": 15,
+                  "date": "2020-07-15",
+                  "url": "https://zhuanlan.zhihu.com/p/159864164?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4922799545639225384",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "装备攻略是这一年最集中的话题，帐篷、天幕等具体物件被反复提到，但样本只有 5 条，这个比例只能当作初步印象。"
+        },
+        {
+          "label": "户外体验",
+          "share": 0.4,
+          "summary": "2020 年，2 条讨论归入「户外体验」，占本层样本 40%，主要涉及「露营」、「营地」、「户外」。",
+          "itemIds": [
+            "zhihu:-2568959230629603648",
+            "zhihu:7840114873831327782"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "2025年最全的户外露营旅游必备装备清单汇总(建议收藏)",
+              "url": "https://zhuanlan.zhihu.com/p/162761311?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 104,
+              "itemId": "zhihu:-2568959230629603648",
+              "contentType": "Article"
+            },
+            {
+              "title": "马上2021年了,你还没玩过精致露营吗?",
+              "url": "https://zhuanlan.zhihu.com/p/338671695?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 18,
+              "itemId": "zhihu:7840114873831327782",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2025年最全的户外露营旅游必备装备清单汇总(建议收藏)",
+              "text": "写在文前： 您好，感谢您阅读本文。 本文我详细地介绍一下野外露营常识及方法以及户外露营需要准备些什么物品，让你在户外露营得心应手。 介绍主要分为2部分： 第一部分：户外露营营地的选择（严记五个不） 第二部分：去野外露营需要带些什么装备 ？【",
+              "author": "种草菌",
+              "votes": 104,
+              "date": "2020-07-22",
+              "url": "https://zhuanlan.zhihu.com/p/162761311?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-2568959230629603648",
+              "contentType": "Article"
+            },
+            {
+              "title": "马上2021年了,你还没玩过精致露营吗?",
+              "text": "除了亲近自然的山野文化根植于不少欧美人心中之外，当人们在特殊时期强调保证安全的“Social Distance”时，闲不住的歪果仁自然而然将露营当成了最后的救命稻草。 而说起山野文化，与我们隔海相望的日本则做得更加极致。 日本人对露营有着更",
+              "author": "MAX户外",
+              "votes": 18,
+              "date": "2020-12-22",
+              "url": "https://zhuanlan.zhihu.com/p/338671695?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:7840114873831327782",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2025年最全的户外露营旅游必备装备清单汇总(建议收藏)",
+              "url": "https://zhuanlan.zhihu.com/p/162761311?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 104,
+              "itemId": "zhihu:-2568959230629603648",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2025年最全的户外露营旅游必备装备清单汇总(建议收藏)",
+                  "text": "写在文前： 您好，感谢您阅读本文。 本文我详细地介绍一下野外露营常识及方法以及户外露营需要准备些什么物品，让你在户外露营得心应手。 介绍主要分为2部分： 第一部分：户外露营营地的选择（严记五个不） 第二部分：去野外露营需要带些什么装备 ？【",
+                  "author": "种草菌",
+                  "votes": 104,
+                  "date": "2020-07-22",
+                  "url": "https://zhuanlan.zhihu.com/p/162761311?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-2568959230629603648",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "马上2021年了,你还没玩过精致露营吗?",
+              "url": "https://zhuanlan.zhihu.com/p/338671695?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 18,
+              "itemId": "zhihu:7840114873831327782",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "马上2021年了,你还没玩过精致露营吗?",
+                  "text": "除了亲近自然的山野文化根植于不少欧美人心中之外，当人们在特殊时期强调保证安全的“Social Distance”时，闲不住的歪果仁自然而然将露营当成了最后的救命稻草。 而说起山野文化，与我们隔海相望的日本则做得更加极致。 日本人对露营有着更",
+                  "author": "MAX户外",
+                  "votes": 18,
+                  "date": "2020-12-22",
+                  "url": "https://zhuanlan.zhihu.com/p/338671695?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:7840114873831327782",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "另一部分讨论落在露营和营地本身的体验上，和装备话题大致构成一少一多的两组。"
+        }
+      ],
+      "newTerms": [],
+      "fadedTerms": [],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "insufficient",
+        "headline": "2020 年样本有限，暂难判断长期趋势",
+        "explanation": "2020 年，3 条讨论归入「装备攻略」，占本层样本 60%，主要涉及「帐篷」、「装备」、「天幕」。全年仅有 5 条有效样本，这一判断的稳定性有限。",
+        "tension": null,
+        "watch": null,
+        "evidenceIds": [
+          "zhihu:-2377613494563622168",
+          "zhihu:2295578013442211136",
+          "zhihu:-4922799545639225384"
+        ],
+        "confidence": "low"
+      },
+      "questions": [
+        {
+          "title": "2026年公园露营帐篷怎么选?户外帐篷品牌推荐清单,挪客|牧高笛|骆驼|京东京造|凯乐石等帐篷品牌推荐",
+          "url": "https://zhuanlan.zhihu.com/p/269484590?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 751,
+          "itemId": "zhihu:-2377613494563622168",
+          "contentType": "Article"
+        },
+        {
+          "title": "户外帐篷推荐:2024户外野营帐篷怎么选购?各类帐篷推荐及科普",
+          "url": "https://zhuanlan.zhihu.com/p/166659853?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 259,
+          "itemId": "zhihu:2295578013442211136",
+          "contentType": "Article"
+        },
+        {
+          "title": "2025年最全的户外露营旅游必备装备清单汇总(建议收藏)",
+          "url": "https://zhuanlan.zhihu.com/p/162761311?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 104,
+          "itemId": "zhihu:-2568959230629603648",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "2026年公园露营帐篷怎么选?户外帐篷品牌推荐清单,挪客|牧高笛|骆驼|京东京造|凯乐石等帐篷品牌推荐",
+          "text": "D是化学纤维的一种细度表达方法，D越大，表示纱线越粗，代表粗线。T表示单位面积的面料中，有多少根纱。T数越大，在单位面积中的纱线越多，代表密度、 一块面料一定要有D和T两种指标，光有一种不能代表面料的好坏，市场上大多只有一种D指标，不是专业",
+          "author": "叫我阿蓓",
+          "votes": 751,
+          "date": "2020-10-29",
+          "url": "https://zhuanlan.zhihu.com/p/269484590?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-2377613494563622168",
+          "contentType": "Article"
+        },
+        {
+          "title": "户外帐篷推荐:2024户外野营帐篷怎么选购?各类帐篷推荐及科普",
+          "text": "・超大空间足足4.63平米，完美适家庭休闲 ・帐篷顶部设计有窗口，更加透气，遮阳门厅打开后更能坐在帐篷下看风景 ・缺点：自动打开的帐篷重量都比较重 ・这款是也是牧高笛的产品不仅仅是帐篷，是一个前庭凉亭用来烧烤看风景，后室可用来住宿休息的组合",
+          "author": "皓昊学长",
+          "votes": 259,
+          "date": "2020-08-04",
+          "url": "https://zhuanlan.zhihu.com/p/166659853?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:2295578013442211136",
+          "contentType": "Article"
+        },
+        {
+          "title": "2025年最全的户外露营旅游必备装备清单汇总(建议收藏)",
+          "text": "写在文前： 您好，感谢您阅读本文。 本文我详细地介绍一下野外露营常识及方法以及户外露营需要准备些什么物品，让你在户外露营得心应手。 介绍主要分为2部分： 第一部分：户外露营营地的选择（严记五个不） 第二部分：去野外露营需要带些什么装备 ？【",
+          "author": "种草菌",
+          "votes": 104,
+          "date": "2020-07-22",
+          "url": "https://zhuanlan.zhihu.com/p/162761311?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-2568959230629603648",
+          "contentType": "Article"
+        },
+        {
+          "title": "马上2021年了,你还没玩过精致露营吗?",
+          "text": "除了亲近自然的山野文化根植于不少欧美人心中之外，当人们在特殊时期强调保证安全的“Social Distance”时，闲不住的歪果仁自然而然将露营当成了最后的救命稻草。 而说起山野文化，与我们隔海相望的日本则做得更加极致。 日本人对露营有着更",
+          "author": "MAX户外",
+          "votes": 18,
+          "date": "2020-12-22",
+          "url": "https://zhuanlan.zhihu.com/p/338671695?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:7840114873831327782",
+          "contentType": "Article"
+        },
+        {
+          "title": "成都崇州白塔湖野营",
+          "text": "崇州白塔湖露营 2020.07.11（周六） 天气晴转雨 露营装备： 双人帐篷，气垫床，气垫枕头，被子，防潮垫，天幕，夜灯，驱蚊器，椅子，桌子，炉子，锅。（装备是在迪卡龙、咸鱼、天猫买的） 攻略：在百度、知乎、大众点评、微信公众号、马蜂窝旅",
+          "author": "左右",
+          "votes": 15,
+          "date": "2020-07-15",
+          "url": "https://zhuanlan.zhihu.com/p/159864164?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-4922799545639225384",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "2020 年的讨论样本很少，只能看出装备话题占了多数，长期趋势还不好判断。"
+    },
+    {
+      "year": 2021,
+      "sampleCount": 23,
+      "themes": [
+        {
+          "label": "户外体验",
+          "share": 0.7391,
+          "summary": "2021 年，17 条讨论归入「户外体验」，占本层样本 74%，主要涉及「露营」、「营地」、「户外」。",
+          "itemIds": [
+            "zhihu:-3168209716116035970",
+            "zhihu:-7381439007656195397",
+            "zhihu:-7668905151831584493",
+            "zhihu:-1947917748911255397",
+            "zhihu:-700982576565427082",
+            "zhihu:-2988033087683072398",
+            "zhihu:-3292595525112198045",
+            "zhihu:-5489535321219833285",
+            "zhihu:-5456393833968713610",
+            "zhihu:-3473594108007056002",
+            "zhihu:-228703033276825762",
+            "zhihu:-2813179382517258394",
+            "zhihu:-8467660152978548971",
+            "zhihu:-3921005573908901298",
+            "zhihu:3069402971737111936",
+            "zhihu:-8769090768510565467",
+            "zhihu:-3224888609650414751"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "【小仙女】【全面】2023年精致露营户外电源怎么选?户外电源哪个牌子好?自驾游买多大的户外电源?",
+              "url": "https://zhuanlan.zhihu.com/p/448969319?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 207,
+              "itemId": "zhihu:-3168209716116035970",
+              "contentType": "Article"
+            },
+            {
+              "title": "一步步走近自然,写给露营新手的入门说明书",
+              "url": "https://zhuanlan.zhihu.com/p/375509007?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 195,
+              "itemId": "zhihu:-7381439007656195397",
+              "contentType": "Article"
+            },
+            {
+              "title": "2026年最建议买的9个户外帐篷品牌推荐,户外帐篷哪个牌子好?如何选购户外帐篷?",
+              "url": "https://zhuanlan.zhihu.com/p/350476188?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 67,
+              "itemId": "zhihu:-3292595525112198045",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "【小仙女】【全面】2023年精致露营户外电源怎么选?户外电源哪个牌子好?自驾游买多大的户外电源?",
+              "text": "小仙女的心愿是和于途一起户外露营！！还要是精致露营！！！ 在户外野餐、享受阳光、看日出、看日落、看星空。。。。。。户外会让你知道，除了柴米油盐，还有诗和远方，还有星辰大海。 小仙女最喜欢的就是看星空，已经上瘾了。 要想有个舒适的户外露营，电",
+              "author": "小仙女的智能家居",
+              "votes": 207,
+              "date": "2021-12-23",
+              "url": "https://zhuanlan.zhihu.com/p/448969319?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-3168209716116035970",
+              "contentType": "Article"
+            },
+            {
+              "title": "一步步走近自然,写给露营新手的入门说明书",
+              "text": "对于有一定风险、或时间较长的露营行程，领队最好准备一份免责协议与同行的伙伴签署，以防万一有悲剧发生后、领队承担大过能力范围的责任。虽然同行的都是感性深厚的伙伴，但一旦有谁都不愿意看到的情况发生，也需保护好自身不要因为后面的官司发生二次悲剧。",
+              "author": "陈小紫",
+              "votes": 195,
+              "date": "2021-05-26",
+              "url": "https://zhuanlan.zhihu.com/p/375509007?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-7381439007656195397",
+              "contentType": "Article"
+            },
+            {
+              "title": "2026年最建议买的9个户外帐篷品牌推荐,户外帐篷哪个牌子好?如何选购户外帐篷?",
+              "text": "在推荐一些高性价比的户外帐篷之前，先和大家简单聊下户外帐篷品牌选购。 对原理不感兴趣的可以直接拉到第二部分户外帐篷品牌推荐部分。 第一部分：户外帐篷的选购要点 现如今，户外活动越来越受人们的欢迎，那么户外露营也就成为了很多人的选择，因此选择",
+              "author": "廖婕璇",
+              "votes": 67,
+              "date": "2021-03-01",
+              "url": "https://zhuanlan.zhihu.com/p/350476188?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-3292595525112198045",
+              "contentType": "Article"
+            },
+            {
+              "title": "2021露营基础——户外帐篷选购指南|野营、亲子公园露营|8款好用不贵的帐篷分享",
+              "text": "前言 前段时间和三五好友一同参与了一项露营派对活动，本以为只是普普通通露个营，结果到了那儿可给我看傻眼了。什么咖啡机，投影仪，冰箱，洗衣机那是应有尽有，可把我这种没见过世面的给吓到了，可能这就是新时代的“精致露营”吧。不过几天下来，这种精致",
+              "author": "人无再少年",
+              "votes": 58,
+              "date": "2021-08-09",
+              "url": "https://zhuanlan.zhihu.com/p/396371752?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-7668905151831584493",
+              "contentType": "Article"
+            },
+            {
+              "title": "盘点主流精致露营品牌",
+              "text": "2020年可谓是国内露营元年，随着Glamping的崛起，越来越多的年轻爱好者开始了解接触这项户外潮流社交方式。那么作为户外运动的初学者，露营的入门玩家，在没有建立一套自己的户外装备认知标准时，面对国内外五花八门的装备品牌，又该怎么做选择呢",
+              "author": "逃离城市君",
+              "votes": 41,
+              "date": "2021-11-10",
+              "url": "https://zhuanlan.zhihu.com/p/431613963?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-2813179382517258394",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "【小仙女】【全面】2023年精致露营户外电源怎么选?户外电源哪个牌子好?自驾游买多大的户外电源?",
+              "url": "https://zhuanlan.zhihu.com/p/448969319?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 207,
+              "itemId": "zhihu:-3168209716116035970",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "【小仙女】【全面】2023年精致露营户外电源怎么选?户外电源哪个牌子好?自驾游买多大的户外电源?",
+                  "text": "小仙女的心愿是和于途一起户外露营！！还要是精致露营！！！ 在户外野餐、享受阳光、看日出、看日落、看星空。。。。。。户外会让你知道，除了柴米油盐，还有诗和远方，还有星辰大海。 小仙女最喜欢的就是看星空，已经上瘾了。 要想有个舒适的户外露营，电",
+                  "author": "小仙女的智能家居",
+                  "votes": 207,
+                  "date": "2021-12-23",
+                  "url": "https://zhuanlan.zhihu.com/p/448969319?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-3168209716116035970",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "一步步走近自然,写给露营新手的入门说明书",
+              "url": "https://zhuanlan.zhihu.com/p/375509007?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 195,
+              "itemId": "zhihu:-7381439007656195397",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "一步步走近自然,写给露营新手的入门说明书",
+                  "text": "对于有一定风险、或时间较长的露营行程，领队最好准备一份免责协议与同行的伙伴签署，以防万一有悲剧发生后、领队承担大过能力范围的责任。虽然同行的都是感性深厚的伙伴，但一旦有谁都不愿意看到的情况发生，也需保护好自身不要因为后面的官司发生二次悲剧。",
+                  "author": "陈小紫",
+                  "votes": 195,
+                  "date": "2021-05-26",
+                  "url": "https://zhuanlan.zhihu.com/p/375509007?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-7381439007656195397",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2026年最建议买的9个户外帐篷品牌推荐,户外帐篷哪个牌子好?如何选购户外帐篷?",
+              "url": "https://zhuanlan.zhihu.com/p/350476188?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 67,
+              "itemId": "zhihu:-3292595525112198045",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2026年最建议买的9个户外帐篷品牌推荐,户外帐篷哪个牌子好?如何选购户外帐篷?",
+                  "text": "在推荐一些高性价比的户外帐篷之前，先和大家简单聊下户外帐篷品牌选购。 对原理不感兴趣的可以直接拉到第二部分户外帐篷品牌推荐部分。 第一部分：户外帐篷的选购要点 现如今，户外活动越来越受人们的欢迎，那么户外露营也就成为了很多人的选择，因此选择",
+                  "author": "廖婕璇",
+                  "votes": 67,
+                  "date": "2021-03-01",
+                  "url": "https://zhuanlan.zhihu.com/p/350476188?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-3292595525112198045",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2021露营基础——户外帐篷选购指南|野营、亲子公园露营|8款好用不贵的帐篷分享",
+              "url": "https://zhuanlan.zhihu.com/p/396371752?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 58,
+              "itemId": "zhihu:-7668905151831584493",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2021露营基础——户外帐篷选购指南|野营、亲子公园露营|8款好用不贵的帐篷分享",
+                  "text": "前言 前段时间和三五好友一同参与了一项露营派对活动，本以为只是普普通通露个营，结果到了那儿可给我看傻眼了。什么咖啡机，投影仪，冰箱，洗衣机那是应有尽有，可把我这种没见过世面的给吓到了，可能这就是新时代的“精致露营”吧。不过几天下来，这种精致",
+                  "author": "人无再少年",
+                  "votes": 58,
+                  "date": "2021-08-09",
+                  "url": "https://zhuanlan.zhihu.com/p/396371752?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-7668905151831584493",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "盘点主流精致露营品牌",
+              "url": "https://zhuanlan.zhihu.com/p/431613963?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 41,
+              "itemId": "zhihu:-2813179382517258394",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "盘点主流精致露营品牌",
+                  "text": "2020年可谓是国内露营元年，随着Glamping的崛起，越来越多的年轻爱好者开始了解接触这项户外潮流社交方式。那么作为户外运动的初学者，露营的入门玩家，在没有建立一套自己的户外装备认知标准时，面对国内外五花八门的装备品牌，又该怎么做选择呢",
+                  "author": "逃离城市君",
+                  "votes": 41,
+                  "date": "2021-11-10",
+                  "url": "https://zhuanlan.zhihu.com/p/431613963?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-2813179382517258394",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "露营、营地、户外是这一年出现频率最高的词，讨论更多围绕“去哪里、怎么待”展开。"
+        },
+        {
+          "label": "装备攻略",
+          "share": 0.2174,
+          "summary": "2021 年，5 条讨论归入「装备攻略」，占本层样本 22%，主要涉及「帐篷」、「装备」、「睡袋」。",
+          "itemIds": [
+            "zhihu:-6767344205404028195",
+            "zhihu:1154157376118396522",
+            "zhihu:-4054366522849309022",
+            "zhihu:-5144672805817839535",
+            "zhihu:-5339784771390789751"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "2023户外露营帐篷推荐——露营用什么样的帐篷才合适?什么样的帐篷才不踩坑?(4月更新)",
+              "url": "https://zhuanlan.zhihu.com/p/435771803?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 111,
+              "itemId": "zhihu:1154157376118396522",
+              "contentType": "Article"
+            },
+            {
+              "title": "2021露营最新户外帐篷推荐,适合你的选购指南,全价位品牌帐篷款式怎么选(登山,公园,旅游,徒步,骑行)",
+              "url": "https://zhuanlan.zhihu.com/p/414623534?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 55,
+              "itemId": "zhihu:-4054366522849309022",
+              "contentType": "Article"
+            },
+            {
+              "title": "2024极寒冬季户外登山露营全攻略:帐篷、睡袋、防潮垫、登山鞋、冲锋衣、行动粮与预备粮怎么选",
+              "url": "https://zhuanlan.zhihu.com/p/450143920?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 43,
+              "itemId": "zhihu:-6767344205404028195",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2023户外露营帐篷推荐——露营用什么样的帐篷才合适?什么样的帐篷才不踩坑?(4月更新)",
+              "text": "由于疫情原因，导致露营活动比之前要火很多，到底有多火，相信从今年的清明节就知道了吧。而在露营活动中有一个露营用品是大家都必然知道的，没错，就是帐篷。那么我们今天就来讲讲选帐篷怎么避坑吧。 讲解之前我们先留些问题：1.帐篷究竟有没有必要买四季",
+              "author": "薯条她爸",
+              "votes": 111,
+              "date": "2021-11-22",
+              "url": "https://zhuanlan.zhihu.com/p/435771803?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:1154157376118396522",
+              "contentType": "Article"
+            },
+            {
+              "title": "2021露营最新户外帐篷推荐,适合你的选购指南,全价位品牌帐篷款式怎么选(登山,公园,旅游,徒步,骑行)",
+              "text": "从2018年到2021年，在成功抵达了祖国东南西北4极之后，我从两眼一抹黑的愣头青，到轻车熟路打包20分钟就从家出发的野外老油条。在这个过程中，不仅亲历过暴雨，洪水，山体落石，也亲历过牦牛，狼，熊，蛇等动物“友好招呼”。我将用亲身经历分享我",
+              "author": "知乎用户",
+              "votes": 55,
+              "date": "2021-10-02",
+              "url": "https://zhuanlan.zhihu.com/p/414623534?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4054366522849309022",
+              "contentType": "Article"
+            },
+            {
+              "title": "2024极寒冬季户外登山露营全攻略:帐篷、睡袋、防潮垫、登山鞋、冲锋衣、行动粮与预备粮怎么选",
+              "text": "・融雪：化雪前锅底要有水，否则直接化雪会有焦糊味。如果晴天可以把雪装进黑色垃圾袋，置于阳光下曝晒待雪融化。融雪的水最好用来煮食物，直接饮用的话会有淡淡塑胶味。 ・结冰：睡觉时将饮用水放入睡袋内，防止水壶内的水结冰。 ・水壶：广口水壶在冬季比",
+              "author": "小沐子",
+              "votes": 43,
+              "date": "2021-12-27",
+              "url": "https://zhuanlan.zhihu.com/p/450143920?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-6767344205404028195",
+              "contentType": "Article"
+            },
+            {
+              "title": "2022年帐篷选购指南,徒步、家庭露营等场景全覆盖,全价位品牌推荐",
+              "text": "・京东京造JZZP01（参考价格：￥249） ・骆驼F130（参考价格：￥299） ・思凯乐家庭六角（参考价：￥369） ・迪卡侬8641950（参考价：￥399） ・探路者TEDI80803（参考价：￥459） ・牧高笛零动家庭版（参考价",
+              "author": "芊鸿",
+              "votes": 41,
+              "date": "2021-10-04",
+              "url": "https://zhuanlan.zhihu.com/p/416613055?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-5144672805817839535",
+              "contentType": "Article"
+            },
+            {
+              "title": "2021年户外露营帐篷如何选,推荐看这篇文章,覆盖公园郊游野外团建",
+              "text": "本文将按照需求分别讲述徒步携带帐篷，自行车摩托车携带帐篷，汽车携带帐篷并结合使用环境和人数等多个角度来列举出适合的帐篷供大家选择 一：徒步携带帐篷：徒步帐篷相对其他类型首先就是人数差别，不管是独自徒步还是组队徒步，基本都是自己携带够自己用的",
+              "author": "血量百分之二十五",
+              "votes": 0,
+              "date": "2021-09-19",
+              "url": "https://zhuanlan.zhihu.com/p/412126304?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-5339784771390789751",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2023户外露营帐篷推荐——露营用什么样的帐篷才合适?什么样的帐篷才不踩坑?(4月更新)",
+              "url": "https://zhuanlan.zhihu.com/p/435771803?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 111,
+              "itemId": "zhihu:1154157376118396522",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2023户外露营帐篷推荐——露营用什么样的帐篷才合适?什么样的帐篷才不踩坑?(4月更新)",
+                  "text": "由于疫情原因，导致露营活动比之前要火很多，到底有多火，相信从今年的清明节就知道了吧。而在露营活动中有一个露营用品是大家都必然知道的，没错，就是帐篷。那么我们今天就来讲讲选帐篷怎么避坑吧。 讲解之前我们先留些问题：1.帐篷究竟有没有必要买四季",
+                  "author": "薯条她爸",
+                  "votes": 111,
+                  "date": "2021-11-22",
+                  "url": "https://zhuanlan.zhihu.com/p/435771803?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:1154157376118396522",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2021露营最新户外帐篷推荐,适合你的选购指南,全价位品牌帐篷款式怎么选(登山,公园,旅游,徒步,骑行)",
+              "url": "https://zhuanlan.zhihu.com/p/414623534?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 55,
+              "itemId": "zhihu:-4054366522849309022",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2021露营最新户外帐篷推荐,适合你的选购指南,全价位品牌帐篷款式怎么选(登山,公园,旅游,徒步,骑行)",
+                  "text": "从2018年到2021年，在成功抵达了祖国东南西北4极之后，我从两眼一抹黑的愣头青，到轻车熟路打包20分钟就从家出发的野外老油条。在这个过程中，不仅亲历过暴雨，洪水，山体落石，也亲历过牦牛，狼，熊，蛇等动物“友好招呼”。我将用亲身经历分享我",
+                  "author": "知乎用户",
+                  "votes": 55,
+                  "date": "2021-10-02",
+                  "url": "https://zhuanlan.zhihu.com/p/414623534?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4054366522849309022",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2024极寒冬季户外登山露营全攻略:帐篷、睡袋、防潮垫、登山鞋、冲锋衣、行动粮与预备粮怎么选",
+              "url": "https://zhuanlan.zhihu.com/p/450143920?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 43,
+              "itemId": "zhihu:-6767344205404028195",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2024极寒冬季户外登山露营全攻略:帐篷、睡袋、防潮垫、登山鞋、冲锋衣、行动粮与预备粮怎么选",
+                  "text": "・融雪：化雪前锅底要有水，否则直接化雪会有焦糊味。如果晴天可以把雪装进黑色垃圾袋，置于阳光下曝晒待雪融化。融雪的水最好用来煮食物，直接饮用的话会有淡淡塑胶味。 ・结冰：睡觉时将饮用水放入睡袋内，防止水壶内的水结冰。 ・水壶：广口水壶在冬季比",
+                  "author": "小沐子",
+                  "votes": 43,
+                  "date": "2021-12-27",
+                  "url": "https://zhuanlan.zhihu.com/p/450143920?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-6767344205404028195",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2022年帐篷选购指南,徒步、家庭露营等场景全覆盖,全价位品牌推荐",
+              "url": "https://zhuanlan.zhihu.com/p/416613055?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 41,
+              "itemId": "zhihu:-5144672805817839535",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2022年帐篷选购指南,徒步、家庭露营等场景全覆盖,全价位品牌推荐",
+                  "text": "・京东京造JZZP01（参考价格：￥249） ・骆驼F130（参考价格：￥299） ・思凯乐家庭六角（参考价：￥369） ・迪卡侬8641950（参考价：￥399） ・探路者TEDI80803（参考价：￥459） ・牧高笛零动家庭版（参考价",
+                  "author": "芊鸿",
+                  "votes": 41,
+                  "date": "2021-10-04",
+                  "url": "https://zhuanlan.zhihu.com/p/416613055?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-5144672805817839535",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2021年户外露营帐篷如何选,推荐看这篇文章,覆盖公园郊游野外团建",
+              "url": "https://zhuanlan.zhihu.com/p/412126304?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-5339784771390789751",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2021年户外露营帐篷如何选,推荐看这篇文章,覆盖公园郊游野外团建",
+                  "text": "本文将按照需求分别讲述徒步携带帐篷，自行车摩托车携带帐篷，汽车携带帐篷并结合使用环境和人数等多个角度来列举出适合的帐篷供大家选择 一：徒步携带帐篷：徒步帐篷相对其他类型首先就是人数差别，不管是独自徒步还是组队徒步，基本都是自己携带够自己用的",
+                  "author": "血量百分之二十五",
+                  "votes": 0,
+                  "date": "2021-09-19",
+                  "url": "https://zhuanlan.zhihu.com/p/412126304?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-5339784771390789751",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "装备话题仍在，但占比降到两成左右，帐篷、睡袋等具体物件被提及。"
+        },
+        {
+          "label": "行业与趋势",
+          "share": 0.0435,
+          "summary": "2021 年，1 条讨论归入「行业与趋势」，占本层样本 4%，主要涉及「市场」、「营地」、「旅游」。",
+          "itemIds": [
+            "zhihu:8593663472454737013"
+          ],
+          "color": "#5B6C8F",
+          "questions": [
+            {
+              "title": "中国露营市场调研报告:热潮背后的装备产业链、营地服务和商业机会 | 懒熊智库",
+              "url": "https://zhuanlan.zhihu.com/p/407710691?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 44,
+              "itemId": "zhihu:8593663472454737013",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "中国露营市场调研报告:热潮背后的装备产业链、营地服务和商业机会 | 懒熊智库",
+              "text": "中国的露营市场起步于2009年之后，但更多的扶持政府都偏向房车露营。2009年，国务院颁布的《关于加快发展旅游业的意见》提出，把旅游房车等旅游装备制造业纳入国家鼓励类产业目录，以培育新的旅游消费热点。2016年，在国务院的推动下，国家旅游局",
+              "author": "懒熊体育",
+              "votes": 44,
+              "date": "2021-09-07",
+              "url": "https://zhuanlan.zhihu.com/p/407710691?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:8593663472454737013",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "中国露营市场调研报告:热潮背后的装备产业链、营地服务和商业机会 | 懒熊智库",
+              "url": "https://zhuanlan.zhihu.com/p/407710691?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 44,
+              "itemId": "zhihu:8593663472454737013",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "中国露营市场调研报告:热潮背后的装备产业链、营地服务和商业机会 | 懒熊智库",
+                  "text": "中国的露营市场起步于2009年之后，但更多的扶持政府都偏向房车露营。2009年，国务院颁布的《关于加快发展旅游业的意见》提出，把旅游房车等旅游装备制造业纳入国家鼓励类产业目录，以培育新的旅游消费热点。2016年，在国务院的推动下，国家旅游局",
+                  "author": "懒熊体育",
+                  "votes": 44,
+                  "date": "2021-09-07",
+                  "url": "https://zhuanlan.zhihu.com/p/407710691?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:8593663472454737013",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "只有零星讨论涉及市场、营地和旅游，样本太少，不足以说明什么。"
+        }
+      ],
+      "newTerms": [],
+      "fadedTerms": [],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "insufficient",
+        "headline": "2021 年样本有限，暂难判断长期趋势",
+        "explanation": "2021 年，17 条讨论归入「户外体验」，占本层样本 74%，主要涉及「露营」、「营地」、「户外」。上一年仅有 5 条有效样本，同比变化只适合作为方向提示。",
+        "tension": null,
+        "watch": null,
+        "evidenceIds": [
+          "zhihu:-3168209716116035970",
+          "zhihu:-7381439007656195397",
+          "zhihu:-7668905151831584493",
+          "zhihu:-1947917748911255397",
+          "zhihu:-700982576565427082",
+          "zhihu:-2988033087683072398",
+          "zhihu:-3292595525112198045",
+          "zhihu:-5489535321219833285",
+          "zhihu:-5456393833968713610",
+          "zhihu:-3473594108007056002",
+          "zhihu:-228703033276825762",
+          "zhihu:-2813179382517258394"
+        ],
+        "confidence": "low"
+      },
+      "questions": [
+        {
+          "title": "【小仙女】【全面】2023年精致露营户外电源怎么选?户外电源哪个牌子好?自驾游买多大的户外电源?",
+          "url": "https://zhuanlan.zhihu.com/p/448969319?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 207,
+          "itemId": "zhihu:-3168209716116035970",
+          "contentType": "Article"
+        },
+        {
+          "title": "一步步走近自然,写给露营新手的入门说明书",
+          "url": "https://zhuanlan.zhihu.com/p/375509007?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 195,
+          "itemId": "zhihu:-7381439007656195397",
+          "contentType": "Article"
+        },
+        {
+          "title": "2023户外露营帐篷推荐——露营用什么样的帐篷才合适?什么样的帐篷才不踩坑?(4月更新)",
+          "url": "https://zhuanlan.zhihu.com/p/435771803?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 111,
+          "itemId": "zhihu:1154157376118396522",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "【小仙女】【全面】2023年精致露营户外电源怎么选?户外电源哪个牌子好?自驾游买多大的户外电源?",
+          "text": "小仙女的心愿是和于途一起户外露营！！还要是精致露营！！！ 在户外野餐、享受阳光、看日出、看日落、看星空。。。。。。户外会让你知道，除了柴米油盐，还有诗和远方，还有星辰大海。 小仙女最喜欢的就是看星空，已经上瘾了。 要想有个舒适的户外露营，电",
+          "author": "小仙女的智能家居",
+          "votes": 207,
+          "date": "2021-12-23",
+          "url": "https://zhuanlan.zhihu.com/p/448969319?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-3168209716116035970",
+          "contentType": "Article"
+        },
+        {
+          "title": "一步步走近自然,写给露营新手的入门说明书",
+          "text": "对于有一定风险、或时间较长的露营行程，领队最好准备一份免责协议与同行的伙伴签署，以防万一有悲剧发生后、领队承担大过能力范围的责任。虽然同行的都是感性深厚的伙伴，但一旦有谁都不愿意看到的情况发生，也需保护好自身不要因为后面的官司发生二次悲剧。",
+          "author": "陈小紫",
+          "votes": 195,
+          "date": "2021-05-26",
+          "url": "https://zhuanlan.zhihu.com/p/375509007?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-7381439007656195397",
+          "contentType": "Article"
+        },
+        {
+          "title": "2023户外露营帐篷推荐——露营用什么样的帐篷才合适?什么样的帐篷才不踩坑?(4月更新)",
+          "text": "由于疫情原因，导致露营活动比之前要火很多，到底有多火，相信从今年的清明节就知道了吧。而在露营活动中有一个露营用品是大家都必然知道的，没错，就是帐篷。那么我们今天就来讲讲选帐篷怎么避坑吧。 讲解之前我们先留些问题：1.帐篷究竟有没有必要买四季",
+          "author": "薯条她爸",
+          "votes": 111,
+          "date": "2021-11-22",
+          "url": "https://zhuanlan.zhihu.com/p/435771803?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:1154157376118396522",
+          "contentType": "Article"
+        },
+        {
+          "title": "2026年最建议买的9个户外帐篷品牌推荐,户外帐篷哪个牌子好?如何选购户外帐篷?",
+          "text": "在推荐一些高性价比的户外帐篷之前，先和大家简单聊下户外帐篷品牌选购。 对原理不感兴趣的可以直接拉到第二部分户外帐篷品牌推荐部分。 第一部分：户外帐篷的选购要点 现如今，户外活动越来越受人们的欢迎，那么户外露营也就成为了很多人的选择，因此选择",
+          "author": "廖婕璇",
+          "votes": 67,
+          "date": "2021-03-01",
+          "url": "https://zhuanlan.zhihu.com/p/350476188?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-3292595525112198045",
+          "contentType": "Article"
+        },
+        {
+          "title": "2021露营基础——户外帐篷选购指南|野营、亲子公园露营|8款好用不贵的帐篷分享",
+          "text": "前言 前段时间和三五好友一同参与了一项露营派对活动，本以为只是普普通通露个营，结果到了那儿可给我看傻眼了。什么咖啡机，投影仪，冰箱，洗衣机那是应有尽有，可把我这种没见过世面的给吓到了，可能这就是新时代的“精致露营”吧。不过几天下来，这种精致",
+          "author": "人无再少年",
+          "votes": 58,
+          "date": "2021-08-09",
+          "url": "https://zhuanlan.zhihu.com/p/396371752?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-7668905151831584493",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "讨论重心明显偏向户外体验，装备话题退到次要位置。不过上一年基数太小，同比变化只适合当作方向提示。"
+    },
+    {
+      "year": 2022,
+      "sampleCount": 41,
+      "themes": [
+        {
+          "label": "户外体验",
+          "share": 0.7317,
+          "summary": "2022 年，30 条讨论归入「户外体验」，占本层样本 73%，主要涉及「露营」、「户外」、「营地」。",
+          "itemIds": [
+            "zhihu:-6316370252737858235",
+            "zhihu:-2231053044092474003",
+            "zhihu:845777279746935997",
+            "zhihu:4845383088435358593",
+            "zhihu:1710800001906953212",
+            "zhihu:96888239139956478",
+            "zhihu:4008045419264577668",
+            "zhihu:-5480835006926937801",
+            "zhihu:6934813249280332345",
+            "zhihu:8071685682494006629",
+            "zhihu:-1172498656250487001",
+            "zhihu:7090127361412721193",
+            "zhihu:-6976610709572589344",
+            "zhihu:-8788593677149058923",
+            "zhihu:-2716702832061001691",
+            "zhihu:5987471464498000375",
+            "zhihu:-2976961556329001921",
+            "zhihu:-7086352124169667587",
+            "zhihu:-1511569228959745107",
+            "zhihu:-6825795043302133706",
+            "zhihu:8162853079201861225",
+            "zhihu:2248177830660497758",
+            "zhihu:2183252204254410409",
+            "zhihu:-1381135181319777439",
+            "zhihu:-6545506908850393010",
+            "zhihu:-2563950575149968178",
+            "zhihu:-3628844759010624685",
+            "zhihu:7105577884798982671",
+            "zhihu:8264154044406928359",
+            "zhihu:3162073307309845337"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "为什么中国大陆 2021 年左右才爆发式兴起露营?",
+              "url": "https://www.zhihu.com/question/490625994/answer/2487965788?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 356,
+              "itemId": "zhihu:-6316370252737858235",
+              "contentType": "Answer"
+            },
+            {
+              "title": "2025年5月露营攻略(1) :真正懂户外露营的人,都买了什么样的帐篷?(帐篷篇5.21更新)",
+              "url": "https://zhuanlan.zhihu.com/p/507763992?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 159,
+              "itemId": "zhihu:-2231053044092474003",
+              "contentType": "Article"
+            },
+            {
+              "title": "2025年5月露营攻略(6) :户外露营是用卡式炉好还是用单独的炉头外接气罐比较好呢?(炉具篇5.21更新)",
+              "url": "https://zhuanlan.zhihu.com/p/515069531?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 153,
+              "itemId": "zhihu:845777279746935997",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "为什么中国大陆 2021 年左右才爆发式兴起露营?",
+              "text": "为什么会有这种现象？在回答之前，我们先看下露营都有哪些形式。按我自己的理解，大体来说，目前国内主流的露营有三大流派。一类是硬核露营玩家，第二类是精致露营玩家（也有称搬家式露营），国外称为：Glamping。第三类我称之为：入门玩家。 专业玩",
+              "author": "知乎用户",
+              "votes": 356,
+              "date": "2022-05-16",
+              "url": "https://www.zhihu.com/question/490625994/answer/2487965788?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-6316370252737858235",
+              "contentType": "Answer"
+            },
+            {
+              "title": "2025年5月露营攻略(1) :真正懂户外露营的人,都买了什么样的帐篷?(帐篷篇5.21更新)",
+              "text": "本文中的最新内容更新于：2025.5.21—— 懂户外露营的人，也是非常热爱户外露营的人，所以，对于喜欢户外露营的人来说，挑选一顶好的户外帐篷是至关重要的。 因为，懂户外露营的人，他们才是真正经历过，从几百块帐篷，到几千块帐篷的户外体验， ",
+              "author": "欢喜哥削苹果",
+              "votes": 159,
+              "date": "2022-05-01",
+              "url": "https://zhuanlan.zhihu.com/p/507763992?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-2231053044092474003",
+              "contentType": "Article"
+            },
+            {
+              "title": "2025年5月露营攻略(6) :户外露营是用卡式炉好还是用单独的炉头外接气罐比较好呢?(炉具篇5.21更新)",
+              "text": "本文中的最新内容更新于：2025.5.21—— 户外活动中，不管你是长途线路，还是短途休闲线路，在众多户外装备中，户外炉具必不可少。 户外露营时使用的炉具系统，一直以来都是露营爱好者必不可或缺的装备之一，它不仅解决户外吃上热饭的问题，更能提",
+              "author": "欢喜哥削苹果",
+              "votes": 153,
+              "date": "2022-05-16",
+              "url": "https://zhuanlan.zhihu.com/p/515069531?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:845777279746935997",
+              "contentType": "Article"
+            },
+            {
+              "title": "2022年最全露营装备清单!精致露营高逼格好物推荐。帐篷/筋膜枪/防潮垫/火炉/折叠桌/折叠椅/保温箱/户外电源怎么选?",
+              "text": "我们进入所谓的“后疫情时代”，出于安全考虑，又想为情绪找到一个合适的释放方式，“精致露营”之风悄然刮起。露营作为亲近大自然的一种户外方式，如果你提起露营想到的还只是“驴友们背着帐篷步履艰难的艰”或者是“贝爷式的荒野求生、自虐式的风餐露宿”，",
+              "author": "家居测评师",
+              "votes": 122,
+              "date": "2022-05-13",
+              "url": "https://zhuanlan.zhihu.com/p/513994368?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:1710800001906953212",
+              "contentType": "Article"
+            },
+            {
+              "title": "2022户外露营大清单,烤炉推荐、户外投影仪推荐、天幕推荐,沉浸式露营、户外冰箱/冷藏箱/保温箱推荐、便携式户外桌椅、野营/野炊/野餐装备推荐",
+              "text": "随着端午假期的到来，露营季也推上高峰。各位小伙伴你们的露营设备准备全了吗？大多数人应该跟我一样在补齐各种露营装备、攻略。准备和朋友或家庭来一场放松、惬意、悠闲的户外活动吧。 露营清单上每件物品都会给露营带来影响。除了核心（帐篷、背包）之外，",
+              "author": "Lucas",
+              "votes": 82,
+              "date": "2022-04-29",
+              "url": "https://zhuanlan.zhihu.com/p/504093037?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:4008045419264577668",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "为什么中国大陆 2021 年左右才爆发式兴起露营?",
+              "url": "https://www.zhihu.com/question/490625994/answer/2487965788?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 356,
+              "itemId": "zhihu:-6316370252737858235",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "为什么中国大陆 2021 年左右才爆发式兴起露营?",
+                  "text": "为什么会有这种现象？在回答之前，我们先看下露营都有哪些形式。按我自己的理解，大体来说，目前国内主流的露营有三大流派。一类是硬核露营玩家，第二类是精致露营玩家（也有称搬家式露营），国外称为：Glamping。第三类我称之为：入门玩家。 专业玩",
+                  "author": "知乎用户",
+                  "votes": 356,
+                  "date": "2022-05-16",
+                  "url": "https://www.zhihu.com/question/490625994/answer/2487965788?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-6316370252737858235",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "2025年5月露营攻略(1) :真正懂户外露营的人,都买了什么样的帐篷?(帐篷篇5.21更新)",
+              "url": "https://zhuanlan.zhihu.com/p/507763992?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 159,
+              "itemId": "zhihu:-2231053044092474003",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2025年5月露营攻略(1) :真正懂户外露营的人,都买了什么样的帐篷?(帐篷篇5.21更新)",
+                  "text": "本文中的最新内容更新于：2025.5.21—— 懂户外露营的人，也是非常热爱户外露营的人，所以，对于喜欢户外露营的人来说，挑选一顶好的户外帐篷是至关重要的。 因为，懂户外露营的人，他们才是真正经历过，从几百块帐篷，到几千块帐篷的户外体验， ",
+                  "author": "欢喜哥削苹果",
+                  "votes": 159,
+                  "date": "2022-05-01",
+                  "url": "https://zhuanlan.zhihu.com/p/507763992?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-2231053044092474003",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2025年5月露营攻略(6) :户外露营是用卡式炉好还是用单独的炉头外接气罐比较好呢?(炉具篇5.21更新)",
+              "url": "https://zhuanlan.zhihu.com/p/515069531?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 153,
+              "itemId": "zhihu:845777279746935997",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2025年5月露营攻略(6) :户外露营是用卡式炉好还是用单独的炉头外接气罐比较好呢?(炉具篇5.21更新)",
+                  "text": "本文中的最新内容更新于：2025.5.21—— 户外活动中，不管你是长途线路，还是短途休闲线路，在众多户外装备中，户外炉具必不可少。 户外露营时使用的炉具系统，一直以来都是露营爱好者必不可或缺的装备之一，它不仅解决户外吃上热饭的问题，更能提",
+                  "author": "欢喜哥削苹果",
+                  "votes": 153,
+                  "date": "2022-05-16",
+                  "url": "https://zhuanlan.zhihu.com/p/515069531?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:845777279746935997",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2022年最全露营装备清单!精致露营高逼格好物推荐。帐篷/筋膜枪/防潮垫/火炉/折叠桌/折叠椅/保温箱/户外电源怎么选?",
+              "url": "https://zhuanlan.zhihu.com/p/513994368?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 122,
+              "itemId": "zhihu:1710800001906953212",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2022年最全露营装备清单!精致露营高逼格好物推荐。帐篷/筋膜枪/防潮垫/火炉/折叠桌/折叠椅/保温箱/户外电源怎么选?",
+                  "text": "我们进入所谓的“后疫情时代”，出于安全考虑，又想为情绪找到一个合适的释放方式，“精致露营”之风悄然刮起。露营作为亲近大自然的一种户外方式，如果你提起露营想到的还只是“驴友们背着帐篷步履艰难的艰”或者是“贝爷式的荒野求生、自虐式的风餐露宿”，",
+                  "author": "家居测评师",
+                  "votes": 122,
+                  "date": "2022-05-13",
+                  "url": "https://zhuanlan.zhihu.com/p/513994368?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:1710800001906953212",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2022户外露营大清单,烤炉推荐、户外投影仪推荐、天幕推荐,沉浸式露营、户外冰箱/冷藏箱/保温箱推荐、便携式户外桌椅、野营/野炊/野餐装备推荐",
+              "url": "https://zhuanlan.zhihu.com/p/504093037?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 82,
+              "itemId": "zhihu:4008045419264577668",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2022户外露营大清单,烤炉推荐、户外投影仪推荐、天幕推荐,沉浸式露营、户外冰箱/冷藏箱/保温箱推荐、便携式户外桌椅、野营/野炊/野餐装备推荐",
+                  "text": "随着端午假期的到来，露营季也推上高峰。各位小伙伴你们的露营设备准备全了吗？大多数人应该跟我一样在补齐各种露营装备、攻略。准备和朋友或家庭来一场放松、惬意、悠闲的户外活动吧。 露营清单上每件物品都会给露营带来影响。除了核心（帐篷、背包）之外，",
+                  "author": "Lucas",
+                  "votes": 82,
+                  "date": "2022-04-29",
+                  "url": "https://zhuanlan.zhihu.com/p/504093037?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:4008045419264577668",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "露营、户外、营地仍是高频词，讨论主线没有明显偏移。"
+        },
+        {
+          "label": "装备攻略",
+          "share": 0.2195,
+          "summary": "2022 年，9 条讨论归入「装备攻略」，占本层样本 22%，主要涉及「帐篷」、「天幕」、「装备」。",
+          "itemIds": [
+            "zhihu:7114129119844071395",
+            "zhihu:193679666942592939",
+            "zhihu:8383969783426612450",
+            "zhihu:-1253470275733512394",
+            "zhihu:5372743045210263976",
+            "zhihu:-8387267450856583123",
+            "zhihu:2030450130802941410",
+            "zhihu:2327364199168383603",
+            "zhihu:6795063036009395606"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "2025年露营帐篷怎么选?小白秒懂的帐篷选购攻略,五百元以内的家庭露营帐篷推荐;",
+              "url": "https://zhuanlan.zhihu.com/p/528193359?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 980,
+              "itemId": "zhihu:193679666942592939",
+              "contentType": "Article"
+            },
+            {
+              "title": "2023年天幕避坑指南,户外露营如何选择合适的天幕?",
+              "url": "https://zhuanlan.zhihu.com/p/445417146?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 428,
+              "itemId": "zhihu:7114129119844071395",
+              "contentType": "Article"
+            },
+            {
+              "title": "2026年6月露营攻略(2) :新手露营该不该入手一款天幕?(天幕篇6.6更新)",
+              "url": "https://zhuanlan.zhihu.com/p/507928258?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 208,
+              "itemId": "zhihu:8383969783426612450",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2025年露营帐篷怎么选?小白秒懂的帐篷选购攻略,五百元以内的家庭露营帐篷推荐;",
+              "text": "露营过夜的话，记得晚上要开着露营灯，稍微有点光，防止小偷扒手。以前在送帐篷的时候，就经常听到因为睡着，帐篷被划开，里面手机等贵重物品被偷的，防小偷最好是有人守夜。 二：帐篷的分类 按照用途和形状来分类，我整理了以下不同类型帐篷，供大家参考，",
+              "author": "栗子慢养记",
+              "votes": 980,
+              "date": "2022-06-13",
+              "url": "https://zhuanlan.zhihu.com/p/528193359?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:193679666942592939",
+              "contentType": "Article"
+            },
+            {
+              "title": "2023年天幕避坑指南,户外露营如何选择合适的天幕?",
+              "text": "原创声明：本文是 @薯条她爸 原创内容，严禁转载抄袭，违者必究。 新手出去露营往往只会带个帐篷，但当到了露营地却发现不少人除了搭了个帐篷，还另外搭了一个遮阳的地方，那就是——天幕。 相信一部分露营的新朋友也是刚刚才知道天幕的名字，所以更别说",
+              "author": "薯条她爸",
+              "votes": 428,
+              "date": "2022-03-15",
+              "url": "https://zhuanlan.zhihu.com/p/445417146?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:7114129119844071395",
+              "contentType": "Article"
+            },
+            {
+              "title": "2026年6月露营攻略(2) :新手露营该不该入手一款天幕?(天幕篇6.6更新)",
+              "text": "本文中的最新内容更新于：2026.6.6—— 如何选购一款高颜值露营天幕，开启一场精致露营，在假期给自己好好放个假，纵情醉心于山野之间，是一个非常不错的选择。 目录 一、什么是露营天幕 二、露营天幕的类型 三、露营天幕的材质 四、露营天幕的",
+              "author": "欢喜哥削苹果",
+              "votes": 208,
+              "date": "2022-05-01",
+              "url": "https://zhuanlan.zhihu.com/p/507928258?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:8383969783426612450",
+              "contentType": "Article"
+            },
+            {
+              "title": "2026年户外帐篷选购全攻略:新手也能秒懂的帐篷选购指南+高性价比帐篷推荐【公园帐篷|露营帐篷|天幕】",
+              "text": "🌟【结构篇】骨架决定硬实力：铝杆＞玻纤＞碳纤维 铝合金杆轻量抗风，-10℃不脆裂；玻纤杆便宜但易折（适合公园休闲）；碳纤维顶配适合专业登山，露营没必要买。风大地区必加地钉+拉绳（与地面呈45°角）。 🌟【细节篇】这些设计让体验飙升 ・双门双",
+              "author": "kwok charles",
+              "votes": 168,
+              "date": "2022-09-20",
+              "url": "https://zhuanlan.zhihu.com/p/565815550?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1253470275733512394",
+              "contentType": "Article"
+            },
+            {
+              "title": "2026 年高性价比公园帐篷/露营帐篷推荐丨休闲娱乐帐篷怎么选?挪客、骆驼、探险者、牧高笛等品牌高性价比露营帐篷/天幕推荐【露营装备推荐】",
+              "text": "一到周末公园的草坪上就挤满了帐篷，头顶蓝天白云，微风拂面，身边亲友陪伴，在帐篷里打打牌、做游戏，好不惬意。 市面上帐篷多种多样，价格从几十元到上千元不等，新手小白要怎么选择合适的帐篷？今天小蓝我就来给大家说说怎么选？如果您觉得我整理的还不错",
+              "author": "薄荷蓝",
+              "votes": 112,
+              "date": "2022-09-24",
+              "url": "https://zhuanlan.zhihu.com/p/567530306?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:5372743045210263976",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2025年露营帐篷怎么选?小白秒懂的帐篷选购攻略,五百元以内的家庭露营帐篷推荐;",
+              "url": "https://zhuanlan.zhihu.com/p/528193359?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 980,
+              "itemId": "zhihu:193679666942592939",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2025年露营帐篷怎么选?小白秒懂的帐篷选购攻略,五百元以内的家庭露营帐篷推荐;",
+                  "text": "露营过夜的话，记得晚上要开着露营灯，稍微有点光，防止小偷扒手。以前在送帐篷的时候，就经常听到因为睡着，帐篷被划开，里面手机等贵重物品被偷的，防小偷最好是有人守夜。 二：帐篷的分类 按照用途和形状来分类，我整理了以下不同类型帐篷，供大家参考，",
+                  "author": "栗子慢养记",
+                  "votes": 980,
+                  "date": "2022-06-13",
+                  "url": "https://zhuanlan.zhihu.com/p/528193359?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:193679666942592939",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2023年天幕避坑指南,户外露营如何选择合适的天幕?",
+              "url": "https://zhuanlan.zhihu.com/p/445417146?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 428,
+              "itemId": "zhihu:7114129119844071395",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2023年天幕避坑指南,户外露营如何选择合适的天幕?",
+                  "text": "原创声明：本文是 @薯条她爸 原创内容，严禁转载抄袭，违者必究。 新手出去露营往往只会带个帐篷，但当到了露营地却发现不少人除了搭了个帐篷，还另外搭了一个遮阳的地方，那就是——天幕。 相信一部分露营的新朋友也是刚刚才知道天幕的名字，所以更别说",
+                  "author": "薯条她爸",
+                  "votes": 428,
+                  "date": "2022-03-15",
+                  "url": "https://zhuanlan.zhihu.com/p/445417146?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:7114129119844071395",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2026年6月露营攻略(2) :新手露营该不该入手一款天幕?(天幕篇6.6更新)",
+              "url": "https://zhuanlan.zhihu.com/p/507928258?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 208,
+              "itemId": "zhihu:8383969783426612450",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2026年6月露营攻略(2) :新手露营该不该入手一款天幕?(天幕篇6.6更新)",
+                  "text": "本文中的最新内容更新于：2026.6.6—— 如何选购一款高颜值露营天幕，开启一场精致露营，在假期给自己好好放个假，纵情醉心于山野之间，是一个非常不错的选择。 目录 一、什么是露营天幕 二、露营天幕的类型 三、露营天幕的材质 四、露营天幕的",
+                  "author": "欢喜哥削苹果",
+                  "votes": 208,
+                  "date": "2022-05-01",
+                  "url": "https://zhuanlan.zhihu.com/p/507928258?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:8383969783426612450",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2026年户外帐篷选购全攻略:新手也能秒懂的帐篷选购指南+高性价比帐篷推荐【公园帐篷|露营帐篷|天幕】",
+              "url": "https://zhuanlan.zhihu.com/p/565815550?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 168,
+              "itemId": "zhihu:-1253470275733512394",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2026年户外帐篷选购全攻略:新手也能秒懂的帐篷选购指南+高性价比帐篷推荐【公园帐篷|露营帐篷|天幕】",
+                  "text": "🌟【结构篇】骨架决定硬实力：铝杆＞玻纤＞碳纤维 铝合金杆轻量抗风，-10℃不脆裂；玻纤杆便宜但易折（适合公园休闲）；碳纤维顶配适合专业登山，露营没必要买。风大地区必加地钉+拉绳（与地面呈45°角）。 🌟【细节篇】这些设计让体验飙升 ・双门双",
+                  "author": "kwok charles",
+                  "votes": 168,
+                  "date": "2022-09-20",
+                  "url": "https://zhuanlan.zhihu.com/p/565815550?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1253470275733512394",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2026 年高性价比公园帐篷/露营帐篷推荐丨休闲娱乐帐篷怎么选?挪客、骆驼、探险者、牧高笛等品牌高性价比露营帐篷/天幕推荐【露营装备推荐】",
+              "url": "https://zhuanlan.zhihu.com/p/567530306?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 112,
+              "itemId": "zhihu:5372743045210263976",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2026 年高性价比公园帐篷/露营帐篷推荐丨休闲娱乐帐篷怎么选?挪客、骆驼、探险者、牧高笛等品牌高性价比露营帐篷/天幕推荐【露营装备推荐】",
+                  "text": "一到周末公园的草坪上就挤满了帐篷，头顶蓝天白云，微风拂面，身边亲友陪伴，在帐篷里打打牌、做游戏，好不惬意。 市面上帐篷多种多样，价格从几十元到上千元不等，新手小白要怎么选择合适的帐篷？今天小蓝我就来给大家说说怎么选？如果您觉得我整理的还不错",
+                  "author": "薄荷蓝",
+                  "votes": 112,
+                  "date": "2022-09-24",
+                  "url": "https://zhuanlan.zhihu.com/p/567530306?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:5372743045210263976",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "装备话题保持在两成左右，帐篷、天幕是常被提到的物件。"
+        },
+        {
+          "label": "行业与趋势",
+          "share": 0.0488,
+          "summary": "2022 年，2 条讨论归入「行业与趋势」，占本层样本 5%，主要涉及「市场」、「趋势」、「精致露营」。",
+          "itemIds": [
+            "zhihu:-1106194499702017492",
+            "zhihu:-582755837830535504"
+          ],
+          "color": "#5B6C8F",
+          "questions": [
+            {
+              "title": "露营,还能火多久?|2022消费品牌趋势",
+              "url": "https://zhuanlan.zhihu.com/p/520241266?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:-1106194499702017492",
+              "contentType": "Article"
+            },
+            {
+              "title": "假期精致玩法 这可能是2021年最受欢迎的休闲方式",
+              "url": "https://zhuanlan.zhihu.com/p/494588745?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-582755837830535504",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "露营,还能火多久?|2022消费品牌趋势",
+              "text": "新蓝海催生了新赛道，丰富的业态背后，是越来越大的市场蛋糕。相关咨询机构统计，2014年至 2021 年，中国仅露营营地市场规模从 77.1 亿元增至 299.0 亿元，预计 2022 年增速达 18.6%，市场规模达 354.6 亿元。 在",
+              "author": "肖明超-趋势观察",
+              "votes": 2,
+              "date": "2022-05-26",
+              "url": "https://zhuanlan.zhihu.com/p/520241266?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1106194499702017492",
+              "contentType": "Article"
+            },
+            {
+              "title": "假期精致玩法 这可能是2021年最受欢迎的休闲方式",
+              "text": "移动应用偏好方面，从TGI指数上可以看到，在“汽车服务”、“旅游服务”、“餐饮服务”、“新闻资讯”这四个维度有明显偏好特征，说明精致露营用户本身就是一群喜欢旅游的人，同时对于新闻具有一定的阅读习惯，其中汽车服务TGI指数206，也印证了大多",
+              "author": "TalkingData",
+              "votes": 0,
+              "date": "2022-04-07",
+              "url": "https://zhuanlan.zhihu.com/p/494588745?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-582755837830535504",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "露营,还能火多久?|2022消费品牌趋势",
+              "url": "https://zhuanlan.zhihu.com/p/520241266?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:-1106194499702017492",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "露营,还能火多久?|2022消费品牌趋势",
+                  "text": "新蓝海催生了新赛道，丰富的业态背后，是越来越大的市场蛋糕。相关咨询机构统计，2014年至 2021 年，中国仅露营营地市场规模从 77.1 亿元增至 299.0 亿元，预计 2022 年增速达 18.6%，市场规模达 354.6 亿元。 在",
+                  "author": "肖明超-趋势观察",
+                  "votes": 2,
+                  "date": "2022-05-26",
+                  "url": "https://zhuanlan.zhihu.com/p/520241266?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1106194499702017492",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "假期精致玩法 这可能是2021年最受欢迎的休闲方式",
+              "url": "https://zhuanlan.zhihu.com/p/494588745?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-582755837830535504",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "假期精致玩法 这可能是2021年最受欢迎的休闲方式",
+                  "text": "移动应用偏好方面，从TGI指数上可以看到，在“汽车服务”、“旅游服务”、“餐饮服务”、“新闻资讯”这四个维度有明显偏好特征，说明精致露营用户本身就是一群喜欢旅游的人，同时对于新闻具有一定的阅读习惯，其中汽车服务TGI指数206，也印证了大多",
+                  "author": "TalkingData",
+                  "votes": 0,
+                  "date": "2022-04-07",
+                  "url": "https://zhuanlan.zhihu.com/p/494588745?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-582755837830535504",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "少量讨论开始涉及市场、趋势和精致露营，但占比很小。"
+        }
+      ],
+      "newTerms": [],
+      "fadedTerms": [],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "continuation",
+        "headline": "「户外体验」仍是讨论主线",
+        "explanation": "2022 年，30 条讨论归入「户外体验」，占本层样本 73%，主要涉及「露营」、「户外」、「营地」。",
+        "tension": null,
+        "watch": null,
+        "evidenceIds": [
+          "zhihu:-6316370252737858235",
+          "zhihu:-2231053044092474003",
+          "zhihu:845777279746935997",
+          "zhihu:4845383088435358593",
+          "zhihu:1710800001906953212",
+          "zhihu:96888239139956478",
+          "zhihu:4008045419264577668",
+          "zhihu:-5480835006926937801",
+          "zhihu:6934813249280332345",
+          "zhihu:8071685682494006629",
+          "zhihu:-1172498656250487001",
+          "zhihu:7090127361412721193"
+        ],
+        "confidence": "high"
+      },
+      "questions": [
+        {
+          "title": "2025年露营帐篷怎么选?小白秒懂的帐篷选购攻略,五百元以内的家庭露营帐篷推荐;",
+          "url": "https://zhuanlan.zhihu.com/p/528193359?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 980,
+          "itemId": "zhihu:193679666942592939",
+          "contentType": "Article"
+        },
+        {
+          "title": "2023年天幕避坑指南,户外露营如何选择合适的天幕?",
+          "url": "https://zhuanlan.zhihu.com/p/445417146?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 428,
+          "itemId": "zhihu:7114129119844071395",
+          "contentType": "Article"
+        },
+        {
+          "title": "为什么中国大陆 2021 年左右才爆发式兴起露营?",
+          "url": "https://www.zhihu.com/question/490625994/answer/2487965788?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 356,
+          "itemId": "zhihu:-6316370252737858235",
+          "contentType": "Answer"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "2025年露营帐篷怎么选?小白秒懂的帐篷选购攻略,五百元以内的家庭露营帐篷推荐;",
+          "text": "露营过夜的话，记得晚上要开着露营灯，稍微有点光，防止小偷扒手。以前在送帐篷的时候，就经常听到因为睡着，帐篷被划开，里面手机等贵重物品被偷的，防小偷最好是有人守夜。 二：帐篷的分类 按照用途和形状来分类，我整理了以下不同类型帐篷，供大家参考，",
+          "author": "栗子慢养记",
+          "votes": 980,
+          "date": "2022-06-13",
+          "url": "https://zhuanlan.zhihu.com/p/528193359?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:193679666942592939",
+          "contentType": "Article"
+        },
+        {
+          "title": "2023年天幕避坑指南,户外露营如何选择合适的天幕?",
+          "text": "原创声明：本文是 @薯条她爸 原创内容，严禁转载抄袭，违者必究。 新手出去露营往往只会带个帐篷，但当到了露营地却发现不少人除了搭了个帐篷，还另外搭了一个遮阳的地方，那就是——天幕。 相信一部分露营的新朋友也是刚刚才知道天幕的名字，所以更别说",
+          "author": "薯条她爸",
+          "votes": 428,
+          "date": "2022-03-15",
+          "url": "https://zhuanlan.zhihu.com/p/445417146?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:7114129119844071395",
+          "contentType": "Article"
+        },
+        {
+          "title": "为什么中国大陆 2021 年左右才爆发式兴起露营?",
+          "text": "为什么会有这种现象？在回答之前，我们先看下露营都有哪些形式。按我自己的理解，大体来说，目前国内主流的露营有三大流派。一类是硬核露营玩家，第二类是精致露营玩家（也有称搬家式露营），国外称为：Glamping。第三类我称之为：入门玩家。 专业玩",
+          "author": "知乎用户",
+          "votes": 356,
+          "date": "2022-05-16",
+          "url": "https://www.zhihu.com/question/490625994/answer/2487965788?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-6316370252737858235",
+          "contentType": "Answer"
+        },
+        {
+          "title": "2026年6月露营攻略(2) :新手露营该不该入手一款天幕?(天幕篇6.6更新)",
+          "text": "本文中的最新内容更新于：2026.6.6—— 如何选购一款高颜值露营天幕，开启一场精致露营，在假期给自己好好放个假，纵情醉心于山野之间，是一个非常不错的选择。 目录 一、什么是露营天幕 二、露营天幕的类型 三、露营天幕的材质 四、露营天幕的",
+          "author": "欢喜哥削苹果",
+          "votes": 208,
+          "date": "2022-05-01",
+          "url": "https://zhuanlan.zhihu.com/p/507928258?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:8383969783426612450",
+          "contentType": "Article"
+        },
+        {
+          "title": "2026年户外帐篷选购全攻略:新手也能秒懂的帐篷选购指南+高性价比帐篷推荐【公园帐篷|露营帐篷|天幕】",
+          "text": "🌟【结构篇】骨架决定硬实力：铝杆＞玻纤＞碳纤维 铝合金杆轻量抗风，-10℃不脆裂；玻纤杆便宜但易折（适合公园休闲）；碳纤维顶配适合专业登山，露营没必要买。风大地区必加地钉+拉绳（与地面呈45°角）。 🌟【细节篇】这些设计让体验飙升 ・双门双",
+          "author": "kwok charles",
+          "votes": 168,
+          "date": "2022-09-20",
+          "url": "https://zhuanlan.zhihu.com/p/565815550?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-1253470275733512394",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "户外体验继续是讨论主线，占比与上一年接近，样本量也相对充足，这个判断比较稳定。"
+    },
+    {
+      "year": 2023,
+      "sampleCount": 18,
+      "themes": [
+        {
+          "label": "户外体验",
+          "share": 0.7222,
+          "summary": "2023 年，13 条讨论归入「户外体验」，占本层样本 72%，主要涉及「露营」、「户外」、「营地」。",
+          "itemIds": [
+            "zhihu:-1039584462038605012",
+            "zhihu:6920935688385524212",
+            "zhihu:259691838265916335",
+            "zhihu:-872392769813890820",
+            "zhihu:-4739464053493876914",
+            "zhihu:-8960581855414621647",
+            "zhihu:8472712087076533821",
+            "zhihu:-6048391871402665898",
+            "zhihu:-1256648745833188489",
+            "zhihu:-8420151748300537620",
+            "zhihu:-3105429741955161480",
+            "zhihu:-7792091474390900105",
+            "zhihu:-1754161715033624295"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "周末喜欢露营,买汽油发电机还是户外电源?2023露营干货|3分钟教你选对户外『实用便捷』露营装备!",
+              "url": "https://zhuanlan.zhihu.com/p/647602283?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 418,
+              "itemId": "zhihu:-1039584462038605012",
+              "contentType": "Article"
+            },
+            {
+              "title": "22年露营30次的我,告诉大家真实的轻露营到底需要什么?",
+              "url": "https://zhuanlan.zhihu.com/p/614444684?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 184,
+              "itemId": "zhihu:6920935688385524212",
+              "contentType": "Article"
+            },
+            {
+              "title": "2024年户外露营帐篷推荐,露营老司机教你选择合适的帐篷,户外帐篷选购不踩坑指南(1月更新)",
+              "url": "https://zhuanlan.zhihu.com/p/613966872?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 31,
+              "itemId": "zhihu:-8960581855414621647",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "周末喜欢露营,买汽油发电机还是户外电源?2023露营干货|3分钟教你选对户外『实用便捷』露营装备!",
+              "text": "1000W+716Wh超大功率容量，可以满足10台设备同时充电，而且电池采用安全性最高的磷酸铁锂电池，耐高温、寿命长，目前这配置在国内属于独一档的存在，大品牌售后有保障，需要的可以闭眼入~ ·露营老鸟户外电源选购要点 入坑户外电源8年多，根",
+              "author": "一昂羊",
+              "votes": 418,
+              "date": "2023-08-02",
+              "url": "https://zhuanlan.zhihu.com/p/647602283?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1039584462038605012",
+              "contentType": "Article"
+            },
+            {
+              "title": "22年露营30次的我,告诉大家真实的轻露营到底需要什么?",
+              "text": "2022年，因为口罩的原因，我被隔离在家3个月，之后的大半年都不能出本市，那么旅游这个事情就变得非常困难。所以在去年的整整一年里，我爱上了露营，野炊，带孩子去绿地玩耍，细数了下，只要天气条件允许，基本每周都有1-2次的草地露营。 先晒下露营",
+              "author": "楼下别抬杠",
+              "votes": 184,
+              "date": "2023-03-16",
+              "url": "https://zhuanlan.zhihu.com/p/614444684?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:6920935688385524212",
+              "contentType": "Article"
+            },
+            {
+              "title": "2024年户外露营帐篷推荐,露营老司机教你选择合适的帐篷,户外帐篷选购不踩坑指南(1月更新)",
+              "text": "前几年很多人都没办法出远门，于是户外露营就成为了首选，户外露营如今也依旧是热度不减。在一场露营中，帐篷是必不可少的，但露营帐篷的种类实在太多，价格也是参差不齐，很多新手小伙伴们完全无从下手。趁着最近时间比较多，让我这个8年户外露营老司机来给",
+              "author": "MaverickL",
+              "votes": 31,
+              "date": "2023-03-15",
+              "url": "https://zhuanlan.zhihu.com/p/613966872?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-8960581855414621647",
+              "contentType": "Article"
+            },
+            {
+              "title": "【大众露营必备】2023年双十一露营装备推荐,方便舒适+超高性价比",
+              "text": "2023年双十一正式打响，作为一个资深露营爱好者，既会进行一些户外硬核露营，也会组织一些周末户外休闲露营。这次就来结合我的个人经验，推荐一些更大众，同时也更适合新手和入门玩家的露营装备。 对于天气环境较为稳定的城市公园、户外景区、近郊等场景",
+              "author": "公路假日",
+              "votes": 30,
+              "date": "2023-11-03",
+              "url": "https://zhuanlan.zhihu.com/p/664891853?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4739464053493876914",
+              "contentType": "Article"
+            },
+            {
+              "title": "户外露营行业研究及案例分析",
+              "text": "一、行业扫描 1.2020年中国露营市场规模大约在7000亿，并以每年40%的速度增长，预计未来5-10年市场规模将达到2万亿。未来支撑露营经济的重要产业分为2大模块，即一是营地，二是装备。 2.2021年中国户外用品营收规模将1830亿元",
+              "author": "欧赛斯",
+              "votes": 17,
+              "date": "2023-02-02",
+              "url": "https://zhuanlan.zhihu.com/p/602817365?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:259691838265916335",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "周末喜欢露营,买汽油发电机还是户外电源?2023露营干货|3分钟教你选对户外『实用便捷』露营装备!",
+              "url": "https://zhuanlan.zhihu.com/p/647602283?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 418,
+              "itemId": "zhihu:-1039584462038605012",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "周末喜欢露营,买汽油发电机还是户外电源?2023露营干货|3分钟教你选对户外『实用便捷』露营装备!",
+                  "text": "1000W+716Wh超大功率容量，可以满足10台设备同时充电，而且电池采用安全性最高的磷酸铁锂电池，耐高温、寿命长，目前这配置在国内属于独一档的存在，大品牌售后有保障，需要的可以闭眼入~ ·露营老鸟户外电源选购要点 入坑户外电源8年多，根",
+                  "author": "一昂羊",
+                  "votes": 418,
+                  "date": "2023-08-02",
+                  "url": "https://zhuanlan.zhihu.com/p/647602283?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1039584462038605012",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "22年露营30次的我,告诉大家真实的轻露营到底需要什么?",
+              "url": "https://zhuanlan.zhihu.com/p/614444684?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 184,
+              "itemId": "zhihu:6920935688385524212",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "22年露营30次的我,告诉大家真实的轻露营到底需要什么?",
+                  "text": "2022年，因为口罩的原因，我被隔离在家3个月，之后的大半年都不能出本市，那么旅游这个事情就变得非常困难。所以在去年的整整一年里，我爱上了露营，野炊，带孩子去绿地玩耍，细数了下，只要天气条件允许，基本每周都有1-2次的草地露营。 先晒下露营",
+                  "author": "楼下别抬杠",
+                  "votes": 184,
+                  "date": "2023-03-16",
+                  "url": "https://zhuanlan.zhihu.com/p/614444684?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:6920935688385524212",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2024年户外露营帐篷推荐,露营老司机教你选择合适的帐篷,户外帐篷选购不踩坑指南(1月更新)",
+              "url": "https://zhuanlan.zhihu.com/p/613966872?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 31,
+              "itemId": "zhihu:-8960581855414621647",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2024年户外露营帐篷推荐,露营老司机教你选择合适的帐篷,户外帐篷选购不踩坑指南(1月更新)",
+                  "text": "前几年很多人都没办法出远门，于是户外露营就成为了首选，户外露营如今也依旧是热度不减。在一场露营中，帐篷是必不可少的，但露营帐篷的种类实在太多，价格也是参差不齐，很多新手小伙伴们完全无从下手。趁着最近时间比较多，让我这个8年户外露营老司机来给",
+                  "author": "MaverickL",
+                  "votes": 31,
+                  "date": "2023-03-15",
+                  "url": "https://zhuanlan.zhihu.com/p/613966872?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-8960581855414621647",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "【大众露营必备】2023年双十一露营装备推荐,方便舒适+超高性价比",
+              "url": "https://zhuanlan.zhihu.com/p/664891853?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 30,
+              "itemId": "zhihu:-4739464053493876914",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "【大众露营必备】2023年双十一露营装备推荐,方便舒适+超高性价比",
+                  "text": "2023年双十一正式打响，作为一个资深露营爱好者，既会进行一些户外硬核露营，也会组织一些周末户外休闲露营。这次就来结合我的个人经验，推荐一些更大众，同时也更适合新手和入门玩家的露营装备。 对于天气环境较为稳定的城市公园、户外景区、近郊等场景",
+                  "author": "公路假日",
+                  "votes": 30,
+                  "date": "2023-11-03",
+                  "url": "https://zhuanlan.zhihu.com/p/664891853?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4739464053493876914",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "户外露营行业研究及案例分析",
+              "url": "https://zhuanlan.zhihu.com/p/602817365?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 17,
+              "itemId": "zhihu:259691838265916335",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "户外露营行业研究及案例分析",
+                  "text": "一、行业扫描 1.2020年中国露营市场规模大约在7000亿，并以每年40%的速度增长，预计未来5-10年市场规模将达到2万亿。未来支撑露营经济的重要产业分为2大模块，即一是营地，二是装备。 2.2021年中国户外用品营收规模将1830亿元",
+                  "author": "欧赛斯",
+                  "votes": 17,
+                  "date": "2023-02-02",
+                  "url": "https://zhuanlan.zhihu.com/p/602817365?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:259691838265916335",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "露营、户外、营地依然是主要话题，占比与上一年相近。"
+        },
+        {
+          "label": "装备攻略",
+          "share": 0.2222,
+          "summary": "2023 年，4 条讨论归入「装备攻略」，占本层样本 22%，主要涉及「帐篷」、「装备」、「睡袋」。",
+          "itemIds": [
+            "zhihu:3794314064126517823",
+            "zhihu:5157176717994503114",
+            "zhihu:2178385934955757425",
+            "zhihu:6004137508739268427"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "露营倒闭潮来袭,为何才火2年就熄火了?",
+              "url": "https://www.zhihu.com/question/592931945/answer/2962360365?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2947,
+              "itemId": "zhihu:3794314064126517823",
+              "contentType": "Answer"
+            },
+            {
+              "title": "野外露营需要准备哪些东西?参考这份2026年户外露营装备攻略,有详细户外露营装备清单",
+              "url": "https://zhuanlan.zhihu.com/p/663564847?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 25,
+              "itemId": "zhihu:5157176717994503114",
+              "contentType": "Article"
+            },
+            {
+              "title": "2023年9月两天一夜露营黄山旅游详细攻略",
+              "url": "https://zhuanlan.zhihu.com/p/658190084?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 20,
+              "itemId": "zhihu:2178385934955757425",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "露营倒闭潮来袭,为何才火2年就熄火了?",
+              "text": "・所有人的帐篷基本都是差不多的款式，没有现在那么多复杂的什么自动帐篷、一室一厅帐篷、三角帐篷（印第安帐篷）、隧道帐篷…… 再看看现在，牧高笛最经典的冷山系列，现在完全卖不动，销量差公园帐十万八千里。 因为对很多人而言，“不够高大上，拍照不漂",
+              "author": "疯狂的Tim",
+              "votes": 2947,
+              "date": "2023-03-31",
+              "url": "https://www.zhihu.com/question/592931945/answer/2962360365?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:3794314064126517823",
+              "contentType": "Answer"
+            },
+            {
+              "title": "野外露营需要准备哪些东西?参考这份2026年户外露营装备攻略,有详细户外露营装备清单",
+              "text": "3、安装收纳便捷：这一点太重要了，最好是带液压杆的，几分钟就能安装好，几分钟能收纳好。 可以看看骆驼的双层液压帐篷（货号A111-4），适合3-4个人家庭使用，双层加厚，150D牛津布+细密PU防水涂层，防雨防潮。带液压杆，安装非常方便，3",
+              "author": "车小二",
+              "votes": 25,
+              "date": "2023-11-08",
+              "url": "https://zhuanlan.zhihu.com/p/663564847?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:5157176717994503114",
+              "contentType": "Article"
+            },
+            {
+              "title": "2023年9月两天一夜露营黄山旅游详细攻略",
+              "text": "共计 2 日一夜的黄山之旅 ️天气与日出日落时间 日出 日中 日落时间 ⏰ 行程时间 9月23日（周六）—9月24日（周日） 高铁： G7319 9月23日 上海-黄山北 09:35-12:45 二等座06车07B号 二等座06车06C号 ",
+              "author": "海上微雨",
+              "votes": 20,
+              "date": "2023-09-25",
+              "url": "https://zhuanlan.zhihu.com/p/658190084?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:2178385934955757425",
+              "contentType": "Article"
+            },
+            {
+              "title": "成长案例|牧高迪,从“代工帐篷”到“精致露营”",
+              "text": "（二）品牌业务：大牧爆发，小牧有开有关 公司品牌业务可分为大牧、小牧和MOBI VILLA。大牧主打户外露营帐篷及装备，涵盖帐篷、户外桌椅、野营配件、睡袋、气垫等周边产品，主要以线上直营和分销商渠道销售，产品定位于大众市场，竞争对手有挪客、",
+              "author": "蓝筹企业评论",
+              "votes": 1,
+              "date": "2023-03-14",
+              "url": "https://zhuanlan.zhihu.com/p/613933532?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:6004137508739268427",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "露营倒闭潮来袭,为何才火2年就熄火了?",
+              "url": "https://www.zhihu.com/question/592931945/answer/2962360365?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2947,
+              "itemId": "zhihu:3794314064126517823",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "露营倒闭潮来袭,为何才火2年就熄火了?",
+                  "text": "・所有人的帐篷基本都是差不多的款式，没有现在那么多复杂的什么自动帐篷、一室一厅帐篷、三角帐篷（印第安帐篷）、隧道帐篷…… 再看看现在，牧高笛最经典的冷山系列，现在完全卖不动，销量差公园帐十万八千里。 因为对很多人而言，“不够高大上，拍照不漂",
+                  "author": "疯狂的Tim",
+                  "votes": 2947,
+                  "date": "2023-03-31",
+                  "url": "https://www.zhihu.com/question/592931945/answer/2962360365?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:3794314064126517823",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "野外露营需要准备哪些东西?参考这份2026年户外露营装备攻略,有详细户外露营装备清单",
+              "url": "https://zhuanlan.zhihu.com/p/663564847?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 25,
+              "itemId": "zhihu:5157176717994503114",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "野外露营需要准备哪些东西?参考这份2026年户外露营装备攻略,有详细户外露营装备清单",
+                  "text": "3、安装收纳便捷：这一点太重要了，最好是带液压杆的，几分钟就能安装好，几分钟能收纳好。 可以看看骆驼的双层液压帐篷（货号A111-4），适合3-4个人家庭使用，双层加厚，150D牛津布+细密PU防水涂层，防雨防潮。带液压杆，安装非常方便，3",
+                  "author": "车小二",
+                  "votes": 25,
+                  "date": "2023-11-08",
+                  "url": "https://zhuanlan.zhihu.com/p/663564847?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:5157176717994503114",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2023年9月两天一夜露营黄山旅游详细攻略",
+              "url": "https://zhuanlan.zhihu.com/p/658190084?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 20,
+              "itemId": "zhihu:2178385934955757425",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2023年9月两天一夜露营黄山旅游详细攻略",
+                  "text": "共计 2 日一夜的黄山之旅 ️天气与日出日落时间 日出 日中 日落时间 ⏰ 行程时间 9月23日（周六）—9月24日（周日） 高铁： G7319 9月23日 上海-黄山北 09:35-12:45 二等座06车07B号 二等座06车06C号 ",
+                  "author": "海上微雨",
+                  "votes": 20,
+                  "date": "2023-09-25",
+                  "url": "https://zhuanlan.zhihu.com/p/658190084?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:2178385934955757425",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "成长案例|牧高迪,从“代工帐篷”到“精致露营”",
+              "url": "https://zhuanlan.zhihu.com/p/613933532?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:6004137508739268427",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "成长案例|牧高迪,从“代工帐篷”到“精致露营”",
+                  "text": "（二）品牌业务：大牧爆发，小牧有开有关 公司品牌业务可分为大牧、小牧和MOBI VILLA。大牧主打户外露营帐篷及装备，涵盖帐篷、户外桌椅、野营配件、睡袋、气垫等周边产品，主要以线上直营和分销商渠道销售，产品定位于大众市场，竞争对手有挪客、",
+                  "author": "蓝筹企业评论",
+                  "votes": 1,
+                  "date": "2023-03-14",
+                  "url": "https://zhuanlan.zhihu.com/p/613933532?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:6004137508739268427",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "装备话题占比稳定，帐篷、睡袋等仍在讨论中出现。"
+        },
+        {
+          "label": "行业与趋势",
+          "share": 0.0556,
+          "summary": "2023 年，1 条讨论归入「行业与趋势」，占本层样本 6%，主要涉及「市场」。",
+          "itemIds": [
+            "zhihu:4130176196979960947"
+          ],
+          "color": "#5B6C8F",
+          "questions": [
+            {
+              "title": "又一家公司上市,2023年露营生意还好做吗?",
+              "url": "https://zhuanlan.zhihu.com/p/606684027?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:4130176196979960947",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "又一家公司上市,2023年露营生意还好做吗?",
+              "text": "企查查数据显示，扬州金泉共拥有17项专利，过半专利与帐篷相关，公司目前有近600名参保员工，并在中国和越南共建立了四个生产基地。尽管扬州金泉自营品牌及国内业务占比不足10%，但未来随着公司规模的进一步增大以及国内市场需求的扩大，将逐步加大国",
+              "author": "体育大生意",
+              "votes": 1,
+              "date": "2023-02-15",
+              "url": "https://zhuanlan.zhihu.com/p/606684027?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:4130176196979960947",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "又一家公司上市,2023年露营生意还好做吗?",
+              "url": "https://zhuanlan.zhihu.com/p/606684027?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:4130176196979960947",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "又一家公司上市,2023年露营生意还好做吗?",
+                  "text": "企查查数据显示，扬州金泉共拥有17项专利，过半专利与帐篷相关，公司目前有近600名参保员工，并在中国和越南共建立了四个生产基地。尽管扬州金泉自营品牌及国内业务占比不足10%，但未来随着公司规模的进一步增大以及国内市场需求的扩大，将逐步加大国",
+                  "author": "体育大生意",
+                  "votes": 1,
+                  "date": "2023-02-15",
+                  "url": "https://zhuanlan.zhihu.com/p/606684027?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:4130176196979960947",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "只剩一条讨论涉及市场，样本太少，难以展开。"
+        }
+      ],
+      "newTerms": [],
+      "fadedTerms": [
+        {
+          "term": "Glamping",
+          "why": "上一年有 5 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:-6316370252737858235",
+            "zhihu:4845383088435358593",
+            "zhihu:1710800001906953212",
+            "zhihu:-6976610709572589344",
+            "zhihu:-1511569228959745107"
+          ]
+        }
+      ],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "decline",
+        "headline": "「户外体验」讨论明显收缩",
+        "explanation": "2023 年，13 条讨论归入「户外体验」，占本层样本 72%，主要涉及「露营」、「户外」、「营地」。「Glamping」等说法退场。相关样本较上年明显收缩，这一变化更适合作为方向信号。",
+        "tension": null,
+        "watch": null,
+        "evidenceIds": [
+          "zhihu:-1039584462038605012",
+          "zhihu:6920935688385524212",
+          "zhihu:259691838265916335",
+          "zhihu:-872392769813890820",
+          "zhihu:-4739464053493876914",
+          "zhihu:-8960581855414621647",
+          "zhihu:8472712087076533821",
+          "zhihu:-6048391871402665898",
+          "zhihu:-1256648745833188489",
+          "zhihu:-8420151748300537620",
+          "zhihu:-3105429741955161480",
+          "zhihu:-7792091474390900105"
+        ],
+        "confidence": "medium"
+      },
+      "questions": [
+        {
+          "title": "露营倒闭潮来袭,为何才火2年就熄火了?",
+          "url": "https://www.zhihu.com/question/592931945/answer/2962360365?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 2947,
+          "itemId": "zhihu:3794314064126517823",
+          "contentType": "Answer"
+        },
+        {
+          "title": "周末喜欢露营,买汽油发电机还是户外电源?2023露营干货|3分钟教你选对户外『实用便捷』露营装备!",
+          "url": "https://zhuanlan.zhihu.com/p/647602283?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 418,
+          "itemId": "zhihu:-1039584462038605012",
+          "contentType": "Article"
+        },
+        {
+          "title": "22年露营30次的我,告诉大家真实的轻露营到底需要什么?",
+          "url": "https://zhuanlan.zhihu.com/p/614444684?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 184,
+          "itemId": "zhihu:6920935688385524212",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "露营倒闭潮来袭,为何才火2年就熄火了?",
+          "text": "・所有人的帐篷基本都是差不多的款式，没有现在那么多复杂的什么自动帐篷、一室一厅帐篷、三角帐篷（印第安帐篷）、隧道帐篷…… 再看看现在，牧高笛最经典的冷山系列，现在完全卖不动，销量差公园帐十万八千里。 因为对很多人而言，“不够高大上，拍照不漂",
+          "author": "疯狂的Tim",
+          "votes": 2947,
+          "date": "2023-03-31",
+          "url": "https://www.zhihu.com/question/592931945/answer/2962360365?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:3794314064126517823",
+          "contentType": "Answer"
+        },
+        {
+          "title": "周末喜欢露营,买汽油发电机还是户外电源?2023露营干货|3分钟教你选对户外『实用便捷』露营装备!",
+          "text": "1000W+716Wh超大功率容量，可以满足10台设备同时充电，而且电池采用安全性最高的磷酸铁锂电池，耐高温、寿命长，目前这配置在国内属于独一档的存在，大品牌售后有保障，需要的可以闭眼入~ ·露营老鸟户外电源选购要点 入坑户外电源8年多，根",
+          "author": "一昂羊",
+          "votes": 418,
+          "date": "2023-08-02",
+          "url": "https://zhuanlan.zhihu.com/p/647602283?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-1039584462038605012",
+          "contentType": "Article"
+        },
+        {
+          "title": "22年露营30次的我,告诉大家真实的轻露营到底需要什么?",
+          "text": "2022年，因为口罩的原因，我被隔离在家3个月，之后的大半年都不能出本市，那么旅游这个事情就变得非常困难。所以在去年的整整一年里，我爱上了露营，野炊，带孩子去绿地玩耍，细数了下，只要天气条件允许，基本每周都有1-2次的草地露营。 先晒下露营",
+          "author": "楼下别抬杠",
+          "votes": 184,
+          "date": "2023-03-16",
+          "url": "https://zhuanlan.zhihu.com/p/614444684?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:6920935688385524212",
+          "contentType": "Article"
+        },
+        {
+          "title": "2024年户外露营帐篷推荐,露营老司机教你选择合适的帐篷,户外帐篷选购不踩坑指南(1月更新)",
+          "text": "前几年很多人都没办法出远门，于是户外露营就成为了首选，户外露营如今也依旧是热度不减。在一场露营中，帐篷是必不可少的，但露营帐篷的种类实在太多，价格也是参差不齐，很多新手小伙伴们完全无从下手。趁着最近时间比较多，让我这个8年户外露营老司机来给",
+          "author": "MaverickL",
+          "votes": 31,
+          "date": "2023-03-15",
+          "url": "https://zhuanlan.zhihu.com/p/613966872?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-8960581855414621647",
+          "contentType": "Article"
+        },
+        {
+          "title": "【大众露营必备】2023年双十一露营装备推荐,方便舒适+超高性价比",
+          "text": "2023年双十一正式打响，作为一个资深露营爱好者，既会进行一些户外硬核露营，也会组织一些周末户外休闲露营。这次就来结合我的个人经验，推荐一些更大众，同时也更适合新手和入门玩家的露营装备。 对于天气环境较为稳定的城市公园、户外景区、近郊等场景",
+          "author": "公路假日",
+          "votes": 30,
+          "date": "2023-11-03",
+          "url": "https://zhuanlan.zhihu.com/p/664891853?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-4739464053493876914",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "户外体验仍是主线，但整体讨论量明显收缩，“Glamping”这类说法退场。样本变少，这一变化更适合当作方向信号。"
+    },
+    {
+      "year": 2024,
+      "sampleCount": 11,
+      "themes": [
+        {
+          "label": "户外体验",
+          "share": 0.9091,
+          "summary": "2024 年，10 条讨论归入「户外体验」，占本层样本 91%，主要涉及「露营」、「户外」、「营地」。",
+          "itemIds": [
+            "zhihu:3856130143658147929",
+            "zhihu:-5335846036532587470",
+            "zhihu:-4733701907417839016",
+            "zhihu:7243903178991932153",
+            "zhihu:5112599657846147458",
+            "zhihu:-7402235794567030216",
+            "zhihu:-5568381809841147542",
+            "zhihu:-605211707599768201",
+            "zhihu:-1069964920965255543",
+            "zhihu:-8534613294053972762"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "2025年露营装备推荐,露营新手必看,如何选择合适的露营装备?选对装备让你感受露营新体验",
+              "url": "https://zhuanlan.zhihu.com/p/720350581?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 142,
+              "itemId": "zhihu:3856130143658147929",
+              "contentType": "Article"
+            },
+            {
+              "title": "2024露营攻略,真正懂露营的人都用什么装备?Snow Peak、沃特曼、雪峰、金宇、FENIX菲尼克这些牌子有哪些装备值得买?",
+              "url": "https://zhuanlan.zhihu.com/p/687163628?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 14,
+              "itemId": "zhihu:-5335846036532587470",
+              "contentType": "Article"
+            },
+            {
+              "title": "露营地,没有死于2023",
+              "url": "https://zhuanlan.zhihu.com/p/706566502?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 7,
+              "itemId": "zhihu:7243903178991932153",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2025年露营装备推荐,露营新手必看,如何选择合适的露营装备?选对装备让你感受露营新体验",
+              "text": "想要逃离城市的喧嚣，跳出正常的生活频道，叫上三五好友或者全家出动，前往旷野来一次露营，一头扎进大自然的怀抱，给无趣乏味生活增添几个感叹号，这感受…简直无法用语言来形容。 第一次露营没有经验怎么办？都需要带些什么东西？是不是有很多人想要去露营",
+              "author": "梁尔德",
+              "votes": 142,
+              "date": "2024-09-15",
+              "url": "https://zhuanlan.zhihu.com/p/720350581?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:3856130143658147929",
+              "contentType": "Article"
+            },
+            {
+              "title": "2024露营攻略,真正懂露营的人都用什么装备?Snow Peak、沃特曼、雪峰、金宇、FENIX菲尼克这些牌子有哪些装备值得买?",
+              "text": "对于一个上班族来说，露营可以说也是比较奢侈的了，不仅要花时间、找好的露营场所，还要准备一大堆露营装备。要是再没有一个好的露营攻略，那真的更加费时又费力，玩得也累，作为一个每年都要带孩子露营两三次的半个户外人，今天想把我收藏了很久的攻略分享给",
+              "author": "疏影",
+              "votes": 14,
+              "date": "2024-03-15",
+              "url": "https://zhuanlan.zhihu.com/p/687163628?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-5335846036532587470",
+              "contentType": "Article"
+            },
+            {
+              "title": "露营地,没有死于2023",
+              "text": "但他并不看好传统露营在国内的前景，「喜欢露营的得是游牧民族的后代吧？比如欧美人，基因里带的。我们中国人其实不太适合露营，咱们就是喜欢四平八稳的房子，去露营也不过是尝个鲜。」 一直爱好户外的孟哲也说，「第一次徒步露营，感觉完全是在土里打滚儿」",
+              "author": "户外探险OUTDOOR",
+              "votes": 7,
+              "date": "2024-07-02",
+              "url": "https://zhuanlan.zhihu.com/p/706566502?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:7243903178991932153",
+              "contentType": "Article"
+            },
+            {
+              "title": "2024年的露营成流行,你有何看法?",
+              "text": "没错，要学会用最舒服的方式工作和生活！春风一吹，头发都在开心！ 天气转暖，憋了一冬天的老老少少，出游踏青、是个绝佳选择，人数一多，很容易不再满足于单纯的闻闻鲜花看看嫩叶，于是露营持续升温，亲子游、朋友聚会，各式各样。 某销售平台数据显示，3",
+              "author": "青梧",
+              "votes": 7,
+              "date": "2024-04-15",
+              "url": "https://www.zhihu.com/question/653005732/answer/3466866377?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:5112599657846147458",
+              "contentType": "Answer"
+            },
+            {
+              "title": "露营2024:奢牌跌落,白牌狂欢",
+              "text": "作者|Tin 又是春深如海、鸟语花香的4月，又该到了没有一块草坪、一个营地“无辜”的露营季。 图源：营地HUI 今年，“精致露营”不吃香了，而大众化、轻量化的露营，反而迎来了自己的春天。 楼下草坪、街心公园，随处可见铺上野餐垫、搭个帐篷的平",
+              "author": "娱乐资本论",
+              "votes": 6,
+              "date": "2024-04-21",
+              "url": "https://zhuanlan.zhihu.com/p/693750623?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4733701907417839016",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2025年露营装备推荐,露营新手必看,如何选择合适的露营装备?选对装备让你感受露营新体验",
+              "url": "https://zhuanlan.zhihu.com/p/720350581?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 142,
+              "itemId": "zhihu:3856130143658147929",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2025年露营装备推荐,露营新手必看,如何选择合适的露营装备?选对装备让你感受露营新体验",
+                  "text": "想要逃离城市的喧嚣，跳出正常的生活频道，叫上三五好友或者全家出动，前往旷野来一次露营，一头扎进大自然的怀抱，给无趣乏味生活增添几个感叹号，这感受…简直无法用语言来形容。 第一次露营没有经验怎么办？都需要带些什么东西？是不是有很多人想要去露营",
+                  "author": "梁尔德",
+                  "votes": 142,
+                  "date": "2024-09-15",
+                  "url": "https://zhuanlan.zhihu.com/p/720350581?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:3856130143658147929",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2024露营攻略,真正懂露营的人都用什么装备?Snow Peak、沃特曼、雪峰、金宇、FENIX菲尼克这些牌子有哪些装备值得买?",
+              "url": "https://zhuanlan.zhihu.com/p/687163628?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 14,
+              "itemId": "zhihu:-5335846036532587470",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2024露营攻略,真正懂露营的人都用什么装备?Snow Peak、沃特曼、雪峰、金宇、FENIX菲尼克这些牌子有哪些装备值得买?",
+                  "text": "对于一个上班族来说，露营可以说也是比较奢侈的了，不仅要花时间、找好的露营场所，还要准备一大堆露营装备。要是再没有一个好的露营攻略，那真的更加费时又费力，玩得也累，作为一个每年都要带孩子露营两三次的半个户外人，今天想把我收藏了很久的攻略分享给",
+                  "author": "疏影",
+                  "votes": 14,
+                  "date": "2024-03-15",
+                  "url": "https://zhuanlan.zhihu.com/p/687163628?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-5335846036532587470",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "露营地,没有死于2023",
+              "url": "https://zhuanlan.zhihu.com/p/706566502?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 7,
+              "itemId": "zhihu:7243903178991932153",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "露营地,没有死于2023",
+                  "text": "但他并不看好传统露营在国内的前景，「喜欢露营的得是游牧民族的后代吧？比如欧美人，基因里带的。我们中国人其实不太适合露营，咱们就是喜欢四平八稳的房子，去露营也不过是尝个鲜。」 一直爱好户外的孟哲也说，「第一次徒步露营，感觉完全是在土里打滚儿」",
+                  "author": "户外探险OUTDOOR",
+                  "votes": 7,
+                  "date": "2024-07-02",
+                  "url": "https://zhuanlan.zhihu.com/p/706566502?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:7243903178991932153",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2024年的露营成流行,你有何看法?",
+              "url": "https://www.zhihu.com/question/653005732/answer/3466866377?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 7,
+              "itemId": "zhihu:5112599657846147458",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "2024年的露营成流行,你有何看法?",
+                  "text": "没错，要学会用最舒服的方式工作和生活！春风一吹，头发都在开心！ 天气转暖，憋了一冬天的老老少少，出游踏青、是个绝佳选择，人数一多，很容易不再满足于单纯的闻闻鲜花看看嫩叶，于是露营持续升温，亲子游、朋友聚会，各式各样。 某销售平台数据显示，3",
+                  "author": "青梧",
+                  "votes": 7,
+                  "date": "2024-04-15",
+                  "url": "https://www.zhihu.com/question/653005732/answer/3466866377?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:5112599657846147458",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "露营2024:奢牌跌落,白牌狂欢",
+              "url": "https://zhuanlan.zhihu.com/p/693750623?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 6,
+              "itemId": "zhihu:-4733701907417839016",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "露营2024:奢牌跌落,白牌狂欢",
+                  "text": "作者|Tin 又是春深如海、鸟语花香的4月，又该到了没有一块草坪、一个营地“无辜”的露营季。 图源：营地HUI 今年，“精致露营”不吃香了，而大众化、轻量化的露营，反而迎来了自己的春天。 楼下草坪、街心公园，随处可见铺上野餐垫、搭个帐篷的平",
+                  "author": "娱乐资本论",
+                  "votes": 6,
+                  "date": "2024-04-21",
+                  "url": "https://zhuanlan.zhihu.com/p/693750623?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4733701907417839016",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "露营、户外、营地几乎占据了全部讨论，集中度比往年更高。"
+        },
+        {
+          "label": "装备攻略",
+          "share": 0.0909,
+          "summary": "2024 年，1 条讨论归入「装备攻略」，占本层样本 9%，主要涉及「装备」、「天幕」。",
+          "itemIds": [
+            "zhihu:1581694125575812439"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "2024年最想去哪里露营?",
+              "url": "https://www.zhihu.com/question/637273468/answer/3349015915?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:1581694125575812439",
+              "contentType": "Answer"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2024年最想去哪里露营?",
+              "text": "既然作为从业者装备什么的肯定都有，月亮椅，蛋卷桌，天幕，营地车，各种焚火台，柴火炉，甚至自己手搓了一张轻木蛋卷桌。然后我的出行就是，带着蛋卷桌和椅子去湖边煮了一个苹果，连天幕都懒得搭，去溪边烧了一袋螺蛳粉，后来就只带折叠椅找个环境好的地方坐",
+              "author": "零号先生",
+              "votes": 1,
+              "date": "2024-01-04",
+              "url": "https://www.zhihu.com/question/637273468/answer/3349015915?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:1581694125575812439",
+              "contentType": "Answer"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2024年最想去哪里露营?",
+              "url": "https://www.zhihu.com/question/637273468/answer/3349015915?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:1581694125575812439",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "2024年最想去哪里露营?",
+                  "text": "既然作为从业者装备什么的肯定都有，月亮椅，蛋卷桌，天幕，营地车，各种焚火台，柴火炉，甚至自己手搓了一张轻木蛋卷桌。然后我的出行就是，带着蛋卷桌和椅子去湖边煮了一个苹果，连天幕都懒得搭，去溪边烧了一袋螺蛳粉，后来就只带折叠椅找个环境好的地方坐",
+                  "author": "零号先生",
+                  "votes": 1,
+                  "date": "2024-01-04",
+                  "url": "https://www.zhihu.com/question/637273468/answer/3349015915?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:1581694125575812439",
+                  "contentType": "Answer"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "装备话题只剩一条，提到装备和天幕，占比明显下降。"
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "Peak",
+          "why": "本年在 2 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:-5335846036532587470",
+            "zhihu:-7402235794567030216"
+          ]
+        },
+        {
+          "term": "Snow",
+          "why": "本年在 2 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:-5335846036532587470",
+            "zhihu:-7402235794567030216"
+          ]
+        }
+      ],
+      "fadedTerms": [
+        {
+          "term": "旅游",
+          "why": "上一年有 5 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:6920935688385524212",
+            "zhihu:2178385934955757425",
+            "zhihu:-1256648745833188489",
+            "zhihu:-8420151748300537620",
+            "zhihu:-3105429741955161480"
+          ]
+        },
+        {
+          "term": "行业",
+          "why": "上一年有 4 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:259691838265916335",
+            "zhihu:-1256648745833188489",
+            "zhihu:-8420151748300537620",
+            "zhihu:-3105429741955161480"
+          ]
+        }
+      ],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "new_variable",
+        "headline": "「Peak」进入讨论视野",
+        "explanation": "2024 年，10 条讨论归入「户外体验」，占本层样本 91%，主要涉及「露营」、「户外」、「营地」。新词「Peak」、「Snow」进入讨论，而「旅游」、「行业」等说法退场。相关样本较上年明显收缩，这一变化更适合作为方向信号。",
+        "tension": null,
+        "watch": "观察「Peak」是否在后续年份持续出现",
+        "evidenceIds": [
+          "zhihu:3856130143658147929",
+          "zhihu:-5335846036532587470",
+          "zhihu:-4733701907417839016",
+          "zhihu:7243903178991932153",
+          "zhihu:5112599657846147458",
+          "zhihu:-7402235794567030216",
+          "zhihu:-5568381809841147542",
+          "zhihu:-605211707599768201",
+          "zhihu:-1069964920965255543",
+          "zhihu:-8534613294053972762"
+        ],
+        "confidence": "medium"
+      },
+      "questions": [
+        {
+          "title": "2025年露营装备推荐,露营新手必看,如何选择合适的露营装备?选对装备让你感受露营新体验",
+          "url": "https://zhuanlan.zhihu.com/p/720350581?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 142,
+          "itemId": "zhihu:3856130143658147929",
+          "contentType": "Article"
+        },
+        {
+          "title": "2024露营攻略,真正懂露营的人都用什么装备?Snow Peak、沃特曼、雪峰、金宇、FENIX菲尼克这些牌子有哪些装备值得买?",
+          "url": "https://zhuanlan.zhihu.com/p/687163628?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 14,
+          "itemId": "zhihu:-5335846036532587470",
+          "contentType": "Article"
+        },
+        {
+          "title": "露营地,没有死于2023",
+          "url": "https://zhuanlan.zhihu.com/p/706566502?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 7,
+          "itemId": "zhihu:7243903178991932153",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "2025年露营装备推荐,露营新手必看,如何选择合适的露营装备?选对装备让你感受露营新体验",
+          "text": "想要逃离城市的喧嚣，跳出正常的生活频道，叫上三五好友或者全家出动，前往旷野来一次露营，一头扎进大自然的怀抱，给无趣乏味生活增添几个感叹号，这感受…简直无法用语言来形容。 第一次露营没有经验怎么办？都需要带些什么东西？是不是有很多人想要去露营",
+          "author": "梁尔德",
+          "votes": 142,
+          "date": "2024-09-15",
+          "url": "https://zhuanlan.zhihu.com/p/720350581?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:3856130143658147929",
+          "contentType": "Article"
+        },
+        {
+          "title": "2024露营攻略,真正懂露营的人都用什么装备?Snow Peak、沃特曼、雪峰、金宇、FENIX菲尼克这些牌子有哪些装备值得买?",
+          "text": "对于一个上班族来说，露营可以说也是比较奢侈的了，不仅要花时间、找好的露营场所，还要准备一大堆露营装备。要是再没有一个好的露营攻略，那真的更加费时又费力，玩得也累，作为一个每年都要带孩子露营两三次的半个户外人，今天想把我收藏了很久的攻略分享给",
+          "author": "疏影",
+          "votes": 14,
+          "date": "2024-03-15",
+          "url": "https://zhuanlan.zhihu.com/p/687163628?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-5335846036532587470",
+          "contentType": "Article"
+        },
+        {
+          "title": "露营地,没有死于2023",
+          "text": "但他并不看好传统露营在国内的前景，「喜欢露营的得是游牧民族的后代吧？比如欧美人，基因里带的。我们中国人其实不太适合露营，咱们就是喜欢四平八稳的房子，去露营也不过是尝个鲜。」 一直爱好户外的孟哲也说，「第一次徒步露营，感觉完全是在土里打滚儿」",
+          "author": "户外探险OUTDOOR",
+          "votes": 7,
+          "date": "2024-07-02",
+          "url": "https://zhuanlan.zhihu.com/p/706566502?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:7243903178991932153",
+          "contentType": "Article"
+        },
+        {
+          "title": "2024年的露营成流行,你有何看法?",
+          "text": "没错，要学会用最舒服的方式工作和生活！春风一吹，头发都在开心！ 天气转暖，憋了一冬天的老老少少，出游踏青、是个绝佳选择，人数一多，很容易不再满足于单纯的闻闻鲜花看看嫩叶，于是露营持续升温，亲子游、朋友聚会，各式各样。 某销售平台数据显示，3",
+          "author": "青梧",
+          "votes": 7,
+          "date": "2024-04-15",
+          "url": "https://www.zhihu.com/question/653005732/answer/3466866377?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:5112599657846147458",
+          "contentType": "Answer"
+        },
+        {
+          "title": "露营2024:奢牌跌落,白牌狂欢",
+          "text": "作者|Tin 又是春深如海、鸟语花香的4月，又该到了没有一块草坪、一个营地“无辜”的露营季。 图源：营地HUI 今年，“精致露营”不吃香了，而大众化、轻量化的露营，反而迎来了自己的春天。 楼下草坪、街心公园，随处可见铺上野餐垫、搭个帐篷的平",
+          "author": "娱乐资本论",
+          "votes": 6,
+          "date": "2024-04-21",
+          "url": "https://zhuanlan.zhihu.com/p/693750623?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-4733701907417839016",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "讨论进一步收缩，户外体验的占比升到九成以上。“Peak”“Snow”这类新说法进入视野，但样本有限，是否持续还需观察。"
+    },
+    {
+      "year": 2025,
+      "sampleCount": 8,
+      "themes": [
+        {
+          "label": "户外体验",
+          "share": 0.5,
+          "summary": "2025 年，4 条讨论归入「户外体验」，占本层样本 50%，主要涉及「营地」、「露营」、「户外」。",
+          "itemIds": [
+            "zhihu:-1864034137285140172",
+            "zhihu:-1086231715646192252",
+            "zhihu:6675958630748153477",
+            "zhihu:-8559547619167797702"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "2025春季户外露营装备必备清单,新手不翻车指南,看这篇就够!",
+              "url": "https://zhuanlan.zhihu.com/p/31479245993?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 4,
+              "itemId": "zhihu:-1864034137285140172",
+              "contentType": "Article"
+            },
+            {
+              "title": "2025年户外营地车推荐!户外营地车哪个牌子值得买?户外营地车销量排行榜top5!十大值得买的户外营地车推荐",
+              "url": "https://zhuanlan.zhihu.com/p/1933930306412446494?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 3,
+              "itemId": "zhihu:-8559547619167797702",
+              "contentType": "Article"
+            },
+            {
+              "title": "《2025年春季露营最全攻略:从城市逃离,与自然撞个满怀》",
+              "url": "https://zhuanlan.zhihu.com/p/26344408104?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:6675958630748153477",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2025春季户外露营装备必备清单,新手不翻车指南,看这篇就够!",
+              "text": "・营地灯：提供大范围照明，营造出温馨、浪漫的氛围，增强露营的舒适度和趣味性‌ ・头灯或手电筒：提供便利的照明工具。 ・驱蚊灯：避免在夜晚被蚊虫侵扰的麻烦。 ・充电装备：用于手机、相机、充气床垫等设备的充电，例如移动电源、太阳能充电器等。 ・",
+              "author": "薄荷蓝",
+              "votes": 4,
+              "date": "2025-03-20",
+              "url": "https://zhuanlan.zhihu.com/p/31479245993?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1864034137285140172",
+              "contentType": "Article"
+            },
+            {
+              "title": "2025年户外营地车推荐!户外营地车哪个牌子值得买?户外营地车销量排行榜top5!十大值得买的户外营地车推荐",
+              "text": "一车在手，露营不愁”——从沙滩到草坪，从搬家到遛娃，一辆能装、好拉、折叠快的户外营地车，才是现代人“精致露营”的入门标配。但市面品牌眼花缭乱，承重、轮子、收纳体积到底怎么选？ 2025年户外营地车推荐！户外营地车哪个牌子值得买？户外营地车销",
+              "author": "慕柒",
+              "votes": 3,
+              "date": "2025-07-31",
+              "url": "https://zhuanlan.zhihu.com/p/1933930306412446494?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-8559547619167797702",
+              "contentType": "Article"
+            },
+            {
+              "title": "《2025年春季露营最全攻略:从城市逃离,与自然撞个满怀》",
+              "text": "装备清单+场景化方案+私藏露营地推荐（附实测避坑） 一、为什么春天是露营的「黄金时代」？ 当第一缕春风拂过山野，城市里的樱花开始零落成泥，而真正的自然狂欢才刚刚开始。 温度魔法：10-25℃的黄金体感区间，羽绒服与短袖的奇妙共存 视觉盛宴：",
+              "author": "背包比人重",
+              "votes": 1,
+              "date": "2025-02-25",
+              "url": "https://zhuanlan.zhihu.com/p/26344408104?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:6675958630748153477",
+              "contentType": "Article"
+            },
+            {
+              "title": "这才是真新能源皮卡!和山海炮Hi4-T一起精致露营",
+              "text": "我有一个清单，2025年希望完成30件事儿。于是我来到了这里，找了一个小众的录音场地，搭建帐篷，围炉煮茶，涮锅聊天，提前过五一。为了这样的场景，我特意找来了一辆皮卡，规划了一个特别的路线。 我太开心了，提前拿到了长城山海炮Hi4-T性能版。",
+              "author": "琪琪",
+              "votes": 0,
+              "date": "2025-10-17",
+              "url": "https://zhuanlan.zhihu.com/p/1962536074363532105?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1086231715646192252",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2025春季户外露营装备必备清单,新手不翻车指南,看这篇就够!",
+              "url": "https://zhuanlan.zhihu.com/p/31479245993?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 4,
+              "itemId": "zhihu:-1864034137285140172",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2025春季户外露营装备必备清单,新手不翻车指南,看这篇就够!",
+                  "text": "・营地灯：提供大范围照明，营造出温馨、浪漫的氛围，增强露营的舒适度和趣味性‌ ・头灯或手电筒：提供便利的照明工具。 ・驱蚊灯：避免在夜晚被蚊虫侵扰的麻烦。 ・充电装备：用于手机、相机、充气床垫等设备的充电，例如移动电源、太阳能充电器等。 ・",
+                  "author": "薄荷蓝",
+                  "votes": 4,
+                  "date": "2025-03-20",
+                  "url": "https://zhuanlan.zhihu.com/p/31479245993?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1864034137285140172",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2025年户外营地车推荐!户外营地车哪个牌子值得买?户外营地车销量排行榜top5!十大值得买的户外营地车推荐",
+              "url": "https://zhuanlan.zhihu.com/p/1933930306412446494?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 3,
+              "itemId": "zhihu:-8559547619167797702",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2025年户外营地车推荐!户外营地车哪个牌子值得买?户外营地车销量排行榜top5!十大值得买的户外营地车推荐",
+                  "text": "一车在手，露营不愁”——从沙滩到草坪，从搬家到遛娃，一辆能装、好拉、折叠快的户外营地车，才是现代人“精致露营”的入门标配。但市面品牌眼花缭乱，承重、轮子、收纳体积到底怎么选？ 2025年户外营地车推荐！户外营地车哪个牌子值得买？户外营地车销",
+                  "author": "慕柒",
+                  "votes": 3,
+                  "date": "2025-07-31",
+                  "url": "https://zhuanlan.zhihu.com/p/1933930306412446494?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-8559547619167797702",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "《2025年春季露营最全攻略:从城市逃离,与自然撞个满怀》",
+              "url": "https://zhuanlan.zhihu.com/p/26344408104?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:6675958630748153477",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "《2025年春季露营最全攻略:从城市逃离,与自然撞个满怀》",
+                  "text": "装备清单+场景化方案+私藏露营地推荐（附实测避坑） 一、为什么春天是露营的「黄金时代」？ 当第一缕春风拂过山野，城市里的樱花开始零落成泥，而真正的自然狂欢才刚刚开始。 温度魔法：10-25℃的黄金体感区间，羽绒服与短袖的奇妙共存 视觉盛宴：",
+                  "author": "背包比人重",
+                  "votes": 1,
+                  "date": "2025-02-25",
+                  "url": "https://zhuanlan.zhihu.com/p/26344408104?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:6675958630748153477",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "这才是真新能源皮卡!和山海炮Hi4-T一起精致露营",
+              "url": "https://zhuanlan.zhihu.com/p/1962536074363532105?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-1086231715646192252",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "这才是真新能源皮卡!和山海炮Hi4-T一起精致露营",
+                  "text": "我有一个清单，2025年希望完成30件事儿。于是我来到了这里，找了一个小众的录音场地，搭建帐篷，围炉煮茶，涮锅聊天，提前过五一。为了这样的场景，我特意找来了一辆皮卡，规划了一个特别的路线。 我太开心了，提前拿到了长城山海炮Hi4-T性能版。",
+                  "author": "琪琪",
+                  "votes": 0,
+                  "date": "2025-10-17",
+                  "url": "https://zhuanlan.zhihu.com/p/1962536074363532105?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1086231715646192252",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "营地、露营、户外仍是主要话题，但占比降到一半。"
+        },
+        {
+          "label": "装备攻略",
+          "share": 0.5,
+          "summary": "2025 年，4 条讨论归入「装备攻略」，占本层样本 50%，主要涉及「帐篷」、「天幕」、「装备」。",
+          "itemIds": [
+            "zhihu:-2650363920241899568",
+            "zhihu:8349886095552349296",
+            "zhihu:3106404839129561493",
+            "zhihu:3516139272376063993"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "2025年露营帐篷推荐!十款露营帐篷良心推荐不交智商税,露营帐篷可闭眼入!",
+              "url": "https://zhuanlan.zhihu.com/p/1930590104650487367?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 7,
+              "itemId": "zhihu:8349886095552349296",
+              "contentType": "Article"
+            },
+            {
+              "title": "2026户外帐篷推荐「帐篷怎么选」户外/露营帐篷推荐(9月更新)",
+              "url": "https://zhuanlan.zhihu.com/p/1955622776745460242?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:3106404839129561493",
+              "contentType": "Article"
+            },
+            {
+              "title": "有适合一家四口去公园玩的帐篷推荐吗?",
+              "url": "https://www.zhihu.com/question/583929085/answer/1891156816156674039?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:3516139272376063993",
+              "contentType": "Answer"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2025年露营帐篷推荐!十款露营帐篷良心推荐不交智商税,露营帐篷可闭眼入!",
+              "text": "2. 挪客Village 6.0屋脊帐篷（多人露营旗舰款） 核心优势：手抛速开+一体式支架，6㎡内部空间可睡4-6人；钛黑胶涂层防晒隔热，外帐150D牛津布+全接缝压胶，暴雨级防水。 细节设计：四面通风窗+防蚊纱网，内部储物袋+挂点，天幕可",
+              "author": "喵酱",
+              "votes": 7,
+              "date": "2025-07-21",
+              "url": "https://zhuanlan.zhihu.com/p/1930590104650487367?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:8349886095552349296",
+              "contentType": "Article"
+            },
+            {
+              "title": "2026户外帐篷推荐「帐篷怎么选」户外/露营帐篷推荐(9月更新)",
+              "text": "好的帐篷通常具有这些优点： 1.质量轻，体积小，携带方便 2.防水，防雨，防潮，吸湿性小 3.具有良好的张力，坚固耐用 普通的露营爱好者，低海拔露营，野外郊游，公园休闲，自驾游，选择300～600左右就足够了。 如果是专业露营爱好者，登山，",
+              "author": "泉城小珊姐",
+              "votes": 2,
+              "date": "2025-09-28",
+              "url": "https://zhuanlan.zhihu.com/p/1955622776745460242?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:3106404839129561493",
+              "contentType": "Article"
+            },
+            {
+              "title": "有适合一家四口去公园玩的帐篷推荐吗?",
+              "text": "・特点：顶部采用190T防水涂层涂银，防晒指数UPF50+，自动搭建设计方便快捷。网纱面积大，通风防蚊，适合3-4人使用，适合公园野餐或短途露营。 ・适用场景：休闲露营、亲子活动。 牧高笛的帐篷，品质和口碑都不错，现在流行帐篷和天幕二合一，",
+              "author": "栗子慢养记",
+              "votes": 1,
+              "date": "2025-04-03",
+              "url": "https://www.zhihu.com/question/583929085/answer/1891156816156674039?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:3516139272376063993",
+              "contentType": "Answer"
+            },
+            {
+              "title": "2024年帐篷横评:Westfield / 挪客 / 牧高笛神仙打架,这款帐篷让同行集体破防!",
+              "text": "作为一名把帐篷当第二个家的露营老炮，这些年我背着各式各样的帐篷，穿梭在山川湖海之间，走遍 20 + 营地，亲身体验了 6 套装备的优缺点。2024 年的帐篷市场，正在经历一场前所未有的技术革命，各大品牌纷纷亮出 “杀手锏”，试图在竞争激烈的",
+              "author": "户外装备实验室",
+              "votes": 0,
+              "date": "2025-04-22",
+              "url": "https://zhuanlan.zhihu.com/p/1897945953446658318?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-2650363920241899568",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2025年露营帐篷推荐!十款露营帐篷良心推荐不交智商税,露营帐篷可闭眼入!",
+              "url": "https://zhuanlan.zhihu.com/p/1930590104650487367?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 7,
+              "itemId": "zhihu:8349886095552349296",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2025年露营帐篷推荐!十款露营帐篷良心推荐不交智商税,露营帐篷可闭眼入!",
+                  "text": "2. 挪客Village 6.0屋脊帐篷（多人露营旗舰款） 核心优势：手抛速开+一体式支架，6㎡内部空间可睡4-6人；钛黑胶涂层防晒隔热，外帐150D牛津布+全接缝压胶，暴雨级防水。 细节设计：四面通风窗+防蚊纱网，内部储物袋+挂点，天幕可",
+                  "author": "喵酱",
+                  "votes": 7,
+                  "date": "2025-07-21",
+                  "url": "https://zhuanlan.zhihu.com/p/1930590104650487367?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:8349886095552349296",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2026户外帐篷推荐「帐篷怎么选」户外/露营帐篷推荐(9月更新)",
+              "url": "https://zhuanlan.zhihu.com/p/1955622776745460242?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:3106404839129561493",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2026户外帐篷推荐「帐篷怎么选」户外/露营帐篷推荐(9月更新)",
+                  "text": "好的帐篷通常具有这些优点： 1.质量轻，体积小，携带方便 2.防水，防雨，防潮，吸湿性小 3.具有良好的张力，坚固耐用 普通的露营爱好者，低海拔露营，野外郊游，公园休闲，自驾游，选择300～600左右就足够了。 如果是专业露营爱好者，登山，",
+                  "author": "泉城小珊姐",
+                  "votes": 2,
+                  "date": "2025-09-28",
+                  "url": "https://zhuanlan.zhihu.com/p/1955622776745460242?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:3106404839129561493",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "有适合一家四口去公园玩的帐篷推荐吗?",
+              "url": "https://www.zhihu.com/question/583929085/answer/1891156816156674039?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:3516139272376063993",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "有适合一家四口去公园玩的帐篷推荐吗?",
+                  "text": "・特点：顶部采用190T防水涂层涂银，防晒指数UPF50+，自动搭建设计方便快捷。网纱面积大，通风防蚊，适合3-4人使用，适合公园野餐或短途露营。 ・适用场景：休闲露营、亲子活动。 牧高笛的帐篷，品质和口碑都不错，现在流行帐篷和天幕二合一，",
+                  "author": "栗子慢养记",
+                  "votes": 1,
+                  "date": "2025-04-03",
+                  "url": "https://www.zhihu.com/question/583929085/answer/1891156816156674039?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:3516139272376063993",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "2024年帐篷横评:Westfield / 挪客 / 牧高笛神仙打架,这款帐篷让同行集体破防!",
+              "url": "https://zhuanlan.zhihu.com/p/1897945953446658318?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-2650363920241899568",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2024年帐篷横评:Westfield / 挪客 / 牧高笛神仙打架,这款帐篷让同行集体破防!",
+                  "text": "作为一名把帐篷当第二个家的露营老炮，这些年我背着各式各样的帐篷，穿梭在山川湖海之间，走遍 20 + 营地，亲身体验了 6 套装备的优缺点。2024 年的帐篷市场，正在经历一场前所未有的技术革命，各大品牌纷纷亮出 “杀手锏”，试图在竞争激烈的",
+                  "author": "户外装备实验室",
+                  "votes": 0,
+                  "date": "2025-04-22",
+                  "url": "https://zhuanlan.zhihu.com/p/1897945953446658318?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-2650363920241899568",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "装备话题回升到与户外体验持平，帐篷、天幕、装备被提及。"
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "价格",
+          "why": "本年在 3 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:8349886095552349296",
+            "zhihu:3106404839129561493",
+            "zhihu:3516139272376063993"
+          ]
+        }
+      ],
+      "fadedTerms": [
+        {
+          "term": "Peak",
+          "why": "上一年有 2 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:-5335846036532587470",
+            "zhihu:-7402235794567030216"
+          ]
+        },
+        {
+          "term": "Snow",
+          "why": "上一年有 2 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:-5335846036532587470",
+            "zhihu:-7402235794567030216"
+          ]
+        }
+      ],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "new_variable",
+        "headline": "「价格」进入讨论视野",
+        "explanation": "2025 年，4 条讨论归入「户外体验」，占本层样本 50%，主要涉及「营地」、「露营」、「户外」。新词「价格」进入讨论，而「Peak」、「Snow」等说法退场。相关样本较上年明显收缩，这一变化更适合作为方向信号。",
+        "tension": null,
+        "watch": "观察「价格」是否在后续年份持续出现",
+        "evidenceIds": [
+          "zhihu:-1864034137285140172",
+          "zhihu:-1086231715646192252",
+          "zhihu:6675958630748153477",
+          "zhihu:-8559547619167797702",
+          "zhihu:8349886095552349296",
+          "zhihu:3106404839129561493",
+          "zhihu:3516139272376063993"
+        ],
+        "confidence": "medium"
+      },
+      "questions": [
+        {
+          "title": "2025年露营帐篷推荐!十款露营帐篷良心推荐不交智商税,露营帐篷可闭眼入!",
+          "url": "https://zhuanlan.zhihu.com/p/1930590104650487367?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 7,
+          "itemId": "zhihu:8349886095552349296",
+          "contentType": "Article"
+        },
+        {
+          "title": "2025春季户外露营装备必备清单,新手不翻车指南,看这篇就够!",
+          "url": "https://zhuanlan.zhihu.com/p/31479245993?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 4,
+          "itemId": "zhihu:-1864034137285140172",
+          "contentType": "Article"
+        },
+        {
+          "title": "2025年户外营地车推荐!户外营地车哪个牌子值得买?户外营地车销量排行榜top5!十大值得买的户外营地车推荐",
+          "url": "https://zhuanlan.zhihu.com/p/1933930306412446494?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 3,
+          "itemId": "zhihu:-8559547619167797702",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "2025年露营帐篷推荐!十款露营帐篷良心推荐不交智商税,露营帐篷可闭眼入!",
+          "text": "2. 挪客Village 6.0屋脊帐篷（多人露营旗舰款） 核心优势：手抛速开+一体式支架，6㎡内部空间可睡4-6人；钛黑胶涂层防晒隔热，外帐150D牛津布+全接缝压胶，暴雨级防水。 细节设计：四面通风窗+防蚊纱网，内部储物袋+挂点，天幕可",
+          "author": "喵酱",
+          "votes": 7,
+          "date": "2025-07-21",
+          "url": "https://zhuanlan.zhihu.com/p/1930590104650487367?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:8349886095552349296",
+          "contentType": "Article"
+        },
+        {
+          "title": "2025春季户外露营装备必备清单,新手不翻车指南,看这篇就够!",
+          "text": "・营地灯：提供大范围照明，营造出温馨、浪漫的氛围，增强露营的舒适度和趣味性‌ ・头灯或手电筒：提供便利的照明工具。 ・驱蚊灯：避免在夜晚被蚊虫侵扰的麻烦。 ・充电装备：用于手机、相机、充气床垫等设备的充电，例如移动电源、太阳能充电器等。 ・",
+          "author": "薄荷蓝",
+          "votes": 4,
+          "date": "2025-03-20",
+          "url": "https://zhuanlan.zhihu.com/p/31479245993?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-1864034137285140172",
+          "contentType": "Article"
+        },
+        {
+          "title": "2025年户外营地车推荐!户外营地车哪个牌子值得买?户外营地车销量排行榜top5!十大值得买的户外营地车推荐",
+          "text": "一车在手，露营不愁”——从沙滩到草坪，从搬家到遛娃，一辆能装、好拉、折叠快的户外营地车，才是现代人“精致露营”的入门标配。但市面品牌眼花缭乱，承重、轮子、收纳体积到底怎么选？ 2025年户外营地车推荐！户外营地车哪个牌子值得买？户外营地车销",
+          "author": "慕柒",
+          "votes": 3,
+          "date": "2025-07-31",
+          "url": "https://zhuanlan.zhihu.com/p/1933930306412446494?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-8559547619167797702",
+          "contentType": "Article"
+        },
+        {
+          "title": "2026户外帐篷推荐「帐篷怎么选」户外/露营帐篷推荐(9月更新)",
+          "text": "好的帐篷通常具有这些优点： 1.质量轻，体积小，携带方便 2.防水，防雨，防潮，吸湿性小 3.具有良好的张力，坚固耐用 普通的露营爱好者，低海拔露营，野外郊游，公园休闲，自驾游，选择300～600左右就足够了。 如果是专业露营爱好者，登山，",
+          "author": "泉城小珊姐",
+          "votes": 2,
+          "date": "2025-09-28",
+          "url": "https://zhuanlan.zhihu.com/p/1955622776745460242?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:3106404839129561493",
+          "contentType": "Article"
+        },
+        {
+          "title": "《2025年春季露营最全攻略:从城市逃离,与自然撞个满怀》",
+          "text": "装备清单+场景化方案+私藏露营地推荐（附实测避坑） 一、为什么春天是露营的「黄金时代」？ 当第一缕春风拂过山野，城市里的樱花开始零落成泥，而真正的自然狂欢才刚刚开始。 温度魔法：10-25℃的黄金体感区间，羽绒服与短袖的奇妙共存 视觉盛宴：",
+          "author": "背包比人重",
+          "votes": 1,
+          "date": "2025-02-25",
+          "url": "https://zhuanlan.zhihu.com/p/26344408104?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:6675958630748153477",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "讨论量继续偏少，户外体验和装备攻略各占一半。“价格”成为新出现的说法，但样本有限，只能先记下。"
+    },
+    {
+      "year": 2026,
+      "sampleCount": 12,
+      "themes": [
+        {
+          "label": "户外体验",
+          "share": 0.8333,
+          "summary": "2026 年，10 条讨论归入「户外体验」，占本层样本 83%，主要涉及「露营」、「户外」、「营地」。",
+          "itemIds": [
+            "zhihu:8202654252546849969",
+            "zhihu:-3424899682354273512",
+            "zhihu:7479998430497492999",
+            "zhihu:5565608658844260558",
+            "zhihu:3021398191678436084",
+            "zhihu:234086982462070631",
+            "zhihu:8738211728768289537",
+            "zhihu:3955564378181213963",
+            "zhihu:8714352340169841802",
+            "zhihu:-5366231081058168856"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "2026年家庭户外露营帐篷推荐(200-1000元),8款高性价比京造|骆驼|牧高笛|迪卡侬|太力帐篷",
+              "url": "https://zhuanlan.zhihu.com/p/2013927598552544369?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 8,
+              "itemId": "zhihu:-5366231081058168856",
+              "contentType": "Article"
+            },
+            {
+              "title": "北京及周边有啥你觉得好的露营地?",
+              "url": "https://www.zhihu.com/question/1921960094804979882/answer/2100987104029308830?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 5,
+              "itemId": "zhihu:8202654252546849969",
+              "contentType": "Answer"
+            },
+            {
+              "title": "中国式露营热退潮:从精致露营到回归理性的户外生活",
+              "url": "https://zhuanlan.zhihu.com/p/2055755048681054226?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:-3424899682354273512",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2026年家庭户外露营帐篷推荐(200-1000元),8款高性价比京造|骆驼|牧高笛|迪卡侬|太力帐篷",
+              "text": "3月份天气暖和起来了，周末带着一家人到户外露营朋友是越来越多了。让我发现一个很有意思的现象，很多人第一次买露营帐篷，要么是看颜值，结果到了营地，支半天支不起来，；要么就是图便宜，随便买个公园帐，风一吹就散架，一场小雨能让你在里面洗个澡。甚至",
+              "author": "周三金",
+              "votes": 8,
+              "date": "2026-03-09",
+              "url": "https://zhuanlan.zhihu.com/p/2013927598552544369?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-5366231081058168856",
+              "contentType": "Article"
+            },
+            {
+              "title": "北京及周边有啥你觉得好的露营地?",
+              "text": "我有一个全国露营地数据库，他大概长这样 其中收录了北京414条营地数据，在全国范围来说都不算少 关于露营我是认真的，可能算是本乎露营话题领域最热的博主之一了，这些回答都获得了大家的认可 一句话总览，可能带有个人主观色彩在里面，供参考 场景 ",
+              "author": "疯狂的Tim",
+              "votes": 5,
+              "date": "2026-11-03",
+              "url": "https://www.zhihu.com/question/1921960094804979882/answer/2100987104029308830?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:8202654252546849969",
+              "contentType": "Answer"
+            },
+            {
+              "title": "中国式露营热退潮:从精致露营到回归理性的户外生活",
+              "text": "中国式露营热退潮：从精致露营到回归理性的户外生活 天幕和蛋卷桌卖不动了，但户外文化留下来了 2026年，曾经火遍全网的「精致露营」正在退潮。2022-2023年疫情期间爆发的露营热潮已经冷却——天幕、蛋卷桌、卡式炉的销量大幅下滑，露营地空置",
+              "author": "Wing",
+              "votes": 1,
+              "date": "2026-07-01",
+              "url": "https://zhuanlan.zhihu.com/p/2055755048681054226?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-3424899682354273512",
+              "contentType": "Article"
+            },
+            {
+              "title": "2026广州国际户外露营展定档10月底:户外消费全面升级,露营产业迎来全新增长周期",
+              "text": "2026广州国际户外露营展定档10月底：户外消费全面升级，露营产业迎来全新增长周期 近几年，国内户外文旅消费完成了从“小众爱好”到“全民生活方式”的彻底转变。传统露营、轻量化户外、精致山野出行、亲子自然体验、户外极限运动持续走红，消费者需求",
+              "author": "耀瀚展览策划",
+              "votes": 1,
+              "date": "2026-07-20",
+              "url": "https://zhuanlan.zhihu.com/p/2062499406218270460?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:7479998430497492999",
+              "contentType": "Article"
+            },
+            {
+              "title": "露营这十年:塌掉的是「只租一块地」,留下来的开始卖一张床",
+              "text": "2026 年 9 月 ，万石旗下第二家露营公园开放预订，在安吉赋石水库边，叫日回山。社交媒体有人说它「自己打败自己的天花板」，也有人 直接叫它「江浙沪营地天花板」。 相对万石坞，日回山更新手友好。有可泊车的独立营位，也有按人计费的不固定营位",
+              "author": "宿集营造社",
+              "votes": 1,
+              "date": "2026-11-19",
+              "url": "https://zhuanlan.zhihu.com/p/2106772408061387265?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:3021398191678436084",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2026年家庭户外露营帐篷推荐(200-1000元),8款高性价比京造|骆驼|牧高笛|迪卡侬|太力帐篷",
+              "url": "https://zhuanlan.zhihu.com/p/2013927598552544369?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 8,
+              "itemId": "zhihu:-5366231081058168856",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2026年家庭户外露营帐篷推荐(200-1000元),8款高性价比京造|骆驼|牧高笛|迪卡侬|太力帐篷",
+                  "text": "3月份天气暖和起来了，周末带着一家人到户外露营朋友是越来越多了。让我发现一个很有意思的现象，很多人第一次买露营帐篷，要么是看颜值，结果到了营地，支半天支不起来，；要么就是图便宜，随便买个公园帐，风一吹就散架，一场小雨能让你在里面洗个澡。甚至",
+                  "author": "周三金",
+                  "votes": 8,
+                  "date": "2026-03-09",
+                  "url": "https://zhuanlan.zhihu.com/p/2013927598552544369?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-5366231081058168856",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "北京及周边有啥你觉得好的露营地?",
+              "url": "https://www.zhihu.com/question/1921960094804979882/answer/2100987104029308830?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 5,
+              "itemId": "zhihu:8202654252546849969",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "北京及周边有啥你觉得好的露营地?",
+                  "text": "我有一个全国露营地数据库，他大概长这样 其中收录了北京414条营地数据，在全国范围来说都不算少 关于露营我是认真的，可能算是本乎露营话题领域最热的博主之一了，这些回答都获得了大家的认可 一句话总览，可能带有个人主观色彩在里面，供参考 场景 ",
+                  "author": "疯狂的Tim",
+                  "votes": 5,
+                  "date": "2026-11-03",
+                  "url": "https://www.zhihu.com/question/1921960094804979882/answer/2100987104029308830?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:8202654252546849969",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "中国式露营热退潮:从精致露营到回归理性的户外生活",
+              "url": "https://zhuanlan.zhihu.com/p/2055755048681054226?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:-3424899682354273512",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "中国式露营热退潮:从精致露营到回归理性的户外生活",
+                  "text": "中国式露营热退潮：从精致露营到回归理性的户外生活 天幕和蛋卷桌卖不动了，但户外文化留下来了 2026年，曾经火遍全网的「精致露营」正在退潮。2022-2023年疫情期间爆发的露营热潮已经冷却——天幕、蛋卷桌、卡式炉的销量大幅下滑，露营地空置",
+                  "author": "Wing",
+                  "votes": 1,
+                  "date": "2026-07-01",
+                  "url": "https://zhuanlan.zhihu.com/p/2055755048681054226?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-3424899682354273512",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2026广州国际户外露营展定档10月底:户外消费全面升级,露营产业迎来全新增长周期",
+              "url": "https://zhuanlan.zhihu.com/p/2062499406218270460?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:7479998430497492999",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2026广州国际户外露营展定档10月底:户外消费全面升级,露营产业迎来全新增长周期",
+                  "text": "2026广州国际户外露营展定档10月底：户外消费全面升级，露营产业迎来全新增长周期 近几年，国内户外文旅消费完成了从“小众爱好”到“全民生活方式”的彻底转变。传统露营、轻量化户外、精致山野出行、亲子自然体验、户外极限运动持续走红，消费者需求",
+                  "author": "耀瀚展览策划",
+                  "votes": 1,
+                  "date": "2026-07-20",
+                  "url": "https://zhuanlan.zhihu.com/p/2062499406218270460?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:7479998430497492999",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "露营这十年:塌掉的是「只租一块地」,留下来的开始卖一张床",
+              "url": "https://zhuanlan.zhihu.com/p/2106772408061387265?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:3021398191678436084",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "露营这十年:塌掉的是「只租一块地」,留下来的开始卖一张床",
+                  "text": "2026 年 9 月 ，万石旗下第二家露营公园开放预订，在安吉赋石水库边，叫日回山。社交媒体有人说它「自己打败自己的天花板」，也有人 直接叫它「江浙沪营地天花板」。 相对万石坞，日回山更新手友好。有可泊车的独立营位，也有按人计费的不固定营位",
+                  "author": "宿集营造社",
+                  "votes": 1,
+                  "date": "2026-11-19",
+                  "url": "https://zhuanlan.zhihu.com/p/2106772408061387265?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:3021398191678436084",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "露营、户外、营地是这一年的高频词，讨论重心回到体验本身。"
+        },
+        {
+          "label": "装备攻略",
+          "share": 0.1667,
+          "summary": "2026 年，2 条讨论归入「装备攻略」，占本层样本 17%，主要涉及「装备」、「帐篷」、「天幕」。",
+          "itemIds": [
+            "zhihu:-1417768534966956972",
+            "zhihu:7764083227759965101"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "2026露营新玩法:没装备也能说走就走",
+              "url": "https://zhuanlan.zhihu.com/p/2090015095824855562?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-1417768534966956972",
+              "contentType": "Article"
+            },
+            {
+              "title": "露营人最爱的“白月光”,被高尔夫大佬盘活",
+              "url": "https://zhuanlan.zhihu.com/p/2049871295161046919?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:7764083227759965101",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2026露营新玩法:没装备也能说走就走",
+              "text": "2026年露营圈最火的玩法，不是买齐顶级装备，而是“轻装出行”——只带手机和好心情，照样把露营玩出高质感。这两年露营装备价格水涨船高，一套入门级帐篷、天幕、炊具配齐动辄五千起步，更别提那些买回家用了一次就放在角落里吃灰的“搬家式”装备。露营",
+              "author": "zhiwWp7O2fH",
+              "votes": 0,
+              "date": "2026-10-04",
+              "url": "https://zhuanlan.zhihu.com/p/2090015095824855562?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1417768534966956972",
+              "contentType": "Article"
+            },
+            {
+              "title": "露营人最爱的“白月光”,被高尔夫大佬盘活",
+              "text": "露营深度爱好者们更发明了一个词“雪峰上瘾症”：不仅是户外装备，他们把Snow Peak大到帐篷桌椅，小到刀叉配件收集起来，成为了居家生活的一部分。 最近，一则重磅战略合作落地广州：中国高端高尔夫服饰品牌比音勒芬，正式拿下Snow Peak中",
+              "author": "金错刀",
+              "votes": 0,
+              "date": "2026-06-15",
+              "url": "https://zhuanlan.zhihu.com/p/2049871295161046919?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:7764083227759965101",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2026露营新玩法:没装备也能说走就走",
+              "url": "https://zhuanlan.zhihu.com/p/2090015095824855562?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-1417768534966956972",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2026露营新玩法:没装备也能说走就走",
+                  "text": "2026年露营圈最火的玩法，不是买齐顶级装备，而是“轻装出行”——只带手机和好心情，照样把露营玩出高质感。这两年露营装备价格水涨船高，一套入门级帐篷、天幕、炊具配齐动辄五千起步，更别提那些买回家用了一次就放在角落里吃灰的“搬家式”装备。露营",
+                  "author": "zhiwWp7O2fH",
+                  "votes": 0,
+                  "date": "2026-10-04",
+                  "url": "https://zhuanlan.zhihu.com/p/2090015095824855562?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1417768534966956972",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "露营人最爱的“白月光”,被高尔夫大佬盘活",
+              "url": "https://zhuanlan.zhihu.com/p/2049871295161046919?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:7764083227759965101",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "露营人最爱的“白月光”,被高尔夫大佬盘活",
+                  "text": "露营深度爱好者们更发明了一个词“雪峰上瘾症”：不仅是户外装备，他们把Snow Peak大到帐篷桌椅，小到刀叉配件收集起来，成为了居家生活的一部分。 最近，一则重磅战略合作落地广州：中国高端高尔夫服饰品牌比音勒芬，正式拿下Snow Peak中",
+                  "author": "金错刀",
+                  "votes": 0,
+                  "date": "2026-06-15",
+                  "url": "https://zhuanlan.zhihu.com/p/2049871295161046919?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:7764083227759965101",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "装备话题占不到两成，装备、帐篷、天幕仍有提及。"
+        }
+      ],
+      "newTerms": [],
+      "fadedTerms": [
+        {
+          "term": "野餐",
+          "why": "上一年有 2 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:-8559547619167797702",
+            "zhihu:3516139272376063993"
+          ]
+        }
+      ],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "continuation",
+        "headline": "「户外体验」仍是讨论主线",
+        "explanation": "2026 年，10 条讨论归入「户外体验」，占本层样本 83%，主要涉及「露营」、「户外」、「营地」。「野餐」等说法退场。",
+        "tension": null,
+        "watch": null,
+        "evidenceIds": [
+          "zhihu:8202654252546849969",
+          "zhihu:-3424899682354273512",
+          "zhihu:7479998430497492999",
+          "zhihu:5565608658844260558",
+          "zhihu:3021398191678436084",
+          "zhihu:234086982462070631",
+          "zhihu:8738211728768289537",
+          "zhihu:3955564378181213963",
+          "zhihu:8714352340169841802",
+          "zhihu:-5366231081058168856"
+        ],
+        "confidence": "medium"
+      },
+      "questions": [
+        {
+          "title": "2026年家庭户外露营帐篷推荐(200-1000元),8款高性价比京造|骆驼|牧高笛|迪卡侬|太力帐篷",
+          "url": "https://zhuanlan.zhihu.com/p/2013927598552544369?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 8,
+          "itemId": "zhihu:-5366231081058168856",
+          "contentType": "Article"
+        },
+        {
+          "title": "北京及周边有啥你觉得好的露营地?",
+          "url": "https://www.zhihu.com/question/1921960094804979882/answer/2100987104029308830?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 5,
+          "itemId": "zhihu:8202654252546849969",
+          "contentType": "Answer"
+        },
+        {
+          "title": "中国式露营热退潮:从精致露营到回归理性的户外生活",
+          "url": "https://zhuanlan.zhihu.com/p/2055755048681054226?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "itemId": "zhihu:-3424899682354273512",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "2026年家庭户外露营帐篷推荐(200-1000元),8款高性价比京造|骆驼|牧高笛|迪卡侬|太力帐篷",
+          "text": "3月份天气暖和起来了，周末带着一家人到户外露营朋友是越来越多了。让我发现一个很有意思的现象，很多人第一次买露营帐篷，要么是看颜值，结果到了营地，支半天支不起来，；要么就是图便宜，随便买个公园帐，风一吹就散架，一场小雨能让你在里面洗个澡。甚至",
+          "author": "周三金",
+          "votes": 8,
+          "date": "2026-03-09",
+          "url": "https://zhuanlan.zhihu.com/p/2013927598552544369?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-5366231081058168856",
+          "contentType": "Article"
+        },
+        {
+          "title": "北京及周边有啥你觉得好的露营地?",
+          "text": "我有一个全国露营地数据库，他大概长这样 其中收录了北京414条营地数据，在全国范围来说都不算少 关于露营我是认真的，可能算是本乎露营话题领域最热的博主之一了，这些回答都获得了大家的认可 一句话总览，可能带有个人主观色彩在里面，供参考 场景 ",
+          "author": "疯狂的Tim",
+          "votes": 5,
+          "date": "2026-11-03",
+          "url": "https://www.zhihu.com/question/1921960094804979882/answer/2100987104029308830?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:8202654252546849969",
+          "contentType": "Answer"
+        },
+        {
+          "title": "中国式露营热退潮:从精致露营到回归理性的户外生活",
+          "text": "中国式露营热退潮：从精致露营到回归理性的户外生活 天幕和蛋卷桌卖不动了，但户外文化留下来了 2026年，曾经火遍全网的「精致露营」正在退潮。2022-2023年疫情期间爆发的露营热潮已经冷却——天幕、蛋卷桌、卡式炉的销量大幅下滑，露营地空置",
+          "author": "Wing",
+          "votes": 1,
+          "date": "2026-07-01",
+          "url": "https://zhuanlan.zhihu.com/p/2055755048681054226?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-3424899682354273512",
+          "contentType": "Article"
+        },
+        {
+          "title": "2026广州国际户外露营展定档10月底:户外消费全面升级,露营产业迎来全新增长周期",
+          "text": "2026广州国际户外露营展定档10月底：户外消费全面升级，露营产业迎来全新增长周期 近几年，国内户外文旅消费完成了从“小众爱好”到“全民生活方式”的彻底转变。传统露营、轻量化户外、精致山野出行、亲子自然体验、户外极限运动持续走红，消费者需求",
+          "author": "耀瀚展览策划",
+          "votes": 1,
+          "date": "2026-07-20",
+          "url": "https://zhuanlan.zhihu.com/p/2062499406218270460?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:7479998430497492999",
+          "contentType": "Article"
+        },
+        {
+          "title": "露营这十年:塌掉的是「只租一块地」,留下来的开始卖一张床",
+          "text": "2026 年 9 月 ，万石旗下第二家露营公园开放预订，在安吉赋石水库边，叫日回山。社交媒体有人说它「自己打败自己的天花板」，也有人 直接叫它「江浙沪营地天花板」。 相对万石坞，日回山更新手友好。有可泊车的独立营位，也有按人计费的不固定营位",
+          "author": "宿集营造社",
+          "votes": 1,
+          "date": "2026-11-19",
+          "url": "https://zhuanlan.zhihu.com/p/2106772408061387265?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:3021398191678436084",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "户外体验重新成为讨论主线，占比超过八成，“野餐”这类说法退场。样本量中等，判断保持谨慎。"
+    }
+  ],
+  "method": {
+    "queries": 21,
+    "recalled": 207,
+    "selected": 118,
+    "note": "由后端从 data/raw 下的真实采集条目动态汇总。主题为关键词分类，新词与转折判断仅在数据满足规则时生成。"
+  },
+  "isMock": false,
+  "provenance": {
+    "source": "data/raw",
+    "analysis": "keyword",
+    "generatedAt": "2026-12-05T15:23:54.205804+00:00"
+  }
+}

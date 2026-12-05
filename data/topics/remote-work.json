@@ -1,758 +1,3001 @@
 {
   "slug": "remote-work",
   "topic": "远程办公",
-  "range": [2019, 2026],
-  "summary": "远程办公从少数人的自由想象，变成全民应急、公司制度，最终被 AI 改写成团队规模问题。",
+  "range": [
+    2019,
+    2026
+  ],
+  "summary": "2019–2026 年共汇总 151 条可回溯讨论，按标题与摘录中的关键词分为 3 类；每段主题说明都对应本层原始条目。",
   "themePalette": {
-    "尝鲜与自由": "#2F6F6B",
-    "被迫远程": "#8A6D3B",
-    "工具与协作": "#5B6C8F",
-    "混合与回归": "#9C4A4A",
-    "团队与AI": "#6E7F4E"
+    "企业与制度": "#2F6F6B",
+    "工作方式": "#8A6D3B",
+    "协作工具": "#5B6C8F"
   },
   "layers": [
     {
       "year": 2019,
-      "sampleCount": 8,
+      "sampleCount": 1,
       "themes": [
         {
-          "label": "尝鲜与自由",
-          "share": 0.5,
-          "summary": "数字游民与自由职业者视角，远程被视为一种生活方式选择。",
-          "itemIds": ["mock:rw-2019-c1", "mock:rw-2019-q2"]
-        },
-        {
-          "label": "工具与协作",
-          "share": 0.3,
-          "summary": "远程协作工具被当作新鲜事物，讨论停留在能不能用。",
-          "itemIds": ["mock:rw-2019-q3", "mock:rw-2019-c3"]
-        },
-        {
-          "label": "混合与回归",
-          "share": 0.2,
-          "summary": "少数公司试行弹性安排，争议集中在信任与考勤。",
-          "itemIds": ["mock:rw-2019-c2", "mock:rw-2019-q1"]
+          "label": "企业与制度",
+          "share": 1.0,
+          "summary": "2019 年，1 条讨论归入「企业与制度」，占本层样本 100%，主要涉及「公司」、「员工」、「制度」。",
+          "itemIds": [
+            "zhihu:-1785639706457285279"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "如何看待PWC普华永道2019年2月起全面实行全员在家办公制度?",
+              "url": "https://www.zhihu.com/question/309177981/answer/576351338?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 571,
+              "itemId": "zhihu:-1785639706457285279",
+              "contentType": "Answer"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "如何看待PWC普华永道2019年2月起全面实行全员在家办公制度?",
+              "text": "我们小公司在一夜之间就跟国际级大事务所接轨了 不得不说，国际级大事务所就是牛逼，这么大的公司，它居然敢这么操作 我们小公司实行这种操作大概半年左右，整体运转良好 带来的收益不可限量，一个最典型的支出被节省下来就是办公成本 以前需要一堆人来上",
+              "author": "圆胖肿",
+              "votes": 571,
+              "date": "2019-01-18",
+              "url": "https://www.zhihu.com/question/309177981/answer/576351338?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1785639706457285279",
+              "contentType": "Answer"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "如何看待PWC普华永道2019年2月起全面实行全员在家办公制度?",
+              "url": "https://www.zhihu.com/question/309177981/answer/576351338?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 571,
+              "itemId": "zhihu:-1785639706457285279",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "如何看待PWC普华永道2019年2月起全面实行全员在家办公制度?",
+                  "text": "我们小公司在一夜之间就跟国际级大事务所接轨了 不得不说，国际级大事务所就是牛逼，这么大的公司，它居然敢这么操作 我们小公司实行这种操作大概半年左右，整体运转良好 带来的收益不可限量，一个最典型的支出被节省下来就是办公成本 以前需要一堆人来上",
+                  "author": "圆胖肿",
+                  "votes": 571,
+                  "date": "2019-01-18",
+                  "url": "https://www.zhihu.com/question/309177981/answer/576351338?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1785639706457285279",
+                  "contentType": "Answer"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "样本只有一条，讨论集中在公司、员工和制度上，只能当作一个起点。"
         }
       ],
-      "newTerms": [
-        {
-          "term": "数字游民",
-          "why": "本语料集中首次出现，指向自由职业者的远程生活。",
-          "itemIds": ["mock:rw-2019-c1", "mock:rw-2019-q2"]
-        },
-        {
-          "term": "远程协作",
-          "why": "作为独立名词出现，此前多混用线上沟通的说法。",
-          "itemIds": ["mock:rw-2019-q3", "mock:rw-2019-c1"]
-        }
-      ],
-      "fadedTerms": [
-        {
-          "term": "SOHO一族",
-          "why": "上一代称呼，本语料本年未再出现。",
-          "itemIds": []
-        }
-      ],
+      "newTerms": [],
+      "fadedTerms": [],
       "turningPoint": null,
-      "questions": [
-        {
-          "title": "现在的远程工作条件真的成熟了吗？",
-          "url": "https://example.com/zhihu/mock/remote-work/2019/q1",
-          "votes": 46,
-          "itemId": "mock:rw-2019-q1"
-        },
-        {
-          "title": "数字游民的生活方式可持续吗？",
-          "url": "https://example.com/zhihu/mock/remote-work/2019/q2",
-          "votes": 38,
-          "itemId": "mock:rw-2019-q2"
-        },
-        {
-          "title": "远程协作工具有没有必要全用一遍？",
-          "url": "https://example.com/zhihu/mock/remote-work/2019/q3",
-          "votes": 22,
-          "itemId": "mock:rw-2019-q3"
-        }
-      ],
-      "quotes": [
-        {
-          "text": "[示例] 数字游民的生活不只是自由，还要自己安排收入和节奏，远程协作能力是前提。",
-          "author": "示例作者",
-          "votes": 52,
-          "date": "2019-03-14",
-          "url": "https://example.com/zhihu/mock/remote-work/2019/c1",
-          "itemId": "mock:rw-2019-c1"
-        },
-        {
-          "text": "[示例] 远程办公省下的通勤时间，常常被模糊的工作边界吃掉。",
-          "author": "示例作者",
-          "votes": 41,
-          "date": "2019-06-02",
-          "url": "https://example.com/zhihu/mock/remote-work/2019/c2",
-          "itemId": "mock:rw-2019-c2"
-        },
-        {
-          "text": "[示例] 对多数团队来说，远程还是很远的事，先用好协作文档再说。",
-          "author": "示例作者",
-          "votes": 33,
-          "date": "2019-11-20",
-          "url": "https://example.com/zhihu/mock/remote-work/2019/c3",
-          "itemId": "mock:rw-2019-c3"
-        }
-      ]
-    },
-    {
-      "year": 2020,
-      "sampleCount": 21,
-      "themes": [
-        {
-          "label": "被迫远程",
-          "share": 0.55,
-          "summary": "疫情之下仓促全员远程，讨论集中在如何维持运转。",
-          "itemIds": ["mock:rw-2020-q1", "mock:rw-2020-c1"]
-        },
-        {
-          "label": "工具与协作",
-          "share": 0.25,
-          "summary": "视频会议与文档协作成为刚需，工具使用集中爆发。",
-          "itemIds": ["mock:rw-2020-q2", "mock:rw-2020-c2"]
-        },
-        {
-          "label": "混合与回归",
-          "share": 0.2,
-          "summary": "何时能回办公室、远程能否长期持续成为争论点。",
-          "itemIds": ["mock:rw-2020-q3", "mock:rw-2020-c3"]
-        }
-      ],
-      "newTerms": [
-        {
-          "term": "居家办公",
-          "why": "疫情语汇，本年在语料中首次大量出现。",
-          "itemIds": ["mock:rw-2020-q1", "mock:rw-2020-c1"]
-        },
-        {
-          "term": "云办公",
-          "why": "厂商与用户共同造出的新说法。",
-          "itemIds": ["mock:rw-2020-q2", "mock:rw-2020-c2"]
-        }
-      ],
-      "fadedTerms": [
-        {
-          "term": "数字游民",
-          "why": "浪漫叙事让位于应急讨论，本年语料几乎缺席。",
-          "itemIds": []
-        }
-      ],
-      "turningPoint": null,
-      "questions": [
-        {
-          "title": "居家办公期间如何保持效率？",
-          "url": "https://example.com/zhihu/mock/remote-work/2020/q1",
-          "votes": 87,
-          "itemId": "mock:rw-2020-q1"
-        },
-        {
-          "title": "云办公会成为常态吗？",
-          "url": "https://example.com/zhihu/mock/remote-work/2020/q2",
-          "votes": 64,
-          "itemId": "mock:rw-2020-q2"
-        },
-        {
-          "title": "全员远程之后，团队信任会出问题吗？",
-          "url": "https://example.com/zhihu/mock/remote-work/2020/q3",
-          "votes": 57,
-          "itemId": "mock:rw-2020-q3"
-        }
-      ],
-      "quotes": [
-        {
-          "text": "[示例] 居家办公最大的敌人不是工具，是随时被打断的家庭空间。",
-          "author": "示例作者",
-          "votes": 91,
-          "date": "2020-02-10",
-          "url": "https://example.com/zhihu/mock/remote-work/2020/c1",
-          "itemId": "mock:rw-2020-c1"
-        },
-        {
-          "text": "[示例] 云办公把会议室搬进了浏览器，但议程和边界没人重新设计。",
-          "author": "示例作者",
-          "votes": 76,
-          "date": "2020-04-22",
-          "url": "https://example.com/zhihu/mock/remote-work/2020/c2",
-          "itemId": "mock:rw-2020-c2"
-        },
-        {
-          "text": "[示例] 等疫情过去，我们可能再也回不到全员坐班的日常了。",
-          "author": "示例作者",
-          "votes": 68,
-          "date": "2020-09-03",
-          "url": "https://example.com/zhihu/mock/remote-work/2020/c3",
-          "itemId": "mock:rw-2020-c3"
-        }
-      ]
-    },
-    {
-      "year": 2021,
-      "sampleCount": 17,
-      "themes": [
-        {
-          "label": "被迫远程",
-          "share": 0.4,
-          "summary": "远程从应急转为日常，疲倦感开始显现。",
-          "itemIds": ["mock:rw-2021-q3", "mock:rw-2021-c3"]
-        },
-        {
-          "label": "工具与协作",
-          "share": 0.35,
-          "summary": "异步协作与文档文化进入讨论中心。",
-          "itemIds": ["mock:rw-2021-q2", "mock:rw-2021-c2"]
-        },
-        {
-          "label": "混合与回归",
-          "share": 0.25,
-          "summary": "企业开始试点混合办公，回归与远程并存。",
-          "itemIds": ["mock:rw-2021-q1", "mock:rw-2021-c1"]
-        }
-      ],
-      "newTerms": [
-        {
-          "term": "混合办公",
-          "why": "首次成规模出现，指远程与坐班按周切换。",
-          "itemIds": ["mock:rw-2021-q1", "mock:rw-2021-c1"]
-        },
-        {
-          "term": "异步协作",
-          "why": "进入讨论中心，强调把开会时间还给文档。",
-          "itemIds": ["mock:rw-2021-q2", "mock:rw-2021-c2"]
-        }
-      ],
-      "fadedTerms": [
-        {
-          "term": "云办公",
-          "why": "说法让位于居家办公与远程办公，本年不再单用。",
-          "itemIds": []
-        }
-      ],
-      "turningPoint": null,
-      "questions": [
-        {
-          "title": "混合办公会不会两头不讨好？",
-          "url": "https://example.com/zhihu/mock/remote-work/2021/q1",
-          "votes": 73,
-          "itemId": "mock:rw-2021-q1"
-        },
-        {
-          "title": "异步协作适合所有团队吗？",
-          "url": "https://example.com/zhihu/mock/remote-work/2021/q2",
-          "votes": 61,
-          "itemId": "mock:rw-2021-q2"
-        },
-        {
-          "title": "远程一年后，大家还愿意回办公室吗？",
-          "url": "https://example.com/zhihu/mock/remote-work/2021/q3",
-          "votes": 80,
-          "itemId": "mock:rw-2021-q3"
-        }
-      ],
-      "quotes": [
-        {
-          "text": "[示例] 混合办公听起来是折中，实际是在考验每一家公司的管理能力。",
-          "author": "示例作者",
-          "votes": 95,
-          "date": "2021-05-18",
-          "url": "https://example.com/zhihu/mock/remote-work/2021/c1",
-          "itemId": "mock:rw-2021-c1"
-        },
-        {
-          "text": "[示例] 异步协作不是不回消息，而是把开会的时间还给写文档。",
-          "author": "示例作者",
-          "votes": 88,
-          "date": "2021-08-09",
-          "url": "https://example.com/zhihu/mock/remote-work/2021/c2",
-          "itemId": "mock:rw-2021-c2"
-        },
-        {
-          "text": "[示例] 远程一年后，我对办公室的记忆只剩下会议室的白板。",
-          "author": "示例作者",
-          "votes": 72,
-          "date": "2021-12-01",
-          "url": "https://example.com/zhihu/mock/remote-work/2021/c3",
-          "itemId": "mock:rw-2021-c3"
-        }
-      ]
-    },
-    {
-      "year": 2022,
-      "sampleCount": 12,
-      "themes": [
-        {
-          "label": "工具与协作",
-          "share": 0.45,
-          "summary": "讨论从能不能远程，转向工具如何沉淀为流程。",
-          "itemIds": ["mock:rw-2022-c1", "mock:rw-2022-c3"]
-        },
-        {
-          "label": "被迫远程",
-          "share": 0.3,
-          "summary": "长期远程带来的会议疲劳与边界问题集中出现。",
-          "itemIds": ["mock:rw-2022-q2", "mock:rw-2022-c2"]
-        },
-        {
-          "label": "混合与回归",
-          "share": 0.25,
-          "summary": "回归办公室的声音第一次成规模出现。",
-          "itemIds": ["mock:rw-2022-q3"]
-        }
-      ],
-      "newTerms": [
-        {
-          "term": "远程优先",
-          "why": "新提法：先假设每个人不在同一间屋子里。",
-          "itemIds": ["mock:rw-2022-q1", "mock:rw-2022-c1"]
-        },
-        {
-          "term": "会议疲劳",
-          "why": "描述长期视频会议的倦怠感，本年语料首次出现。",
-          "itemIds": ["mock:rw-2022-q2", "mock:rw-2022-c2"]
-        }
-      ],
-      "fadedTerms": [
-        {
-          "term": "线上办公",
-          "why": "被居家办公与远程办公统一，本年语料不再单用。",
-          "itemIds": []
-        }
-      ],
-      "turningPoint": null,
-      "questions": [
-        {
-          "title": "远程优先的公司，面试流程该怎么设计？",
-          "url": "https://example.com/zhihu/mock/remote-work/2022/q1",
-          "votes": 58,
-          "itemId": "mock:rw-2022-q1"
-        },
-        {
-          "title": "会议疲劳是远程办公造成的吗？",
-          "url": "https://example.com/zhihu/mock/remote-work/2022/q2",
-          "votes": 66,
-          "itemId": "mock:rw-2022-q2"
-        },
-        {
-          "title": "为什么越来越多公司开始要求回归办公室？",
-          "url": "https://example.com/zhihu/mock/remote-work/2022/q3",
-          "votes": 79,
-          "itemId": "mock:rw-2022-q3"
-        }
-      ],
-      "quotes": [
-        {
-          "text": "[示例] 远程优先不是把办公室关掉，而是先假设每个人不在同一间屋子里。",
-          "author": "示例作者",
-          "votes": 84,
-          "date": "2022-03-02",
-          "url": "https://example.com/zhihu/mock/remote-work/2022/c1",
-          "itemId": "mock:rw-2022-c1"
-        },
-        {
-          "text": "[示例] 会议疲劳的根源不是视频软件，是没人敢取消的例会。",
-          "author": "示例作者",
-          "votes": 91,
-          "date": "2022-06-15",
-          "url": "https://example.com/zhihu/mock/remote-work/2022/c2",
-          "itemId": "mock:rw-2022-c2"
-        },
-        {
-          "text": "[示例] 公司要求回办公室，往往发生在工具化完成之后，而不是之前。",
-          "author": "示例作者",
-          "votes": 63,
-          "date": "2022-10-27",
-          "url": "https://example.com/zhihu/mock/remote-work/2022/c3",
-          "itemId": "mock:rw-2022-c3"
-        }
-      ]
-    },
-    {
-      "year": 2023,
-      "sampleCount": 15,
-      "themes": [
-        {
-          "label": "混合与回归",
-          "share": 0.45,
-          "summary": "混合制落地为具体制度，回办公室令同时出现。",
-          "itemIds": ["mock:rw-2023-q1", "mock:rw-2023-c1", "mock:rw-2023-c2"]
-        },
-        {
-          "label": "被迫远程",
-          "share": 0.3,
-          "summary": "远程倦怠与职场安全感成为新焦虑。",
-          "itemIds": ["mock:rw-2023-q3"]
-        },
-        {
-          "label": "工具与协作",
-          "share": 0.25,
-          "summary": "讨论从工具选择转向默契：工具齐了，协作感反而变薄。",
-          "itemIds": ["mock:rw-2023-c3"]
-        }
-      ],
-      "newTerms": [
-        {
-          "term": "混合制",
-          "why": "由混合办公收缩出的制度名词，本年讨论具体天数。",
-          "itemIds": ["mock:rw-2023-q1", "mock:rw-2023-c1"]
-        },
-        {
-          "term": "回办公室令",
-          "why": "公司层面的强制命令，本年语料首次出现。",
-          "itemIds": ["mock:rw-2023-q2", "mock:rw-2023-c2"]
-        }
-      ],
-      "fadedTerms": [
-        {
-          "term": "远程优先",
-          "why": "口号退潮，讨论转向具体制度设计。",
-          "itemIds": []
-        }
-      ],
-      "turningPoint": null,
-      "questions": [
-        {
-          "title": "混合制每周几天最合理？",
-          "url": "https://example.com/zhihu/mock/remote-work/2023/q1",
-          "votes": 62,
-          "itemId": "mock:rw-2023-q1"
-        },
-        {
-          "title": "回办公室令出台后，员工还能协商吗？",
-          "url": "https://example.com/zhihu/mock/remote-work/2023/q2",
-          "votes": 74,
-          "itemId": "mock:rw-2023-q2"
-        },
-        {
-          "title": "远程倦怠期该怎么度过？",
-          "url": "https://example.com/zhihu/mock/remote-work/2023/q3",
-          "votes": 49,
-          "itemId": "mock:rw-2023-q3"
-        }
-      ],
-      "quotes": [
-        {
-          "text": "[示例] 混合制的关键不是天数，而是团队能否约好同一批核心时段。",
-          "author": "示例作者",
-          "votes": 81,
-          "date": "2023-02-20",
-          "url": "https://example.com/zhihu/mock/remote-work/2023/c1",
-          "itemId": "mock:rw-2023-c1"
-        },
-        {
-          "text": "[示例] 回办公室令最先改变的，是招聘时写在明面上的工作方式。",
-          "author": "示例作者",
-          "votes": 77,
-          "date": "2023-07-11",
-          "url": "https://example.com/zhihu/mock/remote-work/2023/c2",
-          "itemId": "mock:rw-2023-c2"
-        },
-        {
-          "text": "[示例] 远程三年之后，工具用得越来越顺，团队之间的默契却越来越薄。",
-          "author": "示例作者",
-          "votes": 69,
-          "date": "2023-11-05",
-          "url": "https://example.com/zhihu/mock/remote-work/2023/c3",
-          "itemId": "mock:rw-2023-c3"
-        }
-      ]
-    },
-    {
-      "year": 2024,
-      "sampleCount": 19,
-      "themes": [
-        {
-          "label": "混合与回归",
-          "share": 0.4,
-          "summary": "混合与回归的矛盾公开化，制度摩擦成为主叙事。",
-          "itemIds": ["mock:rw-2024-q1", "mock:rw-2024-c1"]
-        },
-        {
-          "label": "团队与AI",
-          "share": 0.35,
-          "summary": "AI 进入工作流，工具议题让位于人机分工。",
-          "itemIds": ["mock:rw-2024-q2", "mock:rw-2024-c2"]
-        },
-        {
-          "label": "工具与协作",
-          "share": 0.25,
-          "summary": "工具讨论降温，注意力被效率与监督的立场之争吸走。",
-          "itemIds": ["mock:rw-2024-c3"]
-        }
-      ],
-      "newTerms": [
-        {
-          "term": "回归办公室",
-          "why": "从回办公室令单用为名词，指制度性迁移。",
-          "itemIds": ["mock:rw-2024-q1", "mock:rw-2024-c1"]
-        },
-        {
-          "term": "AI 助手",
-          "why": "首次与本话题强绑定，进入协作流程讨论。",
-          "itemIds": ["mock:rw-2024-q2", "mock:rw-2024-c2"]
-        }
-      ],
-      "fadedTerms": [
-        {
-          "term": "异步协作",
-          "why": "讨论被立场之争与 AI 吸走，本年语料接近缺席。",
-          "itemIds": []
-        }
-      ],
-      "turningPoint": {
-        "title": "共识断裂：效率承诺与回归办公室",
-        "description": "同一批人开始用效率同时论证相反的制度：远程让少数人高效，回归让多数人安心。",
-        "prevYear": 2023,
-        "itemIds": ["mock:rw-2024-q1", "mock:rw-2024-c1", "mock:rw-2024-c3"]
+      "insight": {
+        "changeType": "insufficient",
+        "headline": "2019 年样本有限，暂难判断长期趋势",
+        "explanation": "2019 年，1 条讨论归入「企业与制度」，占本层样本 100%，主要涉及「公司」、「员工」、「制度」。全年仅有 1 条有效样本，这一判断的稳定性有限。",
+        "tension": null,
+        "watch": null,
+        "evidenceIds": [
+          "zhihu:-1785639706457285279"
+        ],
+        "confidence": "low"
       },
       "questions": [
         {
-          "title": "回归办公室是效率回归还是权力回归？",
-          "url": "https://example.com/zhihu/mock/remote-work/2024/q1",
-          "votes": 96,
-          "itemId": "mock:rw-2024-q1"
-        },
-        {
-          "title": "AI 助手会先替掉远程协作的哪些环节？",
-          "url": "https://example.com/zhihu/mock/remote-work/2024/q2",
-          "votes": 71,
-          "itemId": "mock:rw-2024-q2"
-        },
-        {
-          "title": "为什么 2024 年效率这个词被两边同时使用？",
-          "url": "https://example.com/zhihu/mock/remote-work/2024/q3",
-          "votes": 58,
-          "itemId": "mock:rw-2024-q3"
+          "title": "如何看待PWC普华永道2019年2月起全面实行全员在家办公制度?",
+          "url": "https://www.zhihu.com/question/309177981/answer/576351338?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 571,
+          "itemId": "zhihu:-1785639706457285279",
+          "contentType": "Answer"
         }
       ],
       "quotes": [
         {
-          "text": "[示例] 回归办公室被包装成效率决策，但它先改变的其实是权力结构。",
-          "author": "示例作者",
-          "votes": 108,
-          "date": "2024-03-12",
-          "url": "https://example.com/zhihu/mock/remote-work/2024/c1",
-          "itemId": "mock:rw-2024-c1"
-        },
-        {
-          "text": "[示例] AI 助手接管会议纪要之后，远程协作的摩擦力突然变小了。",
-          "author": "示例作者",
-          "votes": 93,
-          "date": "2024-06-25",
-          "url": "https://example.com/zhihu/mock/remote-work/2024/c2",
-          "itemId": "mock:rw-2024-c2"
-        },
-        {
-          "text": "[示例] 争论双方都在谈效率，只是一边指向工具，一边指向监督。",
-          "author": "示例作者",
-          "votes": 88,
-          "date": "2024-09-18",
-          "url": "https://example.com/zhihu/mock/remote-work/2024/c3",
-          "itemId": "mock:rw-2024-c3"
+          "title": "如何看待PWC普华永道2019年2月起全面实行全员在家办公制度?",
+          "text": "我们小公司在一夜之间就跟国际级大事务所接轨了 不得不说，国际级大事务所就是牛逼，这么大的公司，它居然敢这么操作 我们小公司实行这种操作大概半年左右，整体运转良好 带来的收益不可限量，一个最典型的支出被节省下来就是办公成本 以前需要一堆人来上",
+          "author": "圆胖肿",
+          "votes": 571,
+          "date": "2019-01-18",
+          "url": "https://www.zhihu.com/question/309177981/answer/576351338?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-1785639706457285279",
+          "contentType": "Answer"
         }
       ],
-      "contrast": {
-        "prevYear": 2023,
-        "note": "一年之内，讨论从制度细节转向立场之争：效率成了双方共用的词。",
-        "prevQuoteId": "mock:rw-2023-c2",
-        "currQuoteId": "mock:rw-2024-c1"
-      }
+      "voiceSummary": "2019 年只有一条讨论，还看不出远程办公的长期走向。这条讨论落在企业与制度上，谈的是公司、员工和制度。"
+    },
+    {
+      "year": 2020,
+      "sampleCount": 33,
+      "themes": [
+        {
+          "label": "工作方式",
+          "share": 0.9091,
+          "summary": "2020 年，30 条讨论归入「工作方式」，占本层样本 91%，主要涉及「办公」、「远程」、「在家」。",
+          "itemIds": [
+            "zhihu:3324906491017661178",
+            "zhihu:-2366789072927509466",
+            "zhihu:-4193423937515043031",
+            "zhihu:7154578543539184268",
+            "zhihu:1490054442477268082",
+            "zhihu:7678374956948363074",
+            "zhihu:-1834279166168856531",
+            "zhihu:-5142709947885182541",
+            "zhihu:-4784438194698056788",
+            "zhihu:-5582843689444543058",
+            "zhihu:-5098576538241947360",
+            "zhihu:7924359155787251470",
+            "zhihu:-732473431426122218",
+            "zhihu:-3597508089979420400",
+            "zhihu:8390221001407800204",
+            "zhihu:-4104758515891944894",
+            "zhihu:-932453486810067908",
+            "zhihu:3912333989090239454",
+            "zhihu:-6583518625792459225",
+            "zhihu:383004799105347754",
+            "zhihu:-687618865187183007",
+            "zhihu:-1094088713866966183",
+            "zhihu:1110310711518384202",
+            "zhihu:-7573072432834876169",
+            "zhihu:-215754770900672997",
+            "zhihu:4154651571090791964",
+            "zhihu:4876226335214477625",
+            "zhihu:-6554217731904042238",
+            "zhihu:7107014311085758653",
+            "zhihu:-5657265105593885829"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "在家工作的好处和坏处?",
+              "url": "https://www.zhihu.com/question/386520790/answer/1145311322?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 47,
+              "itemId": "zhihu:3324906491017661178",
+              "contentType": "Answer"
+            },
+            {
+              "title": "作为一个程序员,我的居家办公工作台是这样的",
+              "url": "https://zhuanlan.zhihu.com/p/114284882?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 42,
+              "itemId": "zhihu:-2366789072927509466",
+              "contentType": "Article"
+            },
+            {
+              "title": "在家办公怎样让时间减半,效率翻番?| 五色时间管理法",
+              "url": "https://zhuanlan.zhihu.com/p/104817400?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 37,
+              "itemId": "zhihu:-4193423937515043031",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "在家工作的好处和坏处?",
+              "text": "很多毕业生在进入职场之前，或多或少都幻想过以后上班的样子，更多的是希望能够有一份可以在家办公的工作：穿着睡衣，喝着自己泡的咖啡或者茶，优哉游哉的在自己的家里办公。听起来是多么的惬意、灵活和自由，被很多职场人认为是一种理想状态。 梦想还是要有",
+              "author": "职属于你",
+              "votes": 47,
+              "date": "2020-04-11",
+              "url": "https://www.zhihu.com/question/386520790/answer/1145311322?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:3324906491017661178",
+              "contentType": "Answer"
+            },
+            {
+              "title": "作为一个程序员,我的居家办公工作台是这样的",
+              "text": "2020 年以一场不平凡的开局改变了每个人的工作和生活方式。作为一名程序员的我也重新熟悉了“被动”在家办公。于是我的 2020 年目标中又多了一项：实现在家健康高效办公。 今年是我程序员生涯的第 11 个年头，作为一名程序员“老人”也开始规",
+              "author": "justjavac",
+              "votes": 42,
+              "date": "2020-03-19",
+              "url": "https://zhuanlan.zhihu.com/p/114284882?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-2366789072927509466",
+              "contentType": "Article"
+            },
+            {
+              "title": "在家办公怎样让时间减半,效率翻番?| 五色时间管理法",
+              "text": "为了防控疫情，避免交叉感染，不少朋友都接到让在家远程办公的通知（我会告诉你，我其实27号就已经在家办公了吗？^_^），纷纷问我如何才能保证效率。 对于常年在格子间工作的人来说，突然换了一种工作场景，开始可能觉得还挺新鲜的，而且想着通勤的时间",
+              "author": "晓一",
+              "votes": 37,
+              "date": "2020-02-03",
+              "url": "https://zhuanlan.zhihu.com/p/104817400?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4193423937515043031",
+              "contentType": "Article"
+            },
+            {
+              "title": "在家办公”引发的思考: 疫情下如何建立高效的远程办公管理模式",
+              "text": "・宝洁，员工每周自选一天在家办公； ・字节跳动，人才在哪里就在哪里设立办公室； ・跨国企业，员工处在不同时区，工作时间不同； ・企业中，销售人员、现场服务人员不需要进入办公室； ・管理者大部分时间在外出差，但也在处理工作； ・…… 这些都是",
+              "author": "姚琼老师",
+              "votes": 29,
+              "date": "2020-02-04",
+              "url": "https://zhuanlan.zhihu.com/p/105076532?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:7154578543539184268",
+              "contentType": "Article"
+            },
+            {
+              "title": "对话猿辅导:阿里云远程办公零信任落地创新安全",
+              "text": "简介： 大型实战场景验证，灵活应对复杂环境。 2020，一场突如其来的新冠疫情，引发了史上最大规模的远程办公。疫情让安全问题暴露得更加突出，与疫情的对抗也是阿里云安全的战场。 9月18日，2020云栖大会技术重磅发布专场，阿里巴巴副总裁、阿",
+              "author": "阿里云云栖号",
+              "votes": 11,
+              "date": "2020-09-22",
+              "url": "https://zhuanlan.zhihu.com/p/257922409?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-215754770900672997",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "在家工作的好处和坏处?",
+              "url": "https://www.zhihu.com/question/386520790/answer/1145311322?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 47,
+              "itemId": "zhihu:3324906491017661178",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "在家工作的好处和坏处?",
+                  "text": "很多毕业生在进入职场之前，或多或少都幻想过以后上班的样子，更多的是希望能够有一份可以在家办公的工作：穿着睡衣，喝着自己泡的咖啡或者茶，优哉游哉的在自己的家里办公。听起来是多么的惬意、灵活和自由，被很多职场人认为是一种理想状态。 梦想还是要有",
+                  "author": "职属于你",
+                  "votes": 47,
+                  "date": "2020-04-11",
+                  "url": "https://www.zhihu.com/question/386520790/answer/1145311322?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:3324906491017661178",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "作为一个程序员,我的居家办公工作台是这样的",
+              "url": "https://zhuanlan.zhihu.com/p/114284882?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 42,
+              "itemId": "zhihu:-2366789072927509466",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "作为一个程序员,我的居家办公工作台是这样的",
+                  "text": "2020 年以一场不平凡的开局改变了每个人的工作和生活方式。作为一名程序员的我也重新熟悉了“被动”在家办公。于是我的 2020 年目标中又多了一项：实现在家健康高效办公。 今年是我程序员生涯的第 11 个年头，作为一名程序员“老人”也开始规",
+                  "author": "justjavac",
+                  "votes": 42,
+                  "date": "2020-03-19",
+                  "url": "https://zhuanlan.zhihu.com/p/114284882?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-2366789072927509466",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "在家办公怎样让时间减半,效率翻番?| 五色时间管理法",
+              "url": "https://zhuanlan.zhihu.com/p/104817400?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 37,
+              "itemId": "zhihu:-4193423937515043031",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "在家办公怎样让时间减半,效率翻番?| 五色时间管理法",
+                  "text": "为了防控疫情，避免交叉感染，不少朋友都接到让在家远程办公的通知（我会告诉你，我其实27号就已经在家办公了吗？^_^），纷纷问我如何才能保证效率。 对于常年在格子间工作的人来说，突然换了一种工作场景，开始可能觉得还挺新鲜的，而且想着通勤的时间",
+                  "author": "晓一",
+                  "votes": 37,
+                  "date": "2020-02-03",
+                  "url": "https://zhuanlan.zhihu.com/p/104817400?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4193423937515043031",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "在家办公”引发的思考: 疫情下如何建立高效的远程办公管理模式",
+              "url": "https://zhuanlan.zhihu.com/p/105076532?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 29,
+              "itemId": "zhihu:7154578543539184268",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "在家办公”引发的思考: 疫情下如何建立高效的远程办公管理模式",
+                  "text": "・宝洁，员工每周自选一天在家办公； ・字节跳动，人才在哪里就在哪里设立办公室； ・跨国企业，员工处在不同时区，工作时间不同； ・企业中，销售人员、现场服务人员不需要进入办公室； ・管理者大部分时间在外出差，但也在处理工作； ・…… 这些都是",
+                  "author": "姚琼老师",
+                  "votes": 29,
+                  "date": "2020-02-04",
+                  "url": "https://zhuanlan.zhihu.com/p/105076532?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:7154578543539184268",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "对话猿辅导:阿里云远程办公零信任落地创新安全",
+              "url": "https://zhuanlan.zhihu.com/p/257922409?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 11,
+              "itemId": "zhihu:-215754770900672997",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "对话猿辅导:阿里云远程办公零信任落地创新安全",
+                  "text": "简介： 大型实战场景验证，灵活应对复杂环境。 2020，一场突如其来的新冠疫情，引发了史上最大规模的远程办公。疫情让安全问题暴露得更加突出，与疫情的对抗也是阿里云安全的战场。 9月18日，2020云栖大会技术重磅发布专场，阿里巴巴副总裁、阿",
+                  "author": "阿里云云栖号",
+                  "votes": 11,
+                  "date": "2020-09-22",
+                  "url": "https://zhuanlan.zhihu.com/p/257922409?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-215754770900672997",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "讨论主要围绕办公、远程和在家展开，是这一年最集中的话题。"
+        },
+        {
+          "label": "企业与制度",
+          "share": 0.0909,
+          "summary": "2020 年，3 条讨论归入「企业与制度」，占本层样本 9%，主要涉及「公司」、「企业」、「员工」。",
+          "itemIds": [
+            "zhihu:-1672070783454981051",
+            "zhihu:-7712409704147273465",
+            "zhihu:-1948609761166710032"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "2020 年开工后,在家办公的你桌面是什么样的?",
+              "url": "https://www.zhihu.com/question/369448587/answer/999976253?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 115,
+              "itemId": "zhihu:-1672070783454981051",
+              "contentType": "Answer"
+            },
+            {
+              "title": "战役已打响,请将“远程办公”视为企业持久战略规划",
+              "url": "https://zhuanlan.zhihu.com/p/104756679?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 18,
+              "itemId": "zhihu:-7712409704147273465",
+              "contentType": "Article"
+            },
+            {
+              "title": "远程办公时期结束?谷歌已「建议」海外员工返回岗位",
+              "url": "https://zhuanlan.zhihu.com/p/260720940?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 10,
+              "itemId": "zhihu:-1948609761166710032",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2020 年开工后,在家办公的你桌面是什么样的?",
+              "text": "今天早上，真故发布了一篇故事，讲述了疫情之下，小微企业艰难的生存状况，饭店关门、商场停业、旅行社退团、剧场演出取消……面对长期的隔离，所有人都在操心如何复工。 作为一家公司的老板，我对这种扑面而来的危机感受更深也更痛。 一则不知道疫情会如何",
+              "author": "雷磊",
+              "votes": 115,
+              "date": "2020-02-05",
+              "url": "https://www.zhihu.com/question/369448587/answer/999976253?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1672070783454981051",
+              "contentType": "Answer"
+            },
+            {
+              "title": "战役已打响,请将“远程办公”视为企业持久战略规划",
+              "text": "从营销推广管理、客户管理、渠道管理、客户服务、项目管理、研发管理、产品需求管理以及日常的办公管理，我们都建立了相应的流程，同时依托自动化工作流，每一个人随时随地可以看到自己的“待办事项”，根据实效处理任务。 举个例子，销售订单管理流程如下图",
+              "author": "Bryan·轻流",
+              "votes": 18,
+              "date": "2020-02-02",
+              "url": "https://zhuanlan.zhihu.com/p/104756679?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-7712409704147273465",
+              "contentType": "Article"
+            },
+            {
+              "title": "远程办公时期结束?谷歌已「建议」海外员工返回岗位",
+              "text": "机器之心报道，作者：泽南。 9 月 29 日晚，美国的第一轮总统大选辩论结束。在活动中，特朗普和拜登作为候选人激烈讨论了新冠疫情期间学校、公共场所重新开放的话题。与此同时，美国的很多大公司也正在计划正式返工。 已有相关人士透露，Alphab",
+              "author": "机器之心",
+              "votes": 10,
+              "date": "2020-09-30",
+              "url": "https://zhuanlan.zhihu.com/p/260720940?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1948609761166710032",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2020 年开工后,在家办公的你桌面是什么样的?",
+              "url": "https://www.zhihu.com/question/369448587/answer/999976253?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 115,
+              "itemId": "zhihu:-1672070783454981051",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "2020 年开工后,在家办公的你桌面是什么样的?",
+                  "text": "今天早上，真故发布了一篇故事，讲述了疫情之下，小微企业艰难的生存状况，饭店关门、商场停业、旅行社退团、剧场演出取消……面对长期的隔离，所有人都在操心如何复工。 作为一家公司的老板，我对这种扑面而来的危机感受更深也更痛。 一则不知道疫情会如何",
+                  "author": "雷磊",
+                  "votes": 115,
+                  "date": "2020-02-05",
+                  "url": "https://www.zhihu.com/question/369448587/answer/999976253?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1672070783454981051",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "战役已打响,请将“远程办公”视为企业持久战略规划",
+              "url": "https://zhuanlan.zhihu.com/p/104756679?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 18,
+              "itemId": "zhihu:-7712409704147273465",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "战役已打响,请将“远程办公”视为企业持久战略规划",
+                  "text": "从营销推广管理、客户管理、渠道管理、客户服务、项目管理、研发管理、产品需求管理以及日常的办公管理，我们都建立了相应的流程，同时依托自动化工作流，每一个人随时随地可以看到自己的“待办事项”，根据实效处理任务。 举个例子，销售订单管理流程如下图",
+                  "author": "Bryan·轻流",
+                  "votes": 18,
+                  "date": "2020-02-02",
+                  "url": "https://zhuanlan.zhihu.com/p/104756679?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-7712409704147273465",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "远程办公时期结束?谷歌已「建议」海外员工返回岗位",
+              "url": "https://zhuanlan.zhihu.com/p/260720940?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 10,
+              "itemId": "zhihu:-1948609761166710032",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "远程办公时期结束?谷歌已「建议」海外员工返回岗位",
+                  "text": "机器之心报道，作者：泽南。 9 月 29 日晚，美国的第一轮总统大选辩论结束。在活动中，特朗普和拜登作为候选人激烈讨论了新冠疫情期间学校、公共场所重新开放的话题。与此同时，美国的很多大公司也正在计划正式返工。 已有相关人士透露，Alphab",
+                  "author": "机器之心",
+                  "votes": 10,
+                  "date": "2020-09-30",
+                  "url": "https://zhuanlan.zhihu.com/p/260720940?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1948609761166710032",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "少数讨论回到公司和员工层面，占比不大。"
+        }
+      ],
+      "newTerms": [],
+      "fadedTerms": [],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "insufficient",
+        "headline": "2020 年样本有限，暂难判断长期趋势",
+        "explanation": "2020 年，30 条讨论归入「工作方式」，占本层样本 91%，主要涉及「办公」、「远程」、「在家」。上一年仅有 1 条有效样本，同比变化只适合作为方向提示。",
+        "tension": null,
+        "watch": null,
+        "evidenceIds": [
+          "zhihu:3324906491017661178",
+          "zhihu:-2366789072927509466",
+          "zhihu:-4193423937515043031",
+          "zhihu:7154578543539184268",
+          "zhihu:1490054442477268082",
+          "zhihu:7678374956948363074",
+          "zhihu:-1834279166168856531",
+          "zhihu:-5142709947885182541",
+          "zhihu:-4784438194698056788",
+          "zhihu:-5582843689444543058",
+          "zhihu:-5098576538241947360",
+          "zhihu:7924359155787251470"
+        ],
+        "confidence": "low"
+      },
+      "questions": [
+        {
+          "title": "2020 年开工后,在家办公的你桌面是什么样的?",
+          "url": "https://www.zhihu.com/question/369448587/answer/999976253?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 115,
+          "itemId": "zhihu:-1672070783454981051",
+          "contentType": "Answer"
+        },
+        {
+          "title": "在家工作的好处和坏处?",
+          "url": "https://www.zhihu.com/question/386520790/answer/1145311322?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 47,
+          "itemId": "zhihu:3324906491017661178",
+          "contentType": "Answer"
+        },
+        {
+          "title": "作为一个程序员,我的居家办公工作台是这样的",
+          "url": "https://zhuanlan.zhihu.com/p/114284882?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 42,
+          "itemId": "zhihu:-2366789072927509466",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "2020 年开工后,在家办公的你桌面是什么样的?",
+          "text": "今天早上，真故发布了一篇故事，讲述了疫情之下，小微企业艰难的生存状况，饭店关门、商场停业、旅行社退团、剧场演出取消……面对长期的隔离，所有人都在操心如何复工。 作为一家公司的老板，我对这种扑面而来的危机感受更深也更痛。 一则不知道疫情会如何",
+          "author": "雷磊",
+          "votes": 115,
+          "date": "2020-02-05",
+          "url": "https://www.zhihu.com/question/369448587/answer/999976253?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-1672070783454981051",
+          "contentType": "Answer"
+        },
+        {
+          "title": "在家工作的好处和坏处?",
+          "text": "很多毕业生在进入职场之前，或多或少都幻想过以后上班的样子，更多的是希望能够有一份可以在家办公的工作：穿着睡衣，喝着自己泡的咖啡或者茶，优哉游哉的在自己的家里办公。听起来是多么的惬意、灵活和自由，被很多职场人认为是一种理想状态。 梦想还是要有",
+          "author": "职属于你",
+          "votes": 47,
+          "date": "2020-04-11",
+          "url": "https://www.zhihu.com/question/386520790/answer/1145311322?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:3324906491017661178",
+          "contentType": "Answer"
+        },
+        {
+          "title": "作为一个程序员,我的居家办公工作台是这样的",
+          "text": "2020 年以一场不平凡的开局改变了每个人的工作和生活方式。作为一名程序员的我也重新熟悉了“被动”在家办公。于是我的 2020 年目标中又多了一项：实现在家健康高效办公。 今年是我程序员生涯的第 11 个年头，作为一名程序员“老人”也开始规",
+          "author": "justjavac",
+          "votes": 42,
+          "date": "2020-03-19",
+          "url": "https://zhuanlan.zhihu.com/p/114284882?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-2366789072927509466",
+          "contentType": "Article"
+        },
+        {
+          "title": "在家办公怎样让时间减半,效率翻番?| 五色时间管理法",
+          "text": "为了防控疫情，避免交叉感染，不少朋友都接到让在家远程办公的通知（我会告诉你，我其实27号就已经在家办公了吗？^_^），纷纷问我如何才能保证效率。 对于常年在格子间工作的人来说，突然换了一种工作场景，开始可能觉得还挺新鲜的，而且想着通勤的时间",
+          "author": "晓一",
+          "votes": 37,
+          "date": "2020-02-03",
+          "url": "https://zhuanlan.zhihu.com/p/104817400?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-4193423937515043031",
+          "contentType": "Article"
+        },
+        {
+          "title": "在家办公”引发的思考: 疫情下如何建立高效的远程办公管理模式",
+          "text": "・宝洁，员工每周自选一天在家办公； ・字节跳动，人才在哪里就在哪里设立办公室； ・跨国企业，员工处在不同时区，工作时间不同； ・企业中，销售人员、现场服务人员不需要进入办公室； ・管理者大部分时间在外出差，但也在处理工作； ・…… 这些都是",
+          "author": "姚琼老师",
+          "votes": 29,
+          "date": "2020-02-04",
+          "url": "https://zhuanlan.zhihu.com/p/105076532?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:7154578543539184268",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "2020 年讨论明显多了起来，绝大多数落在工作方式上，办公、远程、在家是常出现的说法。前一年只有一条样本，同比变化只能当方向提示。"
+    },
+    {
+      "year": 2021,
+      "sampleCount": 12,
+      "themes": [
+        {
+          "label": "工作方式",
+          "share": 1.0,
+          "summary": "2021 年，12 条讨论归入「工作方式」，占本层样本 100%，主要涉及「办公」、「在家」、「远程」。",
+          "itemIds": [
+            "zhihu:-4033176033875875466",
+            "zhihu:6457131478100434306",
+            "zhihu:-1258192450322256876",
+            "zhihu:-2159750600584607087",
+            "zhihu:-3041741607648735852",
+            "zhihu:5956808812425195833",
+            "zhihu:536957350620324524",
+            "zhihu:7349714287192683168",
+            "zhihu:-270316021095668517",
+            "zhihu:-1278403292245175187",
+            "zhihu:-7877531306674758945",
+            "zhihu:4897684724654746305"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "钉钉开始试验全体员工每月在家办公一天,会带来哪些影响?其他互联网公司会效仿吗?",
+              "url": "https://www.zhihu.com/question/499485425/answer/2228345517?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 85,
+              "itemId": "zhihu:-4033176033875875466",
+              "contentType": "Answer"
+            },
+            {
+              "title": "团队远程协同办公用什么软件好?",
+              "url": "https://zhuanlan.zhihu.com/p/451553613?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 26,
+              "itemId": "zhihu:-1258192450322256876",
+              "contentType": "Article"
+            },
+            {
+              "title": "微软允许员工永久在家办公,互联网行业距离全面远程办公还有多远,有哪些挑战?",
+              "url": "https://www.zhihu.com/question/424913552/answer/2052566337?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 23,
+              "itemId": "zhihu:6457131478100434306",
+              "contentType": "Answer"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "钉钉开始试验全体员工每月在家办公一天,会带来哪些影响?其他互联网公司会效仿吗?",
+              "text": "钉钉推行这项试验，最早是在2021未来组织大会提出的。 钉钉总裁叶军：我想再次号召，我们的企业能否让员工在新的环境下，每个月有一天能在家工作办公。从11月开始，钉钉员工可每月在家办公一天。 可以看作是一个移动办公平台，以身作则对混合办公（远",
+              "author": "猎聘",
+              "votes": 85,
+              "date": "2021-11-17",
+              "url": "https://www.zhihu.com/question/499485425/answer/2228345517?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4033176033875875466",
+              "contentType": "Answer"
+            },
+            {
+              "title": "团队远程协同办公用什么软件好?",
+              "text": "2019年12月16日爆发且一直持续的新冠疫情，让很多公司不得不安排在家办公，也因此远程协同办公软件得以发挥，其中有满多优秀的产品帮助了非常多的团队，在沟通条件非常不利的外界环境下也确保了整体的工作效率。而在疫情有所好转的今天，或者是对一直",
+              "author": "Annie",
+              "votes": 26,
+              "date": "2021-12-30",
+              "url": "https://zhuanlan.zhihu.com/p/451553613?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1258192450322256876",
+              "contentType": "Article"
+            },
+            {
+              "title": "微软允许员工永久在家办公,互联网行业距离全面远程办公还有多远,有哪些挑战?",
+              "text": "很多打工人的梦想是钱多事少离家近，尤其是SOHO，疫情之下，更是向往。 2021年8月9日，携程宣布启用“2021混合办公试验”，该试验将分成两组，探索在家工作是否可以作为公司未来长期办公形式之一。 据悉，早在2021年，携程就开始实施该项",
+              "author": "飞援科技 孙彦军",
+              "votes": 23,
+              "date": "2021-08-11",
+              "url": "https://www.zhihu.com/question/424913552/answer/2052566337?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:6457131478100434306",
+              "contentType": "Answer"
+            },
+            {
+              "title": "永久居家办公之外,硅谷公司官宣955都不需要了",
+              "text": "第三种：办公室上班。Salesforce相信这在未来将是最少人选择的模式。同时，他们认为，即使有员工选择这种模式，也不必要每周5天都去办公室报到，可以自由选择4、5天来上班。公司认为，这种绝对大多数是由某些员工特定的需要出现在办公室的职位本",
+              "author": "硅星人",
+              "votes": 9,
+              "date": "2021-02-23",
+              "url": "https://zhuanlan.zhihu.com/p/352213588?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-2159750600584607087",
+              "contentType": "Article"
+            },
+            {
+              "title": "谷歌2020财年营收增幅降5%,原因竟是「居家办公」副作用影响工作效率",
+              "text": "【新智元导读】去年，在疫情影响下，硅谷很多科技公司都实施了「居家办公」，今年，随着疫情放缓，疫苗接种，「居家办公」将告一段落，现在各科技公司也在为「回归办公室」做准备，这种转变又会对公司产生什么影响呢？ 近日，谷歌在提交给监管机构的10-K",
+              "author": "新智元",
+              "votes": 5,
+              "date": "2021-02-25",
+              "url": "https://zhuanlan.zhihu.com/p/352936350?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-3041741607648735852",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "钉钉开始试验全体员工每月在家办公一天,会带来哪些影响?其他互联网公司会效仿吗?",
+              "url": "https://www.zhihu.com/question/499485425/answer/2228345517?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 85,
+              "itemId": "zhihu:-4033176033875875466",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "钉钉开始试验全体员工每月在家办公一天,会带来哪些影响?其他互联网公司会效仿吗?",
+                  "text": "钉钉推行这项试验，最早是在2021未来组织大会提出的。 钉钉总裁叶军：我想再次号召，我们的企业能否让员工在新的环境下，每个月有一天能在家工作办公。从11月开始，钉钉员工可每月在家办公一天。 可以看作是一个移动办公平台，以身作则对混合办公（远",
+                  "author": "猎聘",
+                  "votes": 85,
+                  "date": "2021-11-17",
+                  "url": "https://www.zhihu.com/question/499485425/answer/2228345517?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4033176033875875466",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "团队远程协同办公用什么软件好?",
+              "url": "https://zhuanlan.zhihu.com/p/451553613?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 26,
+              "itemId": "zhihu:-1258192450322256876",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "团队远程协同办公用什么软件好?",
+                  "text": "2019年12月16日爆发且一直持续的新冠疫情，让很多公司不得不安排在家办公，也因此远程协同办公软件得以发挥，其中有满多优秀的产品帮助了非常多的团队，在沟通条件非常不利的外界环境下也确保了整体的工作效率。而在疫情有所好转的今天，或者是对一直",
+                  "author": "Annie",
+                  "votes": 26,
+                  "date": "2021-12-30",
+                  "url": "https://zhuanlan.zhihu.com/p/451553613?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1258192450322256876",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "微软允许员工永久在家办公,互联网行业距离全面远程办公还有多远,有哪些挑战?",
+              "url": "https://www.zhihu.com/question/424913552/answer/2052566337?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 23,
+              "itemId": "zhihu:6457131478100434306",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "微软允许员工永久在家办公,互联网行业距离全面远程办公还有多远,有哪些挑战?",
+                  "text": "很多打工人的梦想是钱多事少离家近，尤其是SOHO，疫情之下，更是向往。 2021年8月9日，携程宣布启用“2021混合办公试验”，该试验将分成两组，探索在家工作是否可以作为公司未来长期办公形式之一。 据悉，早在2021年，携程就开始实施该项",
+                  "author": "飞援科技 孙彦军",
+                  "votes": 23,
+                  "date": "2021-08-11",
+                  "url": "https://www.zhihu.com/question/424913552/answer/2052566337?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:6457131478100434306",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "永久居家办公之外,硅谷公司官宣955都不需要了",
+              "url": "https://zhuanlan.zhihu.com/p/352213588?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 9,
+              "itemId": "zhihu:-2159750600584607087",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "永久居家办公之外,硅谷公司官宣955都不需要了",
+                  "text": "第三种：办公室上班。Salesforce相信这在未来将是最少人选择的模式。同时，他们认为，即使有员工选择这种模式，也不必要每周5天都去办公室报到，可以自由选择4、5天来上班。公司认为，这种绝对大多数是由某些员工特定的需要出现在办公室的职位本",
+                  "author": "硅星人",
+                  "votes": 9,
+                  "date": "2021-02-23",
+                  "url": "https://zhuanlan.zhihu.com/p/352213588?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-2159750600584607087",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "谷歌2020财年营收增幅降5%,原因竟是「居家办公」副作用影响工作效率",
+              "url": "https://zhuanlan.zhihu.com/p/352936350?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 5,
+              "itemId": "zhihu:-3041741607648735852",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "谷歌2020财年营收增幅降5%,原因竟是「居家办公」副作用影响工作效率",
+                  "text": "【新智元导读】去年，在疫情影响下，硅谷很多科技公司都实施了「居家办公」，今年，随着疫情放缓，疫苗接种，「居家办公」将告一段落，现在各科技公司也在为「回归办公室」做准备，这种转变又会对公司产生什么影响呢？ 近日，谷歌在提交给监管机构的10-K",
+                  "author": "新智元",
+                  "votes": 5,
+                  "date": "2021-02-25",
+                  "url": "https://zhuanlan.zhihu.com/p/352936350?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-3041741607648735852",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "讨论集中在办公、在家和远程，「混合」作为新说法进入视野。"
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "混合",
+          "why": "本年在 4 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:-4033176033875875466",
+            "zhihu:6457131478100434306",
+            "zhihu:536957350620324524",
+            "zhihu:7349714287192683168"
+          ]
+        }
+      ],
+      "fadedTerms": [
+        {
+          "term": "协作",
+          "why": "上一年有 5 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:7154578543539184268",
+            "zhihu:-5098576538241947360",
+            "zhihu:-3597508089979420400",
+            "zhihu:-6583518625792459225",
+            "zhihu:-6554217731904042238"
+          ]
+        },
+        {
+          "term": "管理",
+          "why": "上一年有 4 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:-4193423937515043031",
+            "zhihu:7154578543539184268",
+            "zhihu:-7712409704147273465",
+            "zhihu:-6583518625792459225"
+          ]
+        }
+      ],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "new_variable",
+        "headline": "「混合」进入讨论视野",
+        "explanation": "2021 年，12 条讨论归入「工作方式」，占本层样本 100%，主要涉及「办公」、「在家」、「远程」。新词「混合」进入讨论，而「协作」、「管理」等说法退场。相关样本较上年明显收缩，这一变化更适合作为方向信号。",
+        "tension": null,
+        "watch": "观察「混合」是否在后续年份持续出现",
+        "evidenceIds": [
+          "zhihu:-4033176033875875466",
+          "zhihu:6457131478100434306",
+          "zhihu:-1258192450322256876",
+          "zhihu:-2159750600584607087",
+          "zhihu:-3041741607648735852",
+          "zhihu:5956808812425195833",
+          "zhihu:536957350620324524",
+          "zhihu:7349714287192683168",
+          "zhihu:-270316021095668517",
+          "zhihu:-1278403292245175187",
+          "zhihu:-7877531306674758945",
+          "zhihu:4897684724654746305"
+        ],
+        "confidence": "medium"
+      },
+      "questions": [
+        {
+          "title": "钉钉开始试验全体员工每月在家办公一天,会带来哪些影响?其他互联网公司会效仿吗?",
+          "url": "https://www.zhihu.com/question/499485425/answer/2228345517?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 85,
+          "itemId": "zhihu:-4033176033875875466",
+          "contentType": "Answer"
+        },
+        {
+          "title": "团队远程协同办公用什么软件好?",
+          "url": "https://zhuanlan.zhihu.com/p/451553613?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 26,
+          "itemId": "zhihu:-1258192450322256876",
+          "contentType": "Article"
+        },
+        {
+          "title": "微软允许员工永久在家办公,互联网行业距离全面远程办公还有多远,有哪些挑战?",
+          "url": "https://www.zhihu.com/question/424913552/answer/2052566337?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 23,
+          "itemId": "zhihu:6457131478100434306",
+          "contentType": "Answer"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "钉钉开始试验全体员工每月在家办公一天,会带来哪些影响?其他互联网公司会效仿吗?",
+          "text": "钉钉推行这项试验，最早是在2021未来组织大会提出的。 钉钉总裁叶军：我想再次号召，我们的企业能否让员工在新的环境下，每个月有一天能在家工作办公。从11月开始，钉钉员工可每月在家办公一天。 可以看作是一个移动办公平台，以身作则对混合办公（远",
+          "author": "猎聘",
+          "votes": 85,
+          "date": "2021-11-17",
+          "url": "https://www.zhihu.com/question/499485425/answer/2228345517?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-4033176033875875466",
+          "contentType": "Answer"
+        },
+        {
+          "title": "团队远程协同办公用什么软件好?",
+          "text": "2019年12月16日爆发且一直持续的新冠疫情，让很多公司不得不安排在家办公，也因此远程协同办公软件得以发挥，其中有满多优秀的产品帮助了非常多的团队，在沟通条件非常不利的外界环境下也确保了整体的工作效率。而在疫情有所好转的今天，或者是对一直",
+          "author": "Annie",
+          "votes": 26,
+          "date": "2021-12-30",
+          "url": "https://zhuanlan.zhihu.com/p/451553613?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-1258192450322256876",
+          "contentType": "Article"
+        },
+        {
+          "title": "微软允许员工永久在家办公,互联网行业距离全面远程办公还有多远,有哪些挑战?",
+          "text": "很多打工人的梦想是钱多事少离家近，尤其是SOHO，疫情之下，更是向往。 2021年8月9日，携程宣布启用“2021混合办公试验”，该试验将分成两组，探索在家工作是否可以作为公司未来长期办公形式之一。 据悉，早在2021年，携程就开始实施该项",
+          "author": "飞援科技 孙彦军",
+          "votes": 23,
+          "date": "2021-08-11",
+          "url": "https://www.zhihu.com/question/424913552/answer/2052566337?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:6457131478100434306",
+          "contentType": "Answer"
+        },
+        {
+          "title": "永久居家办公之外,硅谷公司官宣955都不需要了",
+          "text": "第三种：办公室上班。Salesforce相信这在未来将是最少人选择的模式。同时，他们认为，即使有员工选择这种模式，也不必要每周5天都去办公室报到，可以自由选择4、5天来上班。公司认为，这种绝对大多数是由某些员工特定的需要出现在办公室的职位本",
+          "author": "硅星人",
+          "votes": 9,
+          "date": "2021-02-23",
+          "url": "https://zhuanlan.zhihu.com/p/352213588?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-2159750600584607087",
+          "contentType": "Article"
+        },
+        {
+          "title": "谷歌2020财年营收增幅降5%,原因竟是「居家办公」副作用影响工作效率",
+          "text": "【新智元导读】去年，在疫情影响下，硅谷很多科技公司都实施了「居家办公」，今年，随着疫情放缓，疫苗接种，「居家办公」将告一段落，现在各科技公司也在为「回归办公室」做准备，这种转变又会对公司产生什么影响呢？ 近日，谷歌在提交给监管机构的10-K",
+          "author": "新智元",
+          "votes": 5,
+          "date": "2021-02-25",
+          "url": "https://zhuanlan.zhihu.com/p/352936350?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-3041741607648735852",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "2021 年讨论量比上一年少了不少，全部落在工作方式上，办公、在家、远程仍是主要说法。「混合」这个词开始出现，「协作」「管理」则退场了。样本收缩，更适合当作方向信号。"
+    },
+    {
+      "year": 2022,
+      "sampleCount": 34,
+      "themes": [
+        {
+          "label": "工作方式",
+          "share": 0.8529,
+          "summary": "2022 年，29 条讨论归入「工作方式」，占本层样本 85%，主要涉及「办公」、「居家」、「远程」。",
+          "itemIds": [
+            "zhihu:-5833002685241884380",
+            "zhihu:-8269463438775582026",
+            "zhihu:3704557479760222655",
+            "zhihu:-6382522014198992049",
+            "zhihu:-4565352710171484943",
+            "zhihu:-8408272651315858659",
+            "zhihu:2335184876175304849",
+            "zhihu:8398139313177240727",
+            "zhihu:-3345134544566094169",
+            "zhihu:4388478151357363236",
+            "zhihu:-1565370966544668895",
+            "zhihu:3986862504997827230",
+            "zhihu:-7381702701691941119",
+            "zhihu:3950814299646535253",
+            "zhihu:-3928245371359939864",
+            "zhihu:5281217267145263461",
+            "zhihu:-8343053110259048816",
+            "zhihu:3692036365007777299",
+            "zhihu:-2047231501130122819",
+            "zhihu:7050106830844174076",
+            "zhihu:-1037479098250122609",
+            "zhihu:232766076641707671",
+            "zhihu:-3671328910713782349",
+            "zhihu:50207163200191549",
+            "zhihu:-4964360469124885451",
+            "zhihu:1035223977130628082",
+            "zhihu:7158259884751712917",
+            "zhihu:7278738312989469940",
+            "zhihu:-5861421544506071702"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "代表拟建议「推广 3+2 混合办公模式,允许每周 1-2 天远程办公」,这一模式适合推广吗?",
+              "url": "https://www.zhihu.com/question/519792186/answer/2372570550?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 35,
+              "itemId": "zhihu:-5833002685241884380",
+              "contentType": "Answer"
+            },
+            {
+              "title": "回顾2022,哪些职场经历让你产生了新的感悟?",
+              "url": "https://www.zhihu.com/question/574589109/answer/2816234500?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 35,
+              "itemId": "zhihu:-8269463438775582026",
+              "contentType": "Answer"
+            },
+            {
+              "title": "阿里或成全国首个灵活办公企业,员工可选择在家或就近办公,这是一种怎样的体验?灵活办公会成为未来趋势吗?",
+              "url": "https://www.zhihu.com/question/503495910/answer/2419641101?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 19,
+              "itemId": "zhihu:3704557479760222655",
+              "contentType": "Answer"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "代表拟建议「推广 3+2 混合办公模式,允许每周 1-2 天远程办公」,这一模式适合推广吗?",
+              "text": "混合办公在国内外都受到很大关注，《柯林斯词典》公布的2021年度热词中，混合办公的热度仅次于元宇宙、加密货币、接种两剂疫苗。 国内一些公司已经开始探索混合办公，尤其是数字化工作水平较高的公司： 携程宣布从3月起允许员工每周三、周五在家远程办",
+              "author": "猎聘",
+              "votes": 35,
+              "date": "2022-03-03",
+              "url": "https://www.zhihu.com/question/519792186/answer/2372570550?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-5833002685241884380",
+              "contentType": "Answer"
+            },
+            {
+              "title": "回顾2022,哪些职场经历让你产生了新的感悟?",
+              "text": "说到2022年，跳入脑海中三个最直白的职场关键词是“躺平”、“内卷”、“居家办公”。 前段时间在海外社交媒体TikTok有个疯传的热门词汇“quiet quitting”“quiet quitting（安静退出）”并非指员工真的离开或辞职，",
+              "author": "谢春霖",
+              "votes": 35,
+              "date": "2022-12-26",
+              "url": "https://www.zhihu.com/question/574589109/answer/2816234500?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-8269463438775582026",
+              "contentType": "Answer"
+            },
+            {
+              "title": "阿里或成全国首个灵活办公企业,员工可选择在家或就近办公,这是一种怎样的体验?灵活办公会成为未来趋势吗?",
+              "text": "高力国际官方知乎号，欢迎点赞、收藏和关注，获取第一手商业及工业地产资讯。 任何关于办公楼租赁、产业规划定位、厂房商铺买卖、物业估价选址、工程/装修项目管理、节能减排改造、零售商业策划、物业资产管理及文旅消费运营问题，欢迎关注后私信。 此起彼",
+              "author": "Colliers高力国际",
+              "votes": 19,
+              "date": "2022-04-02",
+              "url": "https://www.zhihu.com/question/503495910/answer/2419641101?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:3704557479760222655",
+              "contentType": "Answer"
+            },
+            {
+              "title": "2022 年远程办公现状调查报告",
+              "text": "每年的这份报告中，最大的好处和困难都非常有见地。今年，我们允许远程工作者在调查中选择多项福利和困难，然后询问排名靠前的一项，让我们更全面地了解每个领域的优势。 灵活性仍然是最大的好处 人们提到的远程工作的两大好处可能并不令人惊讶：67% 的",
+              "author": "远程工作指南",
+              "votes": 15,
+              "date": "2022-03-17",
+              "url": "https://zhuanlan.zhihu.com/p/482460612?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-6382522014198992049",
+              "contentType": "Article"
+            },
+            {
+              "title": "居家办公不再“寂寞”,这项技术把老板“搬”到了你面前",
+              "text": "在新冠疫情的大背景下，远程办公成为不少公司的选择，而视频会议作为兼顾体验与沟通效率的一项工具，成为远程办公的标配。但与真实的线下交流相比，视频会议仍显得不够自然，前述的缺乏眼神交流等问题的存在，都让参与者无法沉浸。从这一角度出发，我们自然就",
+              "author": "腾讯研究院",
+              "votes": 9,
+              "date": "2022-05-12",
+              "url": "https://zhuanlan.zhihu.com/p/513283319?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4565352710171484943",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "代表拟建议「推广 3+2 混合办公模式,允许每周 1-2 天远程办公」,这一模式适合推广吗?",
+              "url": "https://www.zhihu.com/question/519792186/answer/2372570550?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 35,
+              "itemId": "zhihu:-5833002685241884380",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "代表拟建议「推广 3+2 混合办公模式,允许每周 1-2 天远程办公」,这一模式适合推广吗?",
+                  "text": "混合办公在国内外都受到很大关注，《柯林斯词典》公布的2021年度热词中，混合办公的热度仅次于元宇宙、加密货币、接种两剂疫苗。 国内一些公司已经开始探索混合办公，尤其是数字化工作水平较高的公司： 携程宣布从3月起允许员工每周三、周五在家远程办",
+                  "author": "猎聘",
+                  "votes": 35,
+                  "date": "2022-03-03",
+                  "url": "https://www.zhihu.com/question/519792186/answer/2372570550?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-5833002685241884380",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "回顾2022,哪些职场经历让你产生了新的感悟?",
+              "url": "https://www.zhihu.com/question/574589109/answer/2816234500?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 35,
+              "itemId": "zhihu:-8269463438775582026",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "回顾2022,哪些职场经历让你产生了新的感悟?",
+                  "text": "说到2022年，跳入脑海中三个最直白的职场关键词是“躺平”、“内卷”、“居家办公”。 前段时间在海外社交媒体TikTok有个疯传的热门词汇“quiet quitting”“quiet quitting（安静退出）”并非指员工真的离开或辞职，",
+                  "author": "谢春霖",
+                  "votes": 35,
+                  "date": "2022-12-26",
+                  "url": "https://www.zhihu.com/question/574589109/answer/2816234500?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-8269463438775582026",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "阿里或成全国首个灵活办公企业,员工可选择在家或就近办公,这是一种怎样的体验?灵活办公会成为未来趋势吗?",
+              "url": "https://www.zhihu.com/question/503495910/answer/2419641101?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 19,
+              "itemId": "zhihu:3704557479760222655",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "阿里或成全国首个灵活办公企业,员工可选择在家或就近办公,这是一种怎样的体验?灵活办公会成为未来趋势吗?",
+                  "text": "高力国际官方知乎号，欢迎点赞、收藏和关注，获取第一手商业及工业地产资讯。 任何关于办公楼租赁、产业规划定位、厂房商铺买卖、物业估价选址、工程/装修项目管理、节能减排改造、零售商业策划、物业资产管理及文旅消费运营问题，欢迎关注后私信。 此起彼",
+                  "author": "Colliers高力国际",
+                  "votes": 19,
+                  "date": "2022-04-02",
+                  "url": "https://www.zhihu.com/question/503495910/answer/2419641101?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:3704557479760222655",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "2022 年远程办公现状调查报告",
+              "url": "https://zhuanlan.zhihu.com/p/482460612?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 15,
+              "itemId": "zhihu:-6382522014198992049",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2022 年远程办公现状调查报告",
+                  "text": "每年的这份报告中，最大的好处和困难都非常有见地。今年，我们允许远程工作者在调查中选择多项福利和困难，然后询问排名靠前的一项，让我们更全面地了解每个领域的优势。 灵活性仍然是最大的好处 人们提到的远程工作的两大好处可能并不令人惊讶：67% 的",
+                  "author": "远程工作指南",
+                  "votes": 15,
+                  "date": "2022-03-17",
+                  "url": "https://zhuanlan.zhihu.com/p/482460612?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-6382522014198992049",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "居家办公不再“寂寞”,这项技术把老板“搬”到了你面前",
+              "url": "https://zhuanlan.zhihu.com/p/513283319?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 9,
+              "itemId": "zhihu:-4565352710171484943",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "居家办公不再“寂寞”,这项技术把老板“搬”到了你面前",
+                  "text": "在新冠疫情的大背景下，远程办公成为不少公司的选择，而视频会议作为兼顾体验与沟通效率的一项工具，成为远程办公的标配。但与真实的线下交流相比，视频会议仍显得不够自然，前述的缺乏眼神交流等问题的存在，都让参与者无法沉浸。从这一角度出发，我们自然就",
+                  "author": "腾讯研究院",
+                  "votes": 9,
+                  "date": "2022-05-12",
+                  "url": "https://zhuanlan.zhihu.com/p/513283319?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4565352710171484943",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "办公、居家、远程仍是主线，「生活」作为新词出现。"
+        },
+        {
+          "label": "企业与制度",
+          "share": 0.1471,
+          "summary": "2022 年，5 条讨论归入「企业与制度」，占本层样本 15%，主要涉及「企业」、「公司」、「员工」。",
+          "itemIds": [
+            "zhihu:-6812064248652226277",
+            "zhihu:6639987283098284161",
+            "zhihu:-5776098097120915460",
+            "zhihu:-2756927173745836567",
+            "zhihu:-4565790707724090128"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "要么到岗,要么滚蛋!马斯克:特斯拉「远程办公」到此结束",
+              "url": "https://zhuanlan.zhihu.com/p/523694991?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 20,
+              "itemId": "zhihu:-6812064248652226277",
+              "contentType": "Article"
+            },
+            {
+              "title": "刘润最新演讲:2022,商业洞察十问十答",
+              "url": "https://zhuanlan.zhihu.com/p/488801644?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 10,
+              "itemId": "zhihu:6639987283098284161",
+              "contentType": "Article"
+            },
+            {
+              "title": "“每5分钟抓拍一次人脸”,居家办公的你还好吗?",
+              "url": "https://zhuanlan.zhihu.com/p/518493158?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:-5776098097120915460",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "要么到岗,要么滚蛋!马斯克:特斯拉「远程办公」到此结束",
+              "text": "据彭博社确认，特斯拉的员工已经收到了这两封邮件，不知道他们看到邮件是什么反应，不过这个语气和口吻，你我读来有没有觉得有点莫名亲切？ 实际上，这早已不是马斯克对自家员工第一次「亲切关怀」了。 在马斯克收购 Twitter 交易大约两周前，硅谷",
+              "author": "新智元",
+              "votes": 20,
+              "date": "2022-06-02",
+              "url": "https://zhuanlan.zhihu.com/p/523694991?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-6812064248652226277",
+              "contentType": "Article"
+            },
+            {
+              "title": "刘润最新演讲:2022,商业洞察十问十答",
+              "text": "我们公司的愿景，就是我们能够通过我们的努力，能让更多的企业家、创业者获得成功，甚至推动中国经济的一些发展。 所以在到达30万学员的时候，我就跟得到同学商量，我们应该做一场直播。 主题：2022，商业洞察，十问十答。 以下，为刘润读书会的晓辉",
+              "author": "刘润",
+              "votes": 10,
+              "date": "2022-03-28",
+              "url": "https://zhuanlan.zhihu.com/p/488801644?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:6639987283098284161",
+              "contentType": "Article"
+            },
+            {
+              "title": "“每5分钟抓拍一次人脸”,居家办公的你还好吗?",
+              "text": "” “我们提倡企业有边界，员工也要有边界”，关孟斌认为，从公司的经营管理权方面分析，“5分钟抓拍一次人脸”的制度也缺乏人性关怀，容易激起员工的反感情绪。 公司在制定制度时，应多体现人性关怀，既要合法，又要合理、合规，实现用人单位和劳动者的双",
+              "author": "中国新闻周刊",
+              "votes": 2,
+              "date": "2022-05-23",
+              "url": "https://zhuanlan.zhihu.com/p/518493158?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-5776098097120915460",
+              "contentType": "Article"
+            },
+            {
+              "title": "最高法发文:居家办公,工资必须正常发!",
+              "text": "生产经营正常、经济效益增长的企业，可结合自身实际参照基准线安排本企业的工资增长水平。 效益情况与往年持平或略有下降的企业，可结合自身实际参照下线安排本企业的工资增长水平；企业经济效益下降幅度较大或亏损严重的，经与工会或职工代表协商同意后，工",
+              "author": "51社保",
+              "votes": 1,
+              "date": "2022-12-29",
+              "url": "https://zhuanlan.zhihu.com/p/594997480?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-2756927173745836567",
+              "contentType": "Article"
+            },
+            {
+              "title": "疫情期间多企业采取居家办公模式,此举对工作效率有影响吗?如何评价这一工作模式?",
+              "text": "自2019年疫情全面爆发过后，有关于 的讨论一直都是企业管理层与企业员工非常关心的问题。 在传统的办公模式下，企业员工齐聚在公司办公点进行办公，在企业管理层眼皮子底下进行办公更能带给企业管理层“眼见为实”的真实感。 而如今，迫于疫情反复的缘",
+              "author": "JustOKR",
+              "votes": 0,
+              "date": "2022-03-31",
+              "url": "https://www.zhihu.com/question/525164370/answer/2416127828?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4565790707724090128",
+              "contentType": "Answer"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "要么到岗,要么滚蛋!马斯克:特斯拉「远程办公」到此结束",
+              "url": "https://zhuanlan.zhihu.com/p/523694991?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 20,
+              "itemId": "zhihu:-6812064248652226277",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "要么到岗,要么滚蛋!马斯克:特斯拉「远程办公」到此结束",
+                  "text": "据彭博社确认，特斯拉的员工已经收到了这两封邮件，不知道他们看到邮件是什么反应，不过这个语气和口吻，你我读来有没有觉得有点莫名亲切？ 实际上，这早已不是马斯克对自家员工第一次「亲切关怀」了。 在马斯克收购 Twitter 交易大约两周前，硅谷",
+                  "author": "新智元",
+                  "votes": 20,
+                  "date": "2022-06-02",
+                  "url": "https://zhuanlan.zhihu.com/p/523694991?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-6812064248652226277",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "刘润最新演讲:2022,商业洞察十问十答",
+              "url": "https://zhuanlan.zhihu.com/p/488801644?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 10,
+              "itemId": "zhihu:6639987283098284161",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "刘润最新演讲:2022,商业洞察十问十答",
+                  "text": "我们公司的愿景，就是我们能够通过我们的努力，能让更多的企业家、创业者获得成功，甚至推动中国经济的一些发展。 所以在到达30万学员的时候，我就跟得到同学商量，我们应该做一场直播。 主题：2022，商业洞察，十问十答。 以下，为刘润读书会的晓辉",
+                  "author": "刘润",
+                  "votes": 10,
+                  "date": "2022-03-28",
+                  "url": "https://zhuanlan.zhihu.com/p/488801644?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:6639987283098284161",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "“每5分钟抓拍一次人脸”,居家办公的你还好吗?",
+              "url": "https://zhuanlan.zhihu.com/p/518493158?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:-5776098097120915460",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "“每5分钟抓拍一次人脸”,居家办公的你还好吗?",
+                  "text": "” “我们提倡企业有边界，员工也要有边界”，关孟斌认为，从公司的经营管理权方面分析，“5分钟抓拍一次人脸”的制度也缺乏人性关怀，容易激起员工的反感情绪。 公司在制定制度时，应多体现人性关怀，既要合法，又要合理、合规，实现用人单位和劳动者的双",
+                  "author": "中国新闻周刊",
+                  "votes": 2,
+                  "date": "2022-05-23",
+                  "url": "https://zhuanlan.zhihu.com/p/518493158?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-5776098097120915460",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "最高法发文:居家办公,工资必须正常发!",
+              "url": "https://zhuanlan.zhihu.com/p/594997480?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:-2756927173745836567",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "最高法发文:居家办公,工资必须正常发!",
+                  "text": "生产经营正常、经济效益增长的企业，可结合自身实际参照基准线安排本企业的工资增长水平。 效益情况与往年持平或略有下降的企业，可结合自身实际参照下线安排本企业的工资增长水平；企业经济效益下降幅度较大或亏损严重的，经与工会或职工代表协商同意后，工",
+                  "author": "51社保",
+                  "votes": 1,
+                  "date": "2022-12-29",
+                  "url": "https://zhuanlan.zhihu.com/p/594997480?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-2756927173745836567",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "疫情期间多企业采取居家办公模式,此举对工作效率有影响吗?如何评价这一工作模式?",
+              "url": "https://www.zhihu.com/question/525164370/answer/2416127828?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-4565790707724090128",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "疫情期间多企业采取居家办公模式,此举对工作效率有影响吗?如何评价这一工作模式?",
+                  "text": "自2019年疫情全面爆发过后，有关于 的讨论一直都是企业管理层与企业员工非常关心的问题。 在传统的办公模式下，企业员工齐聚在公司办公点进行办公，在企业管理层眼皮子底下进行办公更能带给企业管理层“眼见为实”的真实感。 而如今，迫于疫情反复的缘",
+                  "author": "JustOKR",
+                  "votes": 0,
+                  "date": "2022-03-31",
+                  "url": "https://www.zhihu.com/question/525164370/answer/2416127828?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4565790707724090128",
+                  "contentType": "Answer"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "一部分讨论回到企业和公司层面，涉及员工。"
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "生活",
+          "why": "本年在 6 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:-8269463438775582026",
+            "zhihu:2335184876175304849",
+            "zhihu:3986862504997827230",
+            "zhihu:7050106830844174076",
+            "zhihu:232766076641707671",
+            "zhihu:-5861421544506071702"
+          ]
+        },
+        {
+          "term": "管理",
+          "why": "本年在 5 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:3704557479760222655",
+            "zhihu:6639987283098284161",
+            "zhihu:-5776098097120915460",
+            "zhihu:-4565790707724090128",
+            "zhihu:7158259884751712917"
+          ]
+        }
+      ],
+      "fadedTerms": [],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "new_variable",
+        "headline": "「生活」进入讨论视野",
+        "explanation": "2022 年，29 条讨论归入「工作方式」，占本层样本 85%，主要涉及「办公」、「居家」、「远程」。新词「生活」、「管理」进入讨论。",
+        "tension": null,
+        "watch": "观察「生活」是否在后续年份持续出现",
+        "evidenceIds": [
+          "zhihu:-5833002685241884380",
+          "zhihu:-8269463438775582026",
+          "zhihu:3704557479760222655",
+          "zhihu:-6382522014198992049",
+          "zhihu:-4565352710171484943",
+          "zhihu:-8408272651315858659",
+          "zhihu:2335184876175304849",
+          "zhihu:8398139313177240727",
+          "zhihu:-3345134544566094169",
+          "zhihu:4388478151357363236",
+          "zhihu:-1565370966544668895",
+          "zhihu:3986862504997827230"
+        ],
+        "confidence": "high"
+      },
+      "questions": [
+        {
+          "title": "代表拟建议「推广 3+2 混合办公模式,允许每周 1-2 天远程办公」,这一模式适合推广吗?",
+          "url": "https://www.zhihu.com/question/519792186/answer/2372570550?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 35,
+          "itemId": "zhihu:-5833002685241884380",
+          "contentType": "Answer"
+        },
+        {
+          "title": "回顾2022,哪些职场经历让你产生了新的感悟?",
+          "url": "https://www.zhihu.com/question/574589109/answer/2816234500?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 35,
+          "itemId": "zhihu:-8269463438775582026",
+          "contentType": "Answer"
+        },
+        {
+          "title": "要么到岗,要么滚蛋!马斯克:特斯拉「远程办公」到此结束",
+          "url": "https://zhuanlan.zhihu.com/p/523694991?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 20,
+          "itemId": "zhihu:-6812064248652226277",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "代表拟建议「推广 3+2 混合办公模式,允许每周 1-2 天远程办公」,这一模式适合推广吗?",
+          "text": "混合办公在国内外都受到很大关注，《柯林斯词典》公布的2021年度热词中，混合办公的热度仅次于元宇宙、加密货币、接种两剂疫苗。 国内一些公司已经开始探索混合办公，尤其是数字化工作水平较高的公司： 携程宣布从3月起允许员工每周三、周五在家远程办",
+          "author": "猎聘",
+          "votes": 35,
+          "date": "2022-03-03",
+          "url": "https://www.zhihu.com/question/519792186/answer/2372570550?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-5833002685241884380",
+          "contentType": "Answer"
+        },
+        {
+          "title": "回顾2022,哪些职场经历让你产生了新的感悟?",
+          "text": "说到2022年，跳入脑海中三个最直白的职场关键词是“躺平”、“内卷”、“居家办公”。 前段时间在海外社交媒体TikTok有个疯传的热门词汇“quiet quitting”“quiet quitting（安静退出）”并非指员工真的离开或辞职，",
+          "author": "谢春霖",
+          "votes": 35,
+          "date": "2022-12-26",
+          "url": "https://www.zhihu.com/question/574589109/answer/2816234500?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-8269463438775582026",
+          "contentType": "Answer"
+        },
+        {
+          "title": "要么到岗,要么滚蛋!马斯克:特斯拉「远程办公」到此结束",
+          "text": "据彭博社确认，特斯拉的员工已经收到了这两封邮件，不知道他们看到邮件是什么反应，不过这个语气和口吻，你我读来有没有觉得有点莫名亲切？ 实际上，这早已不是马斯克对自家员工第一次「亲切关怀」了。 在马斯克收购 Twitter 交易大约两周前，硅谷",
+          "author": "新智元",
+          "votes": 20,
+          "date": "2022-06-02",
+          "url": "https://zhuanlan.zhihu.com/p/523694991?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-6812064248652226277",
+          "contentType": "Article"
+        },
+        {
+          "title": "阿里或成全国首个灵活办公企业,员工可选择在家或就近办公,这是一种怎样的体验?灵活办公会成为未来趋势吗?",
+          "text": "高力国际官方知乎号，欢迎点赞、收藏和关注，获取第一手商业及工业地产资讯。 任何关于办公楼租赁、产业规划定位、厂房商铺买卖、物业估价选址、工程/装修项目管理、节能减排改造、零售商业策划、物业资产管理及文旅消费运营问题，欢迎关注后私信。 此起彼",
+          "author": "Colliers高力国际",
+          "votes": 19,
+          "date": "2022-04-02",
+          "url": "https://www.zhihu.com/question/503495910/answer/2419641101?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:3704557479760222655",
+          "contentType": "Answer"
+        },
+        {
+          "title": "2022 年远程办公现状调查报告",
+          "text": "每年的这份报告中，最大的好处和困难都非常有见地。今年，我们允许远程工作者在调查中选择多项福利和困难，然后询问排名靠前的一项，让我们更全面地了解每个领域的优势。 灵活性仍然是最大的好处 人们提到的远程工作的两大好处可能并不令人惊讶：67% 的",
+          "author": "远程工作指南",
+          "votes": 15,
+          "date": "2022-03-17",
+          "url": "https://zhuanlan.zhihu.com/p/482460612?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-6382522014198992049",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "2022 年讨论量回升，多数仍归入工作方式，办公、居家、远程是常见词。「生活」「管理」进入讨论，工作与日常的边界开始被提及。"
+    },
+    {
+      "year": 2023,
+      "sampleCount": 20,
+      "themes": [
+        {
+          "label": "工作方式",
+          "share": 0.95,
+          "summary": "2023 年，19 条讨论归入「工作方式」，占本层样本 95%，主要涉及「办公」、「远程」、「居家」。",
+          "itemIds": [
+            "zhihu:6532336616599613575",
+            "zhihu:-1786923622578044684",
+            "zhihu:-1548874898347544993",
+            "zhihu:2099298344458129419",
+            "zhihu:5131859498246442104",
+            "zhihu:5424971622495155709",
+            "zhihu:-463014351933139735",
+            "zhihu:3625302814590165602",
+            "zhihu:-6868721695665773535",
+            "zhihu:1563207475894318804",
+            "zhihu:622142576062698861",
+            "zhihu:1516392088249594768",
+            "zhihu:6796281983873953164",
+            "zhihu:-5897716017409032125",
+            "zhihu:-6940937642873152053",
+            "zhihu:-2749742341743159725",
+            "zhihu:-847658575455188755",
+            "zhihu:-724742343496496153",
+            "zhihu:-7777050164435421232"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "2023年自由职业居家办公怎么选升降桌?乐歌/9am/宜家/西昊高性价比升降桌推荐",
+              "url": "https://zhuanlan.zhihu.com/p/663502021?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 42,
+              "itemId": "zhihu:-1786923622578044684",
+              "contentType": "Article"
+            },
+            {
+              "title": "被迫重回办公位,硅谷打工人和远程办公自由说再见|36氪深度",
+              "url": "https://zhuanlan.zhihu.com/p/654493520?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 11,
+              "itemId": "zhihu:6532336616599613575",
+              "contentType": "Article"
+            },
+            {
+              "title": "经济学人|Day1016-居家办公之战已蔓延至全球",
+              "url": "https://zhuanlan.zhihu.com/p/643257624?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 5,
+              "itemId": "zhihu:2099298344458129419",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2023年自由职业居家办公怎么选升降桌?乐歌/9am/宜家/西昊高性价比升降桌推荐",
+              "text": "一、导读 如今，互联网行业飞速发展，自媒体或自由职业从业者人数逐年增加。“睁眼即开工”虽然让职场人士省去了通勤时间，但大部分人居家期间因为生活和工作搅在一起反而降低了办公效率，此时一张升降桌其实就可以解决所有烦恼。 二、使用升降有哪些好处？",
+              "author": "顾知希",
+              "votes": 42,
+              "date": "2023-10-26",
+              "url": "https://zhuanlan.zhihu.com/p/663502021?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1786923622578044684",
+              "contentType": "Article"
+            },
+            {
+              "title": "被迫重回办公位,硅谷打工人和远程办公自由说再见|36氪深度",
+              "text": "文｜胡依婷 编辑｜袁斯来 向来推崇灵活的硅谷大厂再也无法容忍员工脱离掌控。 根据外媒报道，最近，亚马逊因为要求雇员返回办公室工作遭遇几千个员工抵制。亚马逊没有动摇，反而更进了一步：要求外地员工必须在2024年上半年搬到办公室，如果不想去总部",
+              "author": "36氪",
+              "votes": 11,
+              "date": "2023-09-05",
+              "url": "https://zhuanlan.zhihu.com/p/654493520?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:6532336616599613575",
+              "contentType": "Article"
+            },
+            {
+              "title": "经济学人|Day1016-居家办公之战已蔓延至全球",
+              "text": "Remote work has a target on its back. Banking ceos, like Jamie Dimon of JPMorgan Chase, are intent on making working fro",
+              "author": "ChenYuJie",
+              "votes": 5,
+              "date": "2023-07-13",
+              "url": "https://zhuanlan.zhihu.com/p/643257624?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:2099298344458129419",
+              "contentType": "Article"
+            },
+            {
+              "title": "2023年工作上的几个小目标",
+              "text": "2023年工作上的几个小目标 今天是2023年开工第一天。第一天开工，不急于干活儿，先立下几个小目标，这样才能更好的指引自己前进的方向。 1，希望2023年度在家办公的时间能超过10个月。 2022年是一个让人难忘的年份。由于疫情的原因，加",
+              "author": "勇闯天涯的虾客",
+              "votes": 4,
+              "date": "2023-01-03",
+              "url": "https://zhuanlan.zhihu.com/p/596166829?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:3625302814590165602",
+              "contentType": "Article"
+            },
+            {
+              "title": "2023年公司实现全面实现远程办公可行吗?",
+              "text": "目前已经有20W+远程工作者入驻甜薪工场，覆盖新媒体运营、视频剪辑、文案写作、IT程序员、创意设计、线上客服等多种领域人才，更有全日/半日的工作时间可供灵活选择； 对比传统的招聘方式，在甜薪工场雇佣员工还省去招聘端口费用、雇佣HR的成本费用",
+              "author": "甜薪工场",
+              "votes": 2,
+              "date": "2023-03-09",
+              "url": "https://www.zhihu.com/question/586584175/answer/2928534788?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-463014351933139735",
+              "contentType": "Answer"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2023年自由职业居家办公怎么选升降桌?乐歌/9am/宜家/西昊高性价比升降桌推荐",
+              "url": "https://zhuanlan.zhihu.com/p/663502021?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 42,
+              "itemId": "zhihu:-1786923622578044684",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2023年自由职业居家办公怎么选升降桌?乐歌/9am/宜家/西昊高性价比升降桌推荐",
+                  "text": "一、导读 如今，互联网行业飞速发展，自媒体或自由职业从业者人数逐年增加。“睁眼即开工”虽然让职场人士省去了通勤时间，但大部分人居家期间因为生活和工作搅在一起反而降低了办公效率，此时一张升降桌其实就可以解决所有烦恼。 二、使用升降有哪些好处？",
+                  "author": "顾知希",
+                  "votes": 42,
+                  "date": "2023-10-26",
+                  "url": "https://zhuanlan.zhihu.com/p/663502021?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1786923622578044684",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "被迫重回办公位,硅谷打工人和远程办公自由说再见|36氪深度",
+              "url": "https://zhuanlan.zhihu.com/p/654493520?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 11,
+              "itemId": "zhihu:6532336616599613575",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "被迫重回办公位,硅谷打工人和远程办公自由说再见|36氪深度",
+                  "text": "文｜胡依婷 编辑｜袁斯来 向来推崇灵活的硅谷大厂再也无法容忍员工脱离掌控。 根据外媒报道，最近，亚马逊因为要求雇员返回办公室工作遭遇几千个员工抵制。亚马逊没有动摇，反而更进了一步：要求外地员工必须在2024年上半年搬到办公室，如果不想去总部",
+                  "author": "36氪",
+                  "votes": 11,
+                  "date": "2023-09-05",
+                  "url": "https://zhuanlan.zhihu.com/p/654493520?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:6532336616599613575",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "经济学人|Day1016-居家办公之战已蔓延至全球",
+              "url": "https://zhuanlan.zhihu.com/p/643257624?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 5,
+              "itemId": "zhihu:2099298344458129419",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "经济学人|Day1016-居家办公之战已蔓延至全球",
+                  "text": "Remote work has a target on its back. Banking ceos, like Jamie Dimon of JPMorgan Chase, are intent on making working fro",
+                  "author": "ChenYuJie",
+                  "votes": 5,
+                  "date": "2023-07-13",
+                  "url": "https://zhuanlan.zhihu.com/p/643257624?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:2099298344458129419",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2023年工作上的几个小目标",
+              "url": "https://zhuanlan.zhihu.com/p/596166829?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 4,
+              "itemId": "zhihu:3625302814590165602",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2023年工作上的几个小目标",
+                  "text": "2023年工作上的几个小目标 今天是2023年开工第一天。第一天开工，不急于干活儿，先立下几个小目标，这样才能更好的指引自己前进的方向。 1，希望2023年度在家办公的时间能超过10个月。 2022年是一个让人难忘的年份。由于疫情的原因，加",
+                  "author": "勇闯天涯的虾客",
+                  "votes": 4,
+                  "date": "2023-01-03",
+                  "url": "https://zhuanlan.zhihu.com/p/596166829?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:3625302814590165602",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2023年公司实现全面实现远程办公可行吗?",
+              "url": "https://www.zhihu.com/question/586584175/answer/2928534788?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:-463014351933139735",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "2023年公司实现全面实现远程办公可行吗?",
+                  "text": "目前已经有20W+远程工作者入驻甜薪工场，覆盖新媒体运营、视频剪辑、文案写作、IT程序员、创意设计、线上客服等多种领域人才，更有全日/半日的工作时间可供灵活选择； 对比传统的招聘方式，在甜薪工场雇佣员工还省去招聘端口费用、雇佣HR的成本费用",
+                  "author": "甜薪工场",
+                  "votes": 2,
+                  "date": "2023-03-09",
+                  "url": "https://www.zhihu.com/question/586584175/answer/2928534788?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-463014351933139735",
+                  "contentType": "Answer"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "讨论高度集中在办公、远程和居家上，样本量比上一年少。"
+        },
+        {
+          "label": "企业与制度",
+          "share": 0.05,
+          "summary": "2023 年，1 条讨论归入「企业与制度」，占本层样本 5%，主要涉及「公司」、「企业」、「员工」。",
+          "itemIds": [
+            "zhihu:-4447661813436188507"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "远程工作对企业和员工来说,利多还是弊多?十大远程办公的数据事实告诉你答案",
+              "url": "https://zhuanlan.zhihu.com/p/672397852?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:-4447661813436188507",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "远程工作对企业和员工来说,利多还是弊多?十大远程办公的数据事实告诉你答案",
+              "text": "远程工作近年来席卷全球企业界，已然成为一种新常态。从小而美的创业公司到跨国企业，从自由职业者到全职员工，远程工作正影响着我们工作和生活的方式。 以下十大远程工作相关的事实，将进一步展示这种新兴的工作模式的发展趋势和动态，展示远程工作如何在全",
+              "author": "领类",
+              "votes": 2,
+              "date": "2023-12-15",
+              "url": "https://zhuanlan.zhihu.com/p/672397852?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4447661813436188507",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "远程工作对企业和员工来说,利多还是弊多?十大远程办公的数据事实告诉你答案",
+              "url": "https://zhuanlan.zhihu.com/p/672397852?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:-4447661813436188507",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "远程工作对企业和员工来说,利多还是弊多?十大远程办公的数据事实告诉你答案",
+                  "text": "远程工作近年来席卷全球企业界，已然成为一种新常态。从小而美的创业公司到跨国企业，从自由职业者到全职员工，远程工作正影响着我们工作和生活的方式。 以下十大远程工作相关的事实，将进一步展示这种新兴的工作模式的发展趋势和动态，展示远程工作如何在全",
+                  "author": "领类",
+                  "votes": 2,
+                  "date": "2023-12-15",
+                  "url": "https://zhuanlan.zhihu.com/p/672397852?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4447661813436188507",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "只有一条讨论涉及公司和企业，占比很小。"
+        }
+      ],
+      "newTerms": [],
+      "fadedTerms": [],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "decline",
+        "headline": "「工作方式」讨论明显收缩",
+        "explanation": "2023 年，19 条讨论归入「工作方式」，占本层样本 95%，主要涉及「办公」、「远程」、「居家」。相关样本较上年明显收缩，这一变化更适合作为方向信号。",
+        "tension": null,
+        "watch": null,
+        "evidenceIds": [
+          "zhihu:6532336616599613575",
+          "zhihu:-1786923622578044684",
+          "zhihu:-1548874898347544993",
+          "zhihu:2099298344458129419",
+          "zhihu:5131859498246442104",
+          "zhihu:5424971622495155709",
+          "zhihu:-463014351933139735",
+          "zhihu:3625302814590165602",
+          "zhihu:-6868721695665773535",
+          "zhihu:1563207475894318804",
+          "zhihu:622142576062698861",
+          "zhihu:1516392088249594768"
+        ],
+        "confidence": "high"
+      },
+      "questions": [
+        {
+          "title": "2023年自由职业居家办公怎么选升降桌?乐歌/9am/宜家/西昊高性价比升降桌推荐",
+          "url": "https://zhuanlan.zhihu.com/p/663502021?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 42,
+          "itemId": "zhihu:-1786923622578044684",
+          "contentType": "Article"
+        },
+        {
+          "title": "被迫重回办公位,硅谷打工人和远程办公自由说再见|36氪深度",
+          "url": "https://zhuanlan.zhihu.com/p/654493520?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 11,
+          "itemId": "zhihu:6532336616599613575",
+          "contentType": "Article"
+        },
+        {
+          "title": "经济学人|Day1016-居家办公之战已蔓延至全球",
+          "url": "https://zhuanlan.zhihu.com/p/643257624?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 5,
+          "itemId": "zhihu:2099298344458129419",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "2023年自由职业居家办公怎么选升降桌?乐歌/9am/宜家/西昊高性价比升降桌推荐",
+          "text": "一、导读 如今，互联网行业飞速发展，自媒体或自由职业从业者人数逐年增加。“睁眼即开工”虽然让职场人士省去了通勤时间，但大部分人居家期间因为生活和工作搅在一起反而降低了办公效率，此时一张升降桌其实就可以解决所有烦恼。 二、使用升降有哪些好处？",
+          "author": "顾知希",
+          "votes": 42,
+          "date": "2023-10-26",
+          "url": "https://zhuanlan.zhihu.com/p/663502021?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-1786923622578044684",
+          "contentType": "Article"
+        },
+        {
+          "title": "被迫重回办公位,硅谷打工人和远程办公自由说再见|36氪深度",
+          "text": "文｜胡依婷 编辑｜袁斯来 向来推崇灵活的硅谷大厂再也无法容忍员工脱离掌控。 根据外媒报道，最近，亚马逊因为要求雇员返回办公室工作遭遇几千个员工抵制。亚马逊没有动摇，反而更进了一步：要求外地员工必须在2024年上半年搬到办公室，如果不想去总部",
+          "author": "36氪",
+          "votes": 11,
+          "date": "2023-09-05",
+          "url": "https://zhuanlan.zhihu.com/p/654493520?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:6532336616599613575",
+          "contentType": "Article"
+        },
+        {
+          "title": "经济学人|Day1016-居家办公之战已蔓延至全球",
+          "text": "Remote work has a target on its back. Banking ceos, like Jamie Dimon of JPMorgan Chase, are intent on making working fro",
+          "author": "ChenYuJie",
+          "votes": 5,
+          "date": "2023-07-13",
+          "url": "https://zhuanlan.zhihu.com/p/643257624?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:2099298344458129419",
+          "contentType": "Article"
+        },
+        {
+          "title": "2023年工作上的几个小目标",
+          "text": "2023年工作上的几个小目标 今天是2023年开工第一天。第一天开工，不急于干活儿，先立下几个小目标，这样才能更好的指引自己前进的方向。 1，希望2023年度在家办公的时间能超过10个月。 2022年是一个让人难忘的年份。由于疫情的原因，加",
+          "author": "勇闯天涯的虾客",
+          "votes": 4,
+          "date": "2023-01-03",
+          "url": "https://zhuanlan.zhihu.com/p/596166829?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:3625302814590165602",
+          "contentType": "Article"
+        },
+        {
+          "title": "2023年公司实现全面实现远程办公可行吗?",
+          "text": "目前已经有20W+远程工作者入驻甜薪工场，覆盖新媒体运营、视频剪辑、文案写作、IT程序员、创意设计、线上客服等多种领域人才，更有全日/半日的工作时间可供灵活选择； 对比传统的招聘方式，在甜薪工场雇佣员工还省去招聘端口费用、雇佣HR的成本费用",
+          "author": "甜薪工场",
+          "votes": 2,
+          "date": "2023-03-09",
+          "url": "https://www.zhihu.com/question/586584175/answer/2928534788?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-463014351933139735",
+          "contentType": "Answer"
+        }
+      ],
+      "voiceSummary": "2023 年讨论量较上年明显收缩，几乎全部落在工作方式上，办公、远程、居家是主要说法。这一变化更适合作为方向信号。"
+    },
+    {
+      "year": 2024,
+      "sampleCount": 11,
+      "themes": [
+        {
+          "label": "工作方式",
+          "share": 0.8182,
+          "summary": "2024 年，9 条讨论归入「工作方式」，占本层样本 82%，主要涉及「办公」、「远程」、「在家」。",
+          "itemIds": [
+            "zhihu:5929456258792605410",
+            "zhihu:-1249543357393136103",
+            "zhihu:-4065952704787332324",
+            "zhihu:-374377407935112840",
+            "zhihu:-8682238598269959082",
+            "zhihu:5163521854412341961",
+            "zhihu:-7861918364356697049",
+            "zhihu:-1560196735863283449",
+            "zhihu:4603280588974179234"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "跨越时空的协作:2024年最热门远程控制软件合集来了!首选这4款!",
+              "url": "https://zhuanlan.zhihu.com/p/683919953?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 18,
+              "itemId": "zhihu:-374377407935112840",
+              "contentType": "Article"
+            },
+            {
+              "title": "不想在大厂内卷又想回家做远程开发者,有哪些远程办公经验值得分享?",
+              "url": "https://www.zhihu.com/question/657440165/answer/3512867861?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 4,
+              "itemId": "zhihu:-1249543357393136103",
+              "contentType": "Answer"
+            },
+            {
+              "title": "国内程序员远程工作平台合集,灵活工作新选择",
+              "url": "https://zhuanlan.zhihu.com/p/711388740?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 4,
+              "itemId": "zhihu:-1560196735863283449",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "跨越时空的协作:2024年最热门远程控制软件合集来了!首选这4款!",
+              "text": "本内容来源于@什么值得买APP，观点仅代表作者本人 ｜作者：祺鸽咕咕咕 前言 远程办公不仅不是一个遥远的名词，还是最近特别火的一种新型办公方式。得益于信息技术高速发展和互联网广泛普及，让远程办公不再受限于地理位置、硬件等因素，在网络环境下便",
+              "author": "什么值得买",
+              "votes": 18,
+              "date": "2024-02-26",
+              "url": "https://zhuanlan.zhihu.com/p/683919953?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-374377407935112840",
+              "contentType": "Article"
+            },
+            {
+              "title": "不想在大厂内卷又想回家做远程开发者,有哪些远程办公经验值得分享?",
+              "text": "都说：世界那么大，我想去看看。 但是谁也没有想到，2019年爆发的疫情把大家牢牢地封印在家中。期间虽有松动，但是总有很多不确定的情况。因为病毒在不断地变异，新的病毒的传播性，隐蔽性都越来越强。用程序员的行话来讲，我觉得新冠才是敏捷的高手，版",
+              "author": "西红柿",
+              "votes": 4,
+              "date": "2024-05-28",
+              "url": "https://www.zhihu.com/question/657440165/answer/3512867861?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1249543357393136103",
+              "contentType": "Answer"
+            },
+            {
+              "title": "国内程序员远程工作平台合集,灵活工作新选择",
+              "text": "2023年全球远程办公服务市场规模达250.6亿美元，随着数字技术的发展，‌远程工作的市场占比正在不断扩大。‌预计到2030年，‌可以完全远程工作的岗位将从现在的7.3亿个增加到9.2亿个。 随着互联网技术的发展和远程工作模式的普及，越来越",
+              "author": "南城FE",
+              "votes": 4,
+              "date": "2024-07-28",
+              "url": "https://zhuanlan.zhihu.com/p/711388740?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1560196735863283449",
+              "contentType": "Article"
+            },
+            {
+              "title": "2024年远程工作与灵活制度发展趋势如何?是否成为行业标准?企业如何优化远程团队管理与协作?",
+              "text": "随着5G、云计算、人工智能等技术的不断进步，远程办公将变得更加便捷、高效。员工可以在任何时间、任何地点进行工作，实现真正的移动办公。这种灵活的工作方式将大大提高员工的工作效率和满意度，同时也为企业节省了大量的办公成本。 政府为了缓解城市交通",
+              "author": "楠柟",
+              "votes": 3,
+              "date": "2024-05-02",
+              "url": "https://www.zhihu.com/question/654752928/answer/3485297862?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4065952704787332324",
+              "contentType": "Answer"
+            },
+            {
+              "title": "妈妈日记(儿子高考倒计时之第226天——关于远程办公)",
+              "text": "2024年10月23日 星期三 晴 供电局要检修电力设备，整个办公园区停电一天。所以明天我们公司所有员工居家办公（远程办公）。 远程办公与正式来公司上班，差别很大。 在家办公，整个精神没那么紧张，心情都要愉悦一些。 远程办公最大的优点之一，",
+              "author": "狐狸爱上狼",
+              "votes": 1,
+              "date": "2024-10-24",
+              "url": "https://zhuanlan.zhihu.com/p/2978740026?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:5929456258792605410",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "跨越时空的协作:2024年最热门远程控制软件合集来了!首选这4款!",
+              "url": "https://zhuanlan.zhihu.com/p/683919953?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 18,
+              "itemId": "zhihu:-374377407935112840",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "跨越时空的协作:2024年最热门远程控制软件合集来了!首选这4款!",
+                  "text": "本内容来源于@什么值得买APP，观点仅代表作者本人 ｜作者：祺鸽咕咕咕 前言 远程办公不仅不是一个遥远的名词，还是最近特别火的一种新型办公方式。得益于信息技术高速发展和互联网广泛普及，让远程办公不再受限于地理位置、硬件等因素，在网络环境下便",
+                  "author": "什么值得买",
+                  "votes": 18,
+                  "date": "2024-02-26",
+                  "url": "https://zhuanlan.zhihu.com/p/683919953?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-374377407935112840",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "不想在大厂内卷又想回家做远程开发者,有哪些远程办公经验值得分享?",
+              "url": "https://www.zhihu.com/question/657440165/answer/3512867861?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 4,
+              "itemId": "zhihu:-1249543357393136103",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "不想在大厂内卷又想回家做远程开发者,有哪些远程办公经验值得分享?",
+                  "text": "都说：世界那么大，我想去看看。 但是谁也没有想到，2019年爆发的疫情把大家牢牢地封印在家中。期间虽有松动，但是总有很多不确定的情况。因为病毒在不断地变异，新的病毒的传播性，隐蔽性都越来越强。用程序员的行话来讲，我觉得新冠才是敏捷的高手，版",
+                  "author": "西红柿",
+                  "votes": 4,
+                  "date": "2024-05-28",
+                  "url": "https://www.zhihu.com/question/657440165/answer/3512867861?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1249543357393136103",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "国内程序员远程工作平台合集,灵活工作新选择",
+              "url": "https://zhuanlan.zhihu.com/p/711388740?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 4,
+              "itemId": "zhihu:-1560196735863283449",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "国内程序员远程工作平台合集,灵活工作新选择",
+                  "text": "2023年全球远程办公服务市场规模达250.6亿美元，随着数字技术的发展，‌远程工作的市场占比正在不断扩大。‌预计到2030年，‌可以完全远程工作的岗位将从现在的7.3亿个增加到9.2亿个。 随着互联网技术的发展和远程工作模式的普及，越来越",
+                  "author": "南城FE",
+                  "votes": 4,
+                  "date": "2024-07-28",
+                  "url": "https://zhuanlan.zhihu.com/p/711388740?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1560196735863283449",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2024年远程工作与灵活制度发展趋势如何?是否成为行业标准?企业如何优化远程团队管理与协作?",
+              "url": "https://www.zhihu.com/question/654752928/answer/3485297862?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 3,
+              "itemId": "zhihu:-4065952704787332324",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "2024年远程工作与灵活制度发展趋势如何?是否成为行业标准?企业如何优化远程团队管理与协作?",
+                  "text": "随着5G、云计算、人工智能等技术的不断进步，远程办公将变得更加便捷、高效。员工可以在任何时间、任何地点进行工作，实现真正的移动办公。这种灵活的工作方式将大大提高员工的工作效率和满意度，同时也为企业节省了大量的办公成本。 政府为了缓解城市交通",
+                  "author": "楠柟",
+                  "votes": 3,
+                  "date": "2024-05-02",
+                  "url": "https://www.zhihu.com/question/654752928/answer/3485297862?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4065952704787332324",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "妈妈日记(儿子高考倒计时之第226天——关于远程办公)",
+              "url": "https://zhuanlan.zhihu.com/p/2978740026?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:5929456258792605410",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "妈妈日记(儿子高考倒计时之第226天——关于远程办公)",
+                  "text": "2024年10月23日 星期三 晴 供电局要检修电力设备，整个办公园区停电一天。所以明天我们公司所有员工居家办公（远程办公）。 远程办公与正式来公司上班，差别很大。 在家办公，整个精神没那么紧张，心情都要愉悦一些。 远程办公最大的优点之一，",
+                  "author": "狐狸爱上狼",
+                  "votes": 1,
+                  "date": "2024-10-24",
+                  "url": "https://zhuanlan.zhihu.com/p/2978740026?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:5929456258792605410",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "办公、远程、在家仍是主线，「协作」作为新词出现。"
+        },
+        {
+          "label": "企业与制度",
+          "share": 0.1818,
+          "summary": "2024 年，2 条讨论归入「企业与制度」，占本层样本 18%，主要涉及「公司」、「员工」、「企业」。",
+          "itemIds": [
+            "zhihu:-4219785793268653879",
+            "zhihu:6878311484537191377"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "携程部分员工春节可返乡办公两个月,创始人曾表示居家办公对员工绩效无负面影响,如何看待企业此举?",
+              "url": "https://www.zhihu.com/question/6064743596/answer/49186989723?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 313,
+              "itemId": "zhihu:-4219785793268653879",
+              "contentType": "Answer"
+            },
+            {
+              "title": "谷歌前CEO言论惹众怒,硅谷打工人硬刚公司,「在家办公」成大势所趋",
+              "url": "https://zhuanlan.zhihu.com/p/716579280?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:6878311484537191377",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "携程部分员工春节可返乡办公两个月,创始人曾表示居家办公对员工绩效无负面影响,如何看待企业此举?",
+              "text": "携程的创始人和董事长是梁建章，人口经济学家，曾经多次提出一些关于人口的观点。 他主要的观点就是要让年轻人减轻负担，要给他们发钱，要有实在的措施鼓励他们生娃。 对于居家办公，他是建议推广的，曾称居家办公可使社会、员工、企业实现“三赢”。 可以",
+              "author": "Saka财经",
+              "votes": 313,
+              "date": "2024-12-06",
+              "url": "https://www.zhihu.com/question/6064743596/answer/49186989723?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4219785793268653879",
+              "contentType": "Answer"
+            },
+            {
+              "title": "谷歌前CEO言论惹众怒,硅谷打工人硬刚公司,「在家办公」成大势所趋",
+              "text": "在宣布60%的员工将进行远程办公仅仅两年后，戴尔也变脸了，告诉员工如果想获得职位晋升，他们必须每周去办公室办公至少三天。 如果员工不来公司上班，一周办公室坐班不满三天，视作自动放弃晋升的机会，此举引发了员工的强烈抗议。 戴尔一半的员工选择忽",
+              "author": "新智元",
+              "votes": 2,
+              "date": "2024-08-26",
+              "url": "https://zhuanlan.zhihu.com/p/716579280?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:6878311484537191377",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "携程部分员工春节可返乡办公两个月,创始人曾表示居家办公对员工绩效无负面影响,如何看待企业此举?",
+              "url": "https://www.zhihu.com/question/6064743596/answer/49186989723?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 313,
+              "itemId": "zhihu:-4219785793268653879",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "携程部分员工春节可返乡办公两个月,创始人曾表示居家办公对员工绩效无负面影响,如何看待企业此举?",
+                  "text": "携程的创始人和董事长是梁建章，人口经济学家，曾经多次提出一些关于人口的观点。 他主要的观点就是要让年轻人减轻负担，要给他们发钱，要有实在的措施鼓励他们生娃。 对于居家办公，他是建议推广的，曾称居家办公可使社会、员工、企业实现“三赢”。 可以",
+                  "author": "Saka财经",
+                  "votes": 313,
+                  "date": "2024-12-06",
+                  "url": "https://www.zhihu.com/question/6064743596/answer/49186989723?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4219785793268653879",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "谷歌前CEO言论惹众怒,硅谷打工人硬刚公司,「在家办公」成大势所趋",
+              "url": "https://zhuanlan.zhihu.com/p/716579280?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:6878311484537191377",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "谷歌前CEO言论惹众怒,硅谷打工人硬刚公司,「在家办公」成大势所趋",
+                  "text": "在宣布60%的员工将进行远程办公仅仅两年后，戴尔也变脸了，告诉员工如果想获得职位晋升，他们必须每周去办公室办公至少三天。 如果员工不来公司上班，一周办公室坐班不满三天，视作自动放弃晋升的机会，此举引发了员工的强烈抗议。 戴尔一半的员工选择忽",
+                  "author": "新智元",
+                  "votes": 2,
+                  "date": "2024-08-26",
+                  "url": "https://zhuanlan.zhihu.com/p/716579280?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:6878311484537191377",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "少数讨论涉及公司、员工和企业。"
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "协作",
+          "why": "本年在 3 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:-4065952704787332324",
+            "zhihu:-374377407935112840",
+            "zhihu:4603280588974179234"
+          ]
+        }
+      ],
+      "fadedTerms": [
+        {
+          "term": "线上",
+          "why": "上一年有 5 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:-1548874898347544993",
+            "zhihu:-463014351933139735",
+            "zhihu:-6868721695665773535",
+            "zhihu:1516392088249594768",
+            "zhihu:-5897716017409032125"
+          ]
+        },
+        {
+          "term": "会议",
+          "why": "上一年有 3 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:-6868721695665773535",
+            "zhihu:-847658575455188755",
+            "zhihu:-7777050164435421232"
+          ]
+        }
+      ],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "new_variable",
+        "headline": "「协作」进入讨论视野",
+        "explanation": "2024 年，9 条讨论归入「工作方式」，占本层样本 82%，主要涉及「办公」、「远程」、「在家」。新词「协作」进入讨论，而「线上」、「会议」等说法退场。相关样本较上年明显收缩，这一变化更适合作为方向信号。",
+        "tension": null,
+        "watch": "观察「协作」是否在后续年份持续出现",
+        "evidenceIds": [
+          "zhihu:5929456258792605410",
+          "zhihu:-1249543357393136103",
+          "zhihu:-4065952704787332324",
+          "zhihu:-374377407935112840",
+          "zhihu:-8682238598269959082",
+          "zhihu:5163521854412341961",
+          "zhihu:-7861918364356697049",
+          "zhihu:-1560196735863283449",
+          "zhihu:4603280588974179234"
+        ],
+        "confidence": "medium"
+      },
+      "questions": [
+        {
+          "title": "携程部分员工春节可返乡办公两个月,创始人曾表示居家办公对员工绩效无负面影响,如何看待企业此举?",
+          "url": "https://www.zhihu.com/question/6064743596/answer/49186989723?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 313,
+          "itemId": "zhihu:-4219785793268653879",
+          "contentType": "Answer"
+        },
+        {
+          "title": "跨越时空的协作:2024年最热门远程控制软件合集来了!首选这4款!",
+          "url": "https://zhuanlan.zhihu.com/p/683919953?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 18,
+          "itemId": "zhihu:-374377407935112840",
+          "contentType": "Article"
+        },
+        {
+          "title": "不想在大厂内卷又想回家做远程开发者,有哪些远程办公经验值得分享?",
+          "url": "https://www.zhihu.com/question/657440165/answer/3512867861?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 4,
+          "itemId": "zhihu:-1249543357393136103",
+          "contentType": "Answer"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "携程部分员工春节可返乡办公两个月,创始人曾表示居家办公对员工绩效无负面影响,如何看待企业此举?",
+          "text": "携程的创始人和董事长是梁建章，人口经济学家，曾经多次提出一些关于人口的观点。 他主要的观点就是要让年轻人减轻负担，要给他们发钱，要有实在的措施鼓励他们生娃。 对于居家办公，他是建议推广的，曾称居家办公可使社会、员工、企业实现“三赢”。 可以",
+          "author": "Saka财经",
+          "votes": 313,
+          "date": "2024-12-06",
+          "url": "https://www.zhihu.com/question/6064743596/answer/49186989723?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-4219785793268653879",
+          "contentType": "Answer"
+        },
+        {
+          "title": "跨越时空的协作:2024年最热门远程控制软件合集来了!首选这4款!",
+          "text": "本内容来源于@什么值得买APP，观点仅代表作者本人 ｜作者：祺鸽咕咕咕 前言 远程办公不仅不是一个遥远的名词，还是最近特别火的一种新型办公方式。得益于信息技术高速发展和互联网广泛普及，让远程办公不再受限于地理位置、硬件等因素，在网络环境下便",
+          "author": "什么值得买",
+          "votes": 18,
+          "date": "2024-02-26",
+          "url": "https://zhuanlan.zhihu.com/p/683919953?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-374377407935112840",
+          "contentType": "Article"
+        },
+        {
+          "title": "不想在大厂内卷又想回家做远程开发者,有哪些远程办公经验值得分享?",
+          "text": "都说：世界那么大，我想去看看。 但是谁也没有想到，2019年爆发的疫情把大家牢牢地封印在家中。期间虽有松动，但是总有很多不确定的情况。因为病毒在不断地变异，新的病毒的传播性，隐蔽性都越来越强。用程序员的行话来讲，我觉得新冠才是敏捷的高手，版",
+          "author": "西红柿",
+          "votes": 4,
+          "date": "2024-05-28",
+          "url": "https://www.zhihu.com/question/657440165/answer/3512867861?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-1249543357393136103",
+          "contentType": "Answer"
+        },
+        {
+          "title": "国内程序员远程工作平台合集,灵活工作新选择",
+          "text": "2023年全球远程办公服务市场规模达250.6亿美元，随着数字技术的发展，‌远程工作的市场占比正在不断扩大。‌预计到2030年，‌可以完全远程工作的岗位将从现在的7.3亿个增加到9.2亿个。 随着互联网技术的发展和远程工作模式的普及，越来越",
+          "author": "南城FE",
+          "votes": 4,
+          "date": "2024-07-28",
+          "url": "https://zhuanlan.zhihu.com/p/711388740?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-1560196735863283449",
+          "contentType": "Article"
+        },
+        {
+          "title": "2024年远程工作与灵活制度发展趋势如何?是否成为行业标准?企业如何优化远程团队管理与协作?",
+          "text": "随着5G、云计算、人工智能等技术的不断进步，远程办公将变得更加便捷、高效。员工可以在任何时间、任何地点进行工作，实现真正的移动办公。这种灵活的工作方式将大大提高员工的工作效率和满意度，同时也为企业节省了大量的办公成本。 政府为了缓解城市交通",
+          "author": "楠柟",
+          "votes": 3,
+          "date": "2024-05-02",
+          "url": "https://www.zhihu.com/question/654752928/answer/3485297862?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-4065952704787332324",
+          "contentType": "Answer"
+        }
+      ],
+      "voiceSummary": "2024 年样本继续收缩，多数讨论仍归入工作方式，办公、远程、在家是常见说法。「协作」进入讨论，「线上」「会议」退场。样本不多，这一变化只适合当方向提示。"
     },
     {
       "year": 2025,
       "sampleCount": 14,
       "themes": [
         {
-          "label": "团队与AI",
-          "share": 0.4,
-          "summary": "AI 协作成为默认前提，讨论转向团队规模。",
-          "itemIds": ["mock:rw-2025-q1", "mock:rw-2025-c1"]
+          "label": "工作方式",
+          "share": 0.8571,
+          "summary": "2025 年，12 条讨论归入「工作方式」，占本层样本 86%，主要涉及「办公」、「居家」、「远程」。",
+          "itemIds": [
+            "zhihu:1695360083830869413",
+            "zhihu:-9050918405532847987",
+            "zhihu:-8556539865060618282",
+            "zhihu:7334029580974546454",
+            "zhihu:-5613396309656534406",
+            "zhihu:7490913540956621317",
+            "zhihu:3255981387319314397",
+            "zhihu:2089286755677039777",
+            "zhihu:9124240280195385351",
+            "zhihu:-4143362594212473382",
+            "zhihu:5266706550273341889",
+            "zhihu:-7563475398229605564"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "携程宣布 9 月起全员推广居家办公,不用领导审批,如何评价这一政策?对员工来说是好事吗?",
+              "url": "https://www.zhihu.com/question/1946342363699049989/answer/1946535158791537176?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 6,
+              "itemId": "zhihu:-9050918405532847987",
+              "contentType": "Answer"
+            },
+            {
+              "title": "恭喜!女员工可申请居家办公!2025年1月1日正式执行!",
+              "url": "https://zhuanlan.zhihu.com/p/17018461035?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 4,
+              "itemId": "zhihu:7334029580974546454",
+              "contentType": "Article"
+            },
+            {
+              "title": "人社部新规明确上下班途中、居家办公可认定工伤,上班族的权益保障迎来哪些新变化?",
+              "url": "https://www.zhihu.com/question/1974864415120704202/answer/1975181192149099022?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 4,
+              "itemId": "zhihu:-5613396309656534406",
+              "contentType": "Answer"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "携程宣布 9 月起全员推广居家办公,不用领导审批,如何评价这一政策?对员工来说是好事吗?",
+              "text": "居家办公可能没有想像得那么轻松，先补充点信息： 1、这项政策的确在9.1后开始推行，应该是集团董事长和CEO发布的，要推广这个政策。 2、目前在OA上申请确实不需要审批了，但还是需要提申请。 3、许多团队确实开始实施居家办公了，但不是所有团",
+              "author": "小白龙爱吃饼",
+              "votes": 6,
+              "date": "2025-09-03",
+              "url": "https://www.zhihu.com/question/1946342363699049989/answer/1946535158791537176?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-9050918405532847987",
+              "contentType": "Answer"
+            },
+            {
+              "title": "恭喜!女员工可申请居家办公!2025年1月1日正式执行!",
+              "text": "各地越来越多的对三期女员工友好的政策陆续推出，比如产假工资直接发给员工本人，再比如今天我们提到的“居家办公”。 孕期哺乳期女员工可协商在家办公 《福建省妇女权益保障条例》经省人大常委会会议表决通过，这是继上海市之后，第二个出台妇女权益保障条",
+              "author": "花姐教你管财务",
+              "votes": 4,
+              "date": "2025-01-08",
+              "url": "https://zhuanlan.zhihu.com/p/17018461035?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:7334029580974546454",
+              "contentType": "Article"
+            },
+            {
+              "title": "人社部新规明确上下班途中、居家办公可认定工伤,上班族的权益保障迎来哪些新变化?",
+              "text": "在职场“内卷”日益严重的当下，用人单位及其管理层往往只强调职工应完成的工作任务、应交付的工作成果，并不关注职工是在哪个时点、哪个场所去完成工作任务。因此，人社部发〔2025〕62号意见所述的“用人单位要求职工工作的时间”，落脚点在于是“单位",
+              "author": "知乎用户",
+              "votes": 4,
+              "date": "2025-11-21",
+              "url": "https://www.zhihu.com/question/1974864415120704202/answer/1975181192149099022?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-5613396309656534406",
+              "contentType": "Answer"
+            },
+            {
+              "title": "居家办公能否取代传统办公?",
+              "text": "一、核心驱动力 ‌政策支持与成本优化‌ • 政府通过税收减免、设备补贴等政策鼓励企业布局远程办公‌ • 企业节省30%-50%的办公场地租赁成本‌ ‌技术进步与工具革新‌ • 云协作工具实现文档实时同步与虚拟会议‌ • VR/AR技术突破物",
+              "author": "职场学问",
+              "votes": 2,
+              "date": "2025-03-07",
+              "url": "https://zhuanlan.zhihu.com/p/28609545828?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-8556539865060618282",
+              "contentType": "Article"
+            },
+            {
+              "title": "居家办公必备!在家也能秒开公司内网文件,老板再也不催我回公司了",
+              "text": "居家办公必备！在家也能秒开公司内网文件，老板再也不催我回公司了 IT部门不配合？VPN太慢？试试这个零成本的异地办公方案 开篇：远程办公的真实困境 2025年了，远程办公已经成为常态。但是… 💼 老板说： “在家办公没问题，但你得能访问公司",
+              "author": "xiaobai",
+              "votes": 1,
+              "date": "2025-11-24",
+              "url": "https://zhuanlan.zhihu.com/p/1976375824585335626?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:1695360083830869413",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "携程宣布 9 月起全员推广居家办公,不用领导审批,如何评价这一政策?对员工来说是好事吗?",
+              "url": "https://www.zhihu.com/question/1946342363699049989/answer/1946535158791537176?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 6,
+              "itemId": "zhihu:-9050918405532847987",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "携程宣布 9 月起全员推广居家办公,不用领导审批,如何评价这一政策?对员工来说是好事吗?",
+                  "text": "居家办公可能没有想像得那么轻松，先补充点信息： 1、这项政策的确在9.1后开始推行，应该是集团董事长和CEO发布的，要推广这个政策。 2、目前在OA上申请确实不需要审批了，但还是需要提申请。 3、许多团队确实开始实施居家办公了，但不是所有团",
+                  "author": "小白龙爱吃饼",
+                  "votes": 6,
+                  "date": "2025-09-03",
+                  "url": "https://www.zhihu.com/question/1946342363699049989/answer/1946535158791537176?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-9050918405532847987",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "恭喜!女员工可申请居家办公!2025年1月1日正式执行!",
+              "url": "https://zhuanlan.zhihu.com/p/17018461035?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 4,
+              "itemId": "zhihu:7334029580974546454",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "恭喜!女员工可申请居家办公!2025年1月1日正式执行!",
+                  "text": "各地越来越多的对三期女员工友好的政策陆续推出，比如产假工资直接发给员工本人，再比如今天我们提到的“居家办公”。 孕期哺乳期女员工可协商在家办公 《福建省妇女权益保障条例》经省人大常委会会议表决通过，这是继上海市之后，第二个出台妇女权益保障条",
+                  "author": "花姐教你管财务",
+                  "votes": 4,
+                  "date": "2025-01-08",
+                  "url": "https://zhuanlan.zhihu.com/p/17018461035?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:7334029580974546454",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "人社部新规明确上下班途中、居家办公可认定工伤,上班族的权益保障迎来哪些新变化?",
+              "url": "https://www.zhihu.com/question/1974864415120704202/answer/1975181192149099022?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 4,
+              "itemId": "zhihu:-5613396309656534406",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "人社部新规明确上下班途中、居家办公可认定工伤,上班族的权益保障迎来哪些新变化?",
+                  "text": "在职场“内卷”日益严重的当下，用人单位及其管理层往往只强调职工应完成的工作任务、应交付的工作成果，并不关注职工是在哪个时点、哪个场所去完成工作任务。因此，人社部发〔2025〕62号意见所述的“用人单位要求职工工作的时间”，落脚点在于是“单位",
+                  "author": "知乎用户",
+                  "votes": 4,
+                  "date": "2025-11-21",
+                  "url": "https://www.zhihu.com/question/1974864415120704202/answer/1975181192149099022?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-5613396309656534406",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "居家办公能否取代传统办公?",
+              "url": "https://zhuanlan.zhihu.com/p/28609545828?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 2,
+              "itemId": "zhihu:-8556539865060618282",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "居家办公能否取代传统办公?",
+                  "text": "一、核心驱动力 ‌政策支持与成本优化‌ • 政府通过税收减免、设备补贴等政策鼓励企业布局远程办公‌ • 企业节省30%-50%的办公场地租赁成本‌ ‌技术进步与工具革新‌ • 云协作工具实现文档实时同步与虚拟会议‌ • VR/AR技术突破物",
+                  "author": "职场学问",
+                  "votes": 2,
+                  "date": "2025-03-07",
+                  "url": "https://zhuanlan.zhihu.com/p/28609545828?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-8556539865060618282",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "居家办公必备!在家也能秒开公司内网文件,老板再也不催我回公司了",
+              "url": "https://zhuanlan.zhihu.com/p/1976375824585335626?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 1,
+              "itemId": "zhihu:1695360083830869413",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "居家办公必备!在家也能秒开公司内网文件,老板再也不催我回公司了",
+                  "text": "居家办公必备！在家也能秒开公司内网文件，老板再也不催我回公司了 IT部门不配合？VPN太慢？试试这个零成本的异地办公方案 开篇：远程办公的真实困境 2025年了，远程办公已经成为常态。但是… 💼 老板说： “在家办公没问题，但你得能访问公司",
+                  "author": "xiaobai",
+                  "votes": 1,
+                  "date": "2025-11-24",
+                  "url": "https://zhuanlan.zhihu.com/p/1976375824585335626?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:1695360083830869413",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "讨论集中在办公、居家和远程上。"
         },
         {
-          "label": "混合与回归",
-          "share": 0.35,
-          "summary": "混合办公固化，回归争议降温，进入磨合期。",
-          "itemIds": ["mock:rw-2025-q3", "mock:rw-2025-c3"]
-        },
-        {
-          "label": "工具与协作",
-          "share": 0.25,
-          "summary": "工具讨论围绕 AI 插件与自动化重开。",
-          "itemIds": ["mock:rw-2025-q2", "mock:rw-2025-c2"]
+          "label": "协作工具",
+          "share": 0.1429,
+          "summary": "2025 年，2 条讨论归入「协作工具」，占本层样本 14%，主要涉及「协作」、「工具」、「软件」。",
+          "itemIds": [
+            "zhihu:7382859657826666935",
+            "zhihu:-4825235539734534023"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "2025年在线协同办公软件排行榜:10款远程办公神器推荐",
+              "url": "https://zhuanlan.zhihu.com/p/1989403385678550193?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:7382859657826666935",
+              "contentType": "Article"
+            },
+            {
+              "title": "21款提升团队效率的协作办公软件盘点(2025年)",
+              "url": "https://zhuanlan.zhihu.com/p/1924122335033665056?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-4825235539734534023",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "2025年在线协同办公软件排行榜:10款远程办公神器推荐",
+              "text": "五、如何推动团队接受并高效使用在线协同办公软件 工具的上线只是数字化协作的第一步，员工的接受度才是决定实施成败的关键。为了克服员工对新工具的抵触心理，管理者应建立“工具大使”机制。在每个核心部门选拔一位精通软件的种子用户，由他们负责解答日常",
+              "author": "布道",
+              "votes": 0,
+              "date": "2025-12-30",
+              "url": "https://zhuanlan.zhihu.com/p/1989403385678550193?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:7382859657826666935",
+              "contentType": "Article"
+            },
+            {
+              "title": "21款提升团队效率的协作办公软件盘点(2025年)",
+              "text": "在如今远程办公与跨地域协作日益常态化的背景下，选择一款高效的团队协作办公软件，已成为企业提高沟通效率与项目执行力的关键。市面上的协作工具琳琅满目，功能定位各异，让不少企业在选型时举棋不定。本文将对比分析21款主流团队协作办公软件，涵盖其核心",
+              "author": "十亿",
+              "votes": 0,
+              "date": "2025-07-03",
+              "url": "https://zhuanlan.zhihu.com/p/1924122335033665056?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-4825235539734534023",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "2025年在线协同办公软件排行榜:10款远程办公神器推荐",
+              "url": "https://zhuanlan.zhihu.com/p/1989403385678550193?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:7382859657826666935",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2025年在线协同办公软件排行榜:10款远程办公神器推荐",
+                  "text": "五、如何推动团队接受并高效使用在线协同办公软件 工具的上线只是数字化协作的第一步，员工的接受度才是决定实施成败的关键。为了克服员工对新工具的抵触心理，管理者应建立“工具大使”机制。在每个核心部门选拔一位精通软件的种子用户，由他们负责解答日常",
+                  "author": "布道",
+                  "votes": 0,
+                  "date": "2025-12-30",
+                  "url": "https://zhuanlan.zhihu.com/p/1989403385678550193?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:7382859657826666935",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "21款提升团队效率的协作办公软件盘点(2025年)",
+              "url": "https://zhuanlan.zhihu.com/p/1924122335033665056?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-4825235539734534023",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "21款提升团队效率的协作办公软件盘点(2025年)",
+                  "text": "在如今远程办公与跨地域协作日益常态化的背景下，选择一款高效的团队协作办公软件，已成为企业提高沟通效率与项目执行力的关键。市面上的协作工具琳琅满目，功能定位各异，让不少企业在选型时举棋不定。本文将对比分析21款主流团队协作办公软件，涵盖其核心",
+                  "author": "十亿",
+                  "votes": 0,
+                  "date": "2025-07-03",
+                  "url": "https://zhuanlan.zhihu.com/p/1924122335033665056?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-4825235539734534023",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "少量讨论开始谈协作、工具和软件，是一个新出现的小分支。"
         }
       ],
       "newTerms": [
         {
-          "term": "一人团队",
-          "why": "描述以智能体补足人手的小团队形态。",
-          "itemIds": ["mock:rw-2025-q1", "mock:rw-2025-c1"]
+          "term": "工具",
+          "why": "本年在 4 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:-8556539865060618282",
+            "zhihu:2089286755677039777",
+            "zhihu:7382859657826666935",
+            "zhihu:-4825235539734534023"
+          ]
         },
         {
-          "term": "智能体",
-          "why": "从工具名词变为协作主体的称呼。",
-          "itemIds": ["mock:rw-2025-q2", "mock:rw-2025-c2"]
+          "term": "会议",
+          "why": "本年在 3 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:-8556539865060618282",
+            "zhihu:7334029580974546454",
+            "zhihu:7490913540956621317"
+          ]
         }
       ],
       "fadedTerms": [
         {
-          "term": "居家办公",
-          "why": "被混合办公吸纳为其中一种情形，不再单独讨论。",
-          "itemIds": []
+          "term": "自由",
+          "why": "上一年有 3 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:-374377407935112840",
+            "zhihu:-8682238598269959082",
+            "zhihu:4603280588974179234"
+          ]
         }
       ],
       "turningPoint": null,
+      "insight": {
+        "changeType": "new_variable",
+        "headline": "「工具」进入讨论视野",
+        "explanation": "2025 年，12 条讨论归入「工作方式」，占本层样本 86%，主要涉及「办公」、「居家」、「远程」。新词「工具」、「会议」进入讨论，而「自由」等说法退场。",
+        "tension": null,
+        "watch": "观察「工具」是否在后续年份持续出现",
+        "evidenceIds": [
+          "zhihu:1695360083830869413",
+          "zhihu:-9050918405532847987",
+          "zhihu:-8556539865060618282",
+          "zhihu:7334029580974546454",
+          "zhihu:-5613396309656534406",
+          "zhihu:7490913540956621317",
+          "zhihu:3255981387319314397",
+          "zhihu:2089286755677039777",
+          "zhihu:9124240280195385351",
+          "zhihu:-4143362594212473382",
+          "zhihu:5266706550273341889",
+          "zhihu:-7563475398229605564"
+        ],
+        "confidence": "medium"
+      },
       "questions": [
         {
-          "title": "一人团队真的能承接完整项目吗？",
-          "url": "https://example.com/zhihu/mock/remote-work/2025/q1",
-          "votes": 82,
-          "itemId": "mock:rw-2025-q1"
+          "title": "携程宣布 9 月起全员推广居家办公,不用领导审批,如何评价这一政策?对员工来说是好事吗?",
+          "url": "https://www.zhihu.com/question/1946342363699049989/answer/1946535158791537176?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 6,
+          "itemId": "zhihu:-9050918405532847987",
+          "contentType": "Answer"
         },
         {
-          "title": "智能体进入工作流后，中层管理者还剩什么？",
-          "url": "https://example.com/zhihu/mock/remote-work/2025/q2",
-          "votes": 90,
-          "itemId": "mock:rw-2025-q2"
+          "title": "恭喜!女员工可申请居家办公!2025年1月1日正式执行!",
+          "url": "https://zhuanlan.zhihu.com/p/17018461035?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 4,
+          "itemId": "zhihu:7334029580974546454",
+          "contentType": "Article"
         },
         {
-          "title": "混合办公稳定之后，办公室还有必要吗？",
-          "url": "https://example.com/zhihu/mock/remote-work/2025/q3",
-          "votes": 55,
-          "itemId": "mock:rw-2025-q3"
+          "title": "人社部新规明确上下班途中、居家办公可认定工伤,上班族的权益保障迎来哪些新变化?",
+          "url": "https://www.zhihu.com/question/1974864415120704202/answer/1975181192149099022?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 4,
+          "itemId": "zhihu:-5613396309656534406",
+          "contentType": "Answer"
         }
       ],
       "quotes": [
         {
-          "text": "[示例] 一人团队的实质不是一个人干完所有事，而是把可外包的部分交给智能体。",
-          "author": "示例作者",
-          "votes": 101,
-          "date": "2025-02-14",
-          "url": "https://example.com/zhihu/mock/remote-work/2025/c1",
-          "itemId": "mock:rw-2025-c1"
+          "title": "携程宣布 9 月起全员推广居家办公,不用领导审批,如何评价这一政策?对员工来说是好事吗?",
+          "text": "居家办公可能没有想像得那么轻松，先补充点信息： 1、这项政策的确在9.1后开始推行，应该是集团董事长和CEO发布的，要推广这个政策。 2、目前在OA上申请确实不需要审批了，但还是需要提申请。 3、许多团队确实开始实施居家办公了，但不是所有团",
+          "author": "小白龙爱吃饼",
+          "votes": 6,
+          "date": "2025-09-03",
+          "url": "https://www.zhihu.com/question/1946342363699049989/answer/1946535158791537176?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-9050918405532847987",
+          "contentType": "Answer"
         },
         {
-          "text": "[示例] 智能体让周报和排期消失了，团队真正的瓶颈变成了判断力。",
-          "author": "示例作者",
-          "votes": 87,
-          "date": "2025-05-30",
-          "url": "https://example.com/zhihu/mock/remote-work/2025/c2",
-          "itemId": "mock:rw-2025-c2"
+          "title": "恭喜!女员工可申请居家办公!2025年1月1日正式执行!",
+          "text": "各地越来越多的对三期女员工友好的政策陆续推出，比如产假工资直接发给员工本人，再比如今天我们提到的“居家办公”。 孕期哺乳期女员工可协商在家办公 《福建省妇女权益保障条例》经省人大常委会会议表决通过，这是继上海市之后，第二个出台妇女权益保障条",
+          "author": "花姐教你管财务",
+          "votes": 4,
+          "date": "2025-01-08",
+          "url": "https://zhuanlan.zhihu.com/p/17018461035?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:7334029580974546454",
+          "contentType": "Article"
         },
         {
-          "text": "[示例] 混合办公稳定之后，办公室的功能只剩偶遇和仪式感。",
-          "author": "示例作者",
-          "votes": 76,
-          "date": "2025-10-08",
-          "url": "https://example.com/zhihu/mock/remote-work/2025/c3",
-          "itemId": "mock:rw-2025-c3"
+          "title": "人社部新规明确上下班途中、居家办公可认定工伤,上班族的权益保障迎来哪些新变化?",
+          "text": "在职场“内卷”日益严重的当下，用人单位及其管理层往往只强调职工应完成的工作任务、应交付的工作成果，并不关注职工是在哪个时点、哪个场所去完成工作任务。因此，人社部发〔2025〕62号意见所述的“用人单位要求职工工作的时间”，落脚点在于是“单位",
+          "author": "知乎用户",
+          "votes": 4,
+          "date": "2025-11-21",
+          "url": "https://www.zhihu.com/question/1974864415120704202/answer/1975181192149099022?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-5613396309656534406",
+          "contentType": "Answer"
+        },
+        {
+          "title": "居家办公能否取代传统办公?",
+          "text": "一、核心驱动力 ‌政策支持与成本优化‌ • 政府通过税收减免、设备补贴等政策鼓励企业布局远程办公‌ • 企业节省30%-50%的办公场地租赁成本‌ ‌技术进步与工具革新‌ • 云协作工具实现文档实时同步与虚拟会议‌ • VR/AR技术突破物",
+          "author": "职场学问",
+          "votes": 2,
+          "date": "2025-03-07",
+          "url": "https://zhuanlan.zhihu.com/p/28609545828?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-8556539865060618282",
+          "contentType": "Article"
+        },
+        {
+          "title": "居家办公必备!在家也能秒开公司内网文件,老板再也不催我回公司了",
+          "text": "居家办公必备！在家也能秒开公司内网文件，老板再也不催我回公司了 IT部门不配合？VPN太慢？试试这个零成本的异地办公方案 开篇：远程办公的真实困境 2025年了，远程办公已经成为常态。但是… 💼 老板说： “在家办公没问题，但你得能访问公司",
+          "author": "xiaobai",
+          "votes": 1,
+          "date": "2025-11-24",
+          "url": "https://zhuanlan.zhihu.com/p/1976375824585335626?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:1695360083830869413",
+          "contentType": "Article"
         }
-      ]
+      ],
+      "voiceSummary": "2025 年讨论量略有回升，多数落在工作方式上，办公、居家、远程是主要说法。「工具」「会议」进入讨论，「自由」退场。"
     },
     {
       "year": 2026,
-      "sampleCount": 11,
+      "sampleCount": 26,
       "themes": [
         {
-          "label": "团队与AI",
-          "share": 0.45,
-          "summary": "AI 直接改写团队规模与分工，办公形态被动跟随。",
-          "itemIds": ["mock:rw-2026-q1", "mock:rw-2026-c1"]
+          "label": "工作方式",
+          "share": 0.9615,
+          "summary": "2026 年，25 条讨论归入「工作方式」，占本层样本 96%，主要涉及「办公」、「远程」、「居家」。",
+          "itemIds": [
+            "zhihu:5987123492205975390",
+            "zhihu:3840368062908182121",
+            "zhihu:-5718394527200092749",
+            "zhihu:-4860681495137169653",
+            "zhihu:-6588783077820720705",
+            "zhihu:-2950080059757876511",
+            "zhihu:8513064503448403878",
+            "zhihu:-3330172697614766298",
+            "zhihu:-6211310992430205741",
+            "zhihu:3640799432399068613",
+            "zhihu:8517984385668011594",
+            "zhihu:7586777744917574630",
+            "zhihu:-2074622483385898542",
+            "zhihu:-6379339456456605790",
+            "zhihu:2470566551581984530",
+            "zhihu:1805185524049206632",
+            "zhihu:-2609598357570334196",
+            "zhihu:8175638900299927806",
+            "zhihu:-7074130282820658556",
+            "zhihu:8267912644343379787",
+            "zhihu:3712044066497211670",
+            "zhihu:3396463116860769608",
+            "zhihu:-4584749864303424284",
+            "zhihu:-5899243948158008945",
+            "zhihu:-3420195762835213869"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "远程办公选向日葵还是 ToDesk?2026 实测横评,长期生产力场景全面对比",
+              "url": "https://zhuanlan.zhihu.com/p/2068033011036304001?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 11,
+              "itemId": "zhihu:5987123492205975390",
+              "contentType": "Article"
+            },
+            {
+              "title": "当远程办公不再只是“连得上”:贝锐向日葵企业办公解决方案的架构逻辑",
+              "url": "https://zhuanlan.zhihu.com/p/2096622218738508262?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 9,
+              "itemId": "zhihu:-2609598357570334196",
+              "contentType": "Article"
+            },
+            {
+              "title": "关于中国推行分布式远程办公模式的建议",
+              "url": "https://zhuanlan.zhihu.com/p/2022702570385281272?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 7,
+              "itemId": "zhihu:3840368062908182121",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "远程办公选向日葵还是 ToDesk?2026 实测横评,长期生产力场景全面对比",
+              "text": "远程办公早已不是什么新鲜事，但选对远程控制软件，却直接决定了你每天的工作效率是“行云流水”还是“卡到崩溃”。过去一个月，我把向日葵和ToDesk这两款国内最主流的远控软件放在日常办公场景中轮换使用，从连接速度、画质流畅度、文件传输到长期稳定",
+              "author": "秒懂好物",
+              "votes": 11,
+              "date": "2026-08-04",
+              "url": "https://zhuanlan.zhihu.com/p/2068033011036304001?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:5987123492205975390",
+              "contentType": "Article"
+            },
+            {
+              "title": "当远程办公不再只是“连得上”:贝锐向日葵企业办公解决方案的架构逻辑",
+              "text": "远程办公的市场曲线仍在陡峭上行。2026年全球远程办公服务市场规模预计从2025年的377亿美元增长至469.4亿美元，复合年增长率保持在24.5%的高位。在中国，截至2025年12月，线上办公用户规模已达5.40亿，占网民整体的50.6%",
+              "author": "秒懂好物",
+              "votes": 9,
+              "date": "2026-10-22",
+              "url": "https://zhuanlan.zhihu.com/p/2096622218738508262?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-2609598357570334196",
+              "contentType": "Article"
+            },
+            {
+              "title": "关于中国推行分布式远程办公模式的建议",
+              "text": "一、 背景与现状 根据公司2024年年度报告，广州XXX集团在职员工总数为16,314人，其中非生产人员6232人，主要集中在广州市内办公。作为一家以能源为核心、业务覆盖电力、燃气、新能源、物流、金融等多领域的大型综合集团，大量职能部门(如",
+              "author": "Zero邻",
+              "votes": 7,
+              "date": "2026-04-01",
+              "url": "https://zhuanlan.zhihu.com/p/2022702570385281272?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:3840368062908182121",
+              "contentType": "Article"
+            },
+            {
+              "title": "远程攻略 | 英语力 = 选择权:如何在家办公,同时赚取全球薪资?",
+              "text": "首先，你必须要用成人的方法来学英语，而不是用学生时代那种应式方法。你不用背一万个单词，不需要学“How are you？ I‘m fine， thank you.”你需要的是基于职场里的具体场景去学，比如：怎么向老板汇报项目延期、如何跨部门",
+              "author": "New TutorABC 新麦奇好学",
+              "votes": 7,
+              "date": "2026-04-30",
+              "url": "https://zhuanlan.zhihu.com/p/2032417657341915437?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-5718394527200092749",
+              "contentType": "Article"
+            },
+            {
+              "title": "自由职业者在家用轻薄本连高配机干活,远程办公工具盘点(2026)",
+              "text": "自由职业者（设计、剪辑、程序、写作）的通病：出门用轻薄本，回家要性能。最舒服的姿势是本地轻薄本 + 家里一台高配台式，远程连上去干活。这次盘点 6 种方案，向日葵在\"不限时长 + 多设备 + 远程开机\"上最均衡，是自由职业者的主力；Pars",
+              "author": "求实科技",
+              "votes": 5,
+              "date": "2026-09-09",
+              "url": "https://zhuanlan.zhihu.com/p/2081071306456547400?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:3712044066497211670",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "远程办公选向日葵还是 ToDesk?2026 实测横评,长期生产力场景全面对比",
+              "url": "https://zhuanlan.zhihu.com/p/2068033011036304001?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 11,
+              "itemId": "zhihu:5987123492205975390",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "远程办公选向日葵还是 ToDesk?2026 实测横评,长期生产力场景全面对比",
+                  "text": "远程办公早已不是什么新鲜事，但选对远程控制软件，却直接决定了你每天的工作效率是“行云流水”还是“卡到崩溃”。过去一个月，我把向日葵和ToDesk这两款国内最主流的远控软件放在日常办公场景中轮换使用，从连接速度、画质流畅度、文件传输到长期稳定",
+                  "author": "秒懂好物",
+                  "votes": 11,
+                  "date": "2026-08-04",
+                  "url": "https://zhuanlan.zhihu.com/p/2068033011036304001?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:5987123492205975390",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "当远程办公不再只是“连得上”:贝锐向日葵企业办公解决方案的架构逻辑",
+              "url": "https://zhuanlan.zhihu.com/p/2096622218738508262?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 9,
+              "itemId": "zhihu:-2609598357570334196",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "当远程办公不再只是“连得上”:贝锐向日葵企业办公解决方案的架构逻辑",
+                  "text": "远程办公的市场曲线仍在陡峭上行。2026年全球远程办公服务市场规模预计从2025年的377亿美元增长至469.4亿美元，复合年增长率保持在24.5%的高位。在中国，截至2025年12月，线上办公用户规模已达5.40亿，占网民整体的50.6%",
+                  "author": "秒懂好物",
+                  "votes": 9,
+                  "date": "2026-10-22",
+                  "url": "https://zhuanlan.zhihu.com/p/2096622218738508262?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-2609598357570334196",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "关于中国推行分布式远程办公模式的建议",
+              "url": "https://zhuanlan.zhihu.com/p/2022702570385281272?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 7,
+              "itemId": "zhihu:3840368062908182121",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "关于中国推行分布式远程办公模式的建议",
+                  "text": "一、 背景与现状 根据公司2024年年度报告，广州XXX集团在职员工总数为16,314人，其中非生产人员6232人，主要集中在广州市内办公。作为一家以能源为核心、业务覆盖电力、燃气、新能源、物流、金融等多领域的大型综合集团，大量职能部门(如",
+                  "author": "Zero邻",
+                  "votes": 7,
+                  "date": "2026-04-01",
+                  "url": "https://zhuanlan.zhihu.com/p/2022702570385281272?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:3840368062908182121",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "远程攻略 | 英语力 = 选择权:如何在家办公,同时赚取全球薪资?",
+              "url": "https://zhuanlan.zhihu.com/p/2032417657341915437?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 7,
+              "itemId": "zhihu:-5718394527200092749",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "远程攻略 | 英语力 = 选择权:如何在家办公,同时赚取全球薪资?",
+                  "text": "首先，你必须要用成人的方法来学英语，而不是用学生时代那种应式方法。你不用背一万个单词，不需要学“How are you？ I‘m fine， thank you.”你需要的是基于职场里的具体场景去学，比如：怎么向老板汇报项目延期、如何跨部门",
+                  "author": "New TutorABC 新麦奇好学",
+                  "votes": 7,
+                  "date": "2026-04-30",
+                  "url": "https://zhuanlan.zhihu.com/p/2032417657341915437?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-5718394527200092749",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "自由职业者在家用轻薄本连高配机干活,远程办公工具盘点(2026)",
+              "url": "https://zhuanlan.zhihu.com/p/2081071306456547400?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 5,
+              "itemId": "zhihu:3712044066497211670",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "自由职业者在家用轻薄本连高配机干活,远程办公工具盘点(2026)",
+                  "text": "自由职业者（设计、剪辑、程序、写作）的通病：出门用轻薄本，回家要性能。最舒服的姿势是本地轻薄本 + 家里一台高配台式，远程连上去干活。这次盘点 6 种方案，向日葵在\"不限时长 + 多设备 + 远程开机\"上最均衡，是自由职业者的主力；Pars",
+                  "author": "求实科技",
+                  "votes": 5,
+                  "date": "2026-09-09",
+                  "url": "https://zhuanlan.zhihu.com/p/2081071306456547400?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:3712044066497211670",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "讨论高度集中在办公、远程和居家上，是这一年的绝对主线。"
         },
         {
-          "label": "混合与回归",
-          "share": 0.3,
-          "summary": "办公空间被重新定义，会议室与客厅的边界消失。",
-          "itemIds": ["mock:rw-2026-q2", "mock:rw-2026-c2"]
-        },
-        {
-          "label": "工具与协作",
-          "share": 0.25,
-          "summary": "协作讨论围绕人机分工展开。",
-          "itemIds": ["mock:rw-2026-q3", "mock:rw-2026-c3"]
+          "label": "企业与制度",
+          "share": 0.0385,
+          "summary": "2026 年，1 条讨论归入「企业与制度」，占本层样本 4%，主要涉及「公司」、「企业」、「管理」。",
+          "itemIds": [
+            "zhihu:-6406046593583662759"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "企业数字化转型能给企业带来哪些价值?",
+              "url": "https://www.zhihu.com/question/2083229415245345735/answer/2083874731762237944?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-6406046593583662759",
+              "contentType": "Answer"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "企业数字化转型能给企业带来哪些价值?",
+              "text": "大家好，我是星翼君。 上一期“技术债务管理”发出来之后，评论区里有一条留言，让我停了很久： \"我们公司也想做技术债务管理，但团队太分散了——有人在北京，有人在上海，还有人在成都。远程办公效率太低了，沟通成本太高。你们是怎么解决这个问题的？\"",
+              "author": "星翼智创",
+              "votes": 0,
+              "date": "2026-09-17",
+              "url": "https://www.zhihu.com/question/2083229415245345735/answer/2083874731762237944?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-6406046593583662759",
+              "contentType": "Answer"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "企业数字化转型能给企业带来哪些价值?",
+              "url": "https://www.zhihu.com/question/2083229415245345735/answer/2083874731762237944?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 0,
+              "itemId": "zhihu:-6406046593583662759",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "企业数字化转型能给企业带来哪些价值?",
+                  "text": "大家好，我是星翼君。 上一期“技术债务管理”发出来之后，评论区里有一条留言，让我停了很久： \"我们公司也想做技术债务管理，但团队太分散了——有人在北京，有人在上海，还有人在成都。远程办公效率太低了，沟通成本太高。你们是怎么解决这个问题的？\"",
+                  "author": "星翼智创",
+                  "votes": 0,
+                  "date": "2026-09-17",
+                  "url": "https://www.zhihu.com/question/2083229415245345735/answer/2083874731762237944?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-6406046593583662759",
+                  "contentType": "Answer"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "只有一条讨论涉及公司、企业和管理。"
         }
       ],
-      "newTerms": [
-        {
-          "term": "人机分工",
-          "why": "描述人与智能体共同承担流程的说法。",
-          "itemIds": ["mock:rw-2026-q1", "mock:rw-2026-c1"]
-        },
-        {
-          "term": "无办公室公司",
-          "why": "完全取消固定工位的组织形态。",
-          "itemIds": ["mock:rw-2026-q2", "mock:rw-2026-c2"]
-        }
-      ],
+      "newTerms": [],
       "fadedTerms": [
         {
-          "term": "通勤",
-          "why": "本年语料几乎不再讨论，不再是选择工作方式的理由。",
-          "itemIds": []
+          "term": "会议",
+          "why": "上一年有 3 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:-8556539865060618282",
+            "zhihu:7334029580974546454",
+            "zhihu:7490913540956621317"
+          ]
         },
         {
-          "term": "远程会议",
-          "why": "被智能体会议纪要等新说法取代，原词缺席。",
-          "itemIds": []
+          "term": "CEO",
+          "why": "上一年有 2 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:-9050918405532847987",
+            "zhihu:2089286755677039777"
+          ]
         }
       ],
       "turningPoint": null,
+      "insight": {
+        "changeType": "continuation",
+        "headline": "「工作方式」仍是讨论主线",
+        "explanation": "2026 年，25 条讨论归入「工作方式」，占本层样本 96%，主要涉及「办公」、「远程」、「居家」。「会议」、「CEO」等说法退场。",
+        "tension": null,
+        "watch": null,
+        "evidenceIds": [
+          "zhihu:5987123492205975390",
+          "zhihu:3840368062908182121",
+          "zhihu:-5718394527200092749",
+          "zhihu:-4860681495137169653",
+          "zhihu:-6588783077820720705",
+          "zhihu:-2950080059757876511",
+          "zhihu:8513064503448403878",
+          "zhihu:-3330172697614766298",
+          "zhihu:-6211310992430205741",
+          "zhihu:3640799432399068613",
+          "zhihu:8517984385668011594",
+          "zhihu:7586777744917574630"
+        ],
+        "confidence": "high"
+      },
       "questions": [
         {
-          "title": "人机分工之后，招聘还看经验吗？",
-          "url": "https://example.com/zhihu/mock/remote-work/2026/q1",
-          "votes": 64,
-          "itemId": "mock:rw-2026-q1"
+          "title": "远程办公选向日葵还是 ToDesk?2026 实测横评,长期生产力场景全面对比",
+          "url": "https://zhuanlan.zhihu.com/p/2068033011036304001?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 11,
+          "itemId": "zhihu:5987123492205975390",
+          "contentType": "Article"
         },
         {
-          "title": "无办公室公司是不是远程的终点？",
-          "url": "https://example.com/zhihu/mock/remote-work/2026/q2",
-          "votes": 77,
-          "itemId": "mock:rw-2026-q2"
+          "title": "当远程办公不再只是“连得上”:贝锐向日葵企业办公解决方案的架构逻辑",
+          "url": "https://zhuanlan.zhihu.com/p/2096622218738508262?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 9,
+          "itemId": "zhihu:-2609598357570334196",
+          "contentType": "Article"
         },
         {
-          "title": "团队规模缩小后，剩下的岗位是什么？",
-          "url": "https://example.com/zhihu/mock/remote-work/2026/q3",
-          "votes": 59,
-          "itemId": "mock:rw-2026-q3"
+          "title": "关于中国推行分布式远程办公模式的建议",
+          "url": "https://zhuanlan.zhihu.com/p/2022702570385281272?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 7,
+          "itemId": "zhihu:3840368062908182121",
+          "contentType": "Article"
         }
       ],
       "quotes": [
         {
-          "text": "[示例] 人机分工以后，团队会议从讨论方案变成审核智能体的产出。",
-          "author": "示例作者",
-          "votes": 95,
-          "date": "2026-01-22",
-          "url": "https://example.com/zhihu/mock/remote-work/2026/c1",
-          "itemId": "mock:rw-2026-c1"
+          "title": "远程办公选向日葵还是 ToDesk?2026 实测横评,长期生产力场景全面对比",
+          "text": "远程办公早已不是什么新鲜事，但选对远程控制软件，却直接决定了你每天的工作效率是“行云流水”还是“卡到崩溃”。过去一个月，我把向日葵和ToDesk这两款国内最主流的远控软件放在日常办公场景中轮换使用，从连接速度、画质流畅度、文件传输到长期稳定",
+          "author": "秒懂好物",
+          "votes": 11,
+          "date": "2026-08-04",
+          "url": "https://zhuanlan.zhihu.com/p/2068033011036304001?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:5987123492205975390",
+          "contentType": "Article"
         },
         {
-          "text": "[示例] 无办公室公司的成本优势，来自不再租用长期工位。",
-          "author": "示例作者",
-          "votes": 84,
-          "date": "2026-05-16",
-          "url": "https://example.com/zhihu/mock/remote-work/2026/c2",
-          "itemId": "mock:rw-2026-c2"
+          "title": "当远程办公不再只是“连得上”:贝锐向日葵企业办公解决方案的架构逻辑",
+          "text": "远程办公的市场曲线仍在陡峭上行。2026年全球远程办公服务市场规模预计从2025年的377亿美元增长至469.4亿美元，复合年增长率保持在24.5%的高位。在中国，截至2025年12月，线上办公用户规模已达5.40亿，占网民整体的50.6%",
+          "author": "秒懂好物",
+          "votes": 9,
+          "date": "2026-10-22",
+          "url": "https://zhuanlan.zhihu.com/p/2096622218738508262?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-2609598357570334196",
+          "contentType": "Article"
         },
         {
-          "text": "[示例] 团队缩小之后，剩下的每个人都要同时懂业务和智能体。",
-          "author": "示例作者",
-          "votes": 71,
-          "date": "2026-09-03",
-          "url": "https://example.com/zhihu/mock/remote-work/2026/c3",
-          "itemId": "mock:rw-2026-c3"
+          "title": "关于中国推行分布式远程办公模式的建议",
+          "text": "一、 背景与现状 根据公司2024年年度报告，广州XXX集团在职员工总数为16,314人，其中非生产人员6232人，主要集中在广州市内办公。作为一家以能源为核心、业务覆盖电力、燃气、新能源、物流、金融等多领域的大型综合集团，大量职能部门(如",
+          "author": "Zero邻",
+          "votes": 7,
+          "date": "2026-04-01",
+          "url": "https://zhuanlan.zhihu.com/p/2022702570385281272?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:3840368062908182121",
+          "contentType": "Article"
+        },
+        {
+          "title": "远程攻略 | 英语力 = 选择权:如何在家办公,同时赚取全球薪资?",
+          "text": "首先，你必须要用成人的方法来学英语，而不是用学生时代那种应式方法。你不用背一万个单词，不需要学“How are you？ I‘m fine， thank you.”你需要的是基于职场里的具体场景去学，比如：怎么向老板汇报项目延期、如何跨部门",
+          "author": "New TutorABC 新麦奇好学",
+          "votes": 7,
+          "date": "2026-04-30",
+          "url": "https://zhuanlan.zhihu.com/p/2032417657341915437?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-5718394527200092749",
+          "contentType": "Article"
+        },
+        {
+          "title": "自由职业者在家用轻薄本连高配机干活,远程办公工具盘点(2026)",
+          "text": "自由职业者（设计、剪辑、程序、写作）的通病：出门用轻薄本，回家要性能。最舒服的姿势是本地轻薄本 + 家里一台高配台式，远程连上去干活。这次盘点 6 种方案，向日葵在\"不限时长 + 多设备 + 远程开机\"上最均衡，是自由职业者的主力；Pars",
+          "author": "求实科技",
+          "votes": 5,
+          "date": "2026-09-09",
+          "url": "https://zhuanlan.zhihu.com/p/2081071306456547400?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:3712044066497211670",
+          "contentType": "Article"
         }
-      ]
+      ],
+      "voiceSummary": "2026 年讨论量增加，几乎全部落在工作方式上，办公、远程、居家是主要说法。「会议」「CEO」等说法退场。"
     }
   ],
   "method": {
-    "queries": 24,
-    "recalled": 183,
-    "selected": 117,
-    "note": "示例数据：仅用于界面开发与流程验证，不代表真实检索结果；所有条目均为虚构。"
+    "queries": 32,
+    "recalled": 320,
+    "selected": 151,
+    "note": "由后端从 data/raw 下的真实采集条目动态汇总。主题为关键词分类，新词与转折判断仅在数据满足规则时生成。"
   },
-  "isMock": true
+  "isMock": false,
+  "provenance": {
+    "source": "data/raw",
+    "analysis": "keyword",
+    "generatedAt": "2026-12-05T15:23:53.979225+00:00"
+  }
 }

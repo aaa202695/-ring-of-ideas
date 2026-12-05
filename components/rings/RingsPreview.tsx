@@ -529,7 +529,10 @@ export default function RingsPreview({ topic }: RingsPreviewProps) {
   const [selectedYear, setSelectedYear] = useState<number>(lastLayer.year);
   const [hoveredYear, setHoveredYear] = useState<number | null>(null);
   const [yearMenuOpen, setYearMenuOpen] = useState(false);
-  const [summaryVisible, setSummaryVisible] = useState(true);
+  const [voicePanelState, setVoicePanelState] = useState<
+    "prompt" | "summary" | "hidden"
+  >("prompt");
+  const summaryVisible = voicePanelState === "summary";
   const [avatarOffset, setAvatarOffset] = useState({ x: 0, y: 0 });
   const [avatarDragging, setAvatarDragging] = useState(false);
   const [bubbleSide, setBubbleSide] = useState<"left" | "right">("right");
@@ -807,7 +810,13 @@ export default function RingsPreview({ topic }: RingsPreviewProps) {
       dragStateRef.current.moved = false;
       return;
     }
-    setSummaryVisible((visible) => !visible);
+    setVoicePanelState((state) =>
+      state === "prompt"
+        ? "summary"
+        : state === "summary"
+          ? "hidden"
+          : "summary",
+    );
   };
 
   return (
@@ -835,13 +844,97 @@ export default function RingsPreview({ topic }: RingsPreviewProps) {
 
       <div className="grid grid-cols-1 gap-6 px-8 pb-10 pt-4 lg:grid-cols-[minmax(0,3fr)_minmax(320px,2fr)] lg:items-start">
         <section className="min-w-0">
-          <RingChart
-            topic={topic}
-            selectedYear={selectedYear}
-            onSelectYear={selectYear}
-            onHoverYear={setHoveredYear}
-            className="ring-chart-in mx-auto w-full max-w-[880px]"
-          />
+          <div className="relative mx-auto w-full max-w-[880px]">
+            <RingChart
+              topic={topic}
+              selectedYear={selectedYear}
+              onSelectYear={selectYear}
+              onHoverYear={setHoveredYear}
+              className="ring-chart-in w-full"
+            />
+            <div
+              ref={summaryRef}
+              className={`pointer-events-none absolute left-1 top-1 z-20 h-[72px] w-[72px] sm:left-3 sm:top-3 sm:h-[88px] sm:w-[88px] ${
+                avatarDragging ? "z-30" : ""
+              }`}
+              style={{
+                transform: `translate3d(${avatarOffset.x}px, ${avatarOffset.y}px, 0)`,
+              }}
+            >
+              <button
+                type="button"
+                aria-controls="kanshan-summary"
+                aria-expanded={summaryVisible}
+                aria-label={
+                  summaryVisible
+                    ? "隐藏刘看山总结"
+                    : voicePanelState === "hidden"
+                      ? "显示刘看山总结"
+                      : "点我展示年份和主题总结"
+                }
+                onClick={handleAvatarClick}
+                onPointerDown={handleAvatarPointerDown}
+                onPointerMove={handleAvatarPointerMove}
+                onPointerUp={handleAvatarPointerEnd}
+                onPointerCancel={handleAvatarPointerEnd}
+                className={`pointer-events-auto absolute bottom-0 left-0 h-[72px] w-[72px] cursor-grab touch-none select-none rounded-full outline-none focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-[#e9b35f]/70 sm:h-[88px] sm:w-[88px] ${
+                  avatarDragging ? "cursor-grabbing" : ""
+                }`}
+              >
+                <span
+                  aria-hidden="true"
+                  className="absolute inset-2 rounded-full bg-[#E8C98F]/10 blur-xl"
+                />
+                <Image
+                  src="/kanshan/liukanshan-greeting.gif"
+                  alt="刘看山"
+                  width={320}
+                  height={320}
+                  unoptimized
+                  draggable={false}
+                  className="relative h-full w-full object-contain drop-shadow-[0_8px_16px_rgba(0,0,0,0.32)]"
+                />
+              </button>
+              <div
+                id="kanshan-summary"
+                hidden={voicePanelState === "hidden"}
+                style={
+                  summaryVisible ? { maxWidth: bubbleMaxWidth } : undefined
+                }
+                className={`pointer-events-auto absolute rounded-2xl border border-[#E8C98F]/15 bg-[#E8C98F]/[0.05] px-4 py-3.5 ${
+                  summaryVisible
+                    ? `left-0 top-[calc(100%+0.5rem)] w-[min(42.5rem,calc(100vw-4rem))] lg:bottom-0 lg:top-auto lg:w-[min(42.5rem,calc(50vw-4rem))] ${
+                        bubbleSide === "right"
+                          ? "lg:left-[calc(100%+0.5rem)] lg:rounded-bl-sm lg:before:absolute lg:before:-left-1.5 lg:before:bottom-5 lg:before:h-3 lg:before:w-3 lg:before:rotate-45 lg:before:border-b lg:before:border-l lg:before:border-[#E8C98F]/15 lg:before:bg-[#171B11]"
+                          : "lg:left-auto lg:right-[calc(100%+0.5rem)] lg:rounded-br-sm lg:after:absolute lg:after:-right-1.5 lg:after:bottom-5 lg:after:h-3 lg:after:w-3 lg:after:rotate-45 lg:after:border-r lg:after:border-t lg:after:border-[#E8C98F]/15 lg:after:bg-[#171B11]"
+                      }`
+                    : "left-0 top-[calc(100%+0.5rem)] w-[min(24rem,calc(100vw-4rem))]"
+                }`}
+              >
+                {summaryVisible ? (
+                  <>
+                    <div className="flex items-baseline justify-between gap-3">
+                      <p className="text-[9px] tracking-[0.2em] text-[#E8C98F]/55">
+                        {activeTheme
+                          ? `主题总结 · ${activeTheme.label} · ${layer.year}`
+                          : `变化总结 · ${layer.year}`}
+                      </p>
+                      <span className="shrink-0 text-[8.5px] tracking-[0.1em] text-[#F2E8D5]/25">
+                        {activeTheme ? "主题视角" : "年度视角"}
+                      </span>
+                    </div>
+                    <p className="mt-2 font-serif text-[11.5px] leading-[1.8] text-[#F2E8D5]/60">
+                      {layerSummary}
+                    </p>
+                  </>
+                ) : (
+                  <p className="text-center font-serif text-[12px] leading-[1.8] text-[#F2E8D5]/70">
+                    来，点我一下，年份和主题总结我都给你摆出来。
+                  </p>
+                )}
+              </div>
+            </div>
+          </div>
           <div className="mt-1 flex flex-wrap items-center justify-between gap-3 px-2 text-[10px] tracking-[0.16em] text-[#F2E8D5]/40">
             <span>
               {hoveredLayer
@@ -879,68 +972,6 @@ export default function RingsPreview({ topic }: RingsPreviewProps) {
             ))}
           </div>
 
-          <div
-            ref={summaryRef}
-            className={`pointer-events-none relative z-20 mx-2 mt-5 h-[128px] w-[72px] sm:h-[132px] sm:w-[88px] ${
-              avatarDragging ? "z-30" : ""
-            }`}
-            style={{
-              transform: `translate3d(${avatarOffset.x}px, ${avatarOffset.y}px, 0)`,
-            }}
-          >
-            <button
-              type="button"
-              aria-controls="kanshan-summary"
-              aria-expanded={summaryVisible}
-              aria-label={summaryVisible ? "隐藏刘看山总结" : "显示刘看山总结"}
-              onClick={handleAvatarClick}
-              onPointerDown={handleAvatarPointerDown}
-              onPointerMove={handleAvatarPointerMove}
-              onPointerUp={handleAvatarPointerEnd}
-              onPointerCancel={handleAvatarPointerEnd}
-              className={`pointer-events-auto absolute bottom-0 left-0 h-[72px] w-[72px] cursor-grab touch-none select-none rounded-full outline-none focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-[#e9b35f]/70 sm:h-[88px] sm:w-[88px] ${
-                avatarDragging ? "cursor-grabbing" : ""
-              }`}
-            >
-              <span
-                aria-hidden="true"
-                className="absolute inset-2 rounded-full bg-[#E8C98F]/10 blur-xl"
-              />
-              <Image
-                src="/kanshan/liukanshan-greeting.gif"
-                alt="刘看山"
-                width={320}
-                height={320}
-                unoptimized
-                draggable={false}
-                className="relative h-full w-full object-contain drop-shadow-[0_8px_16px_rgba(0,0,0,0.32)]"
-              />
-            </button>
-            <div
-              id="kanshan-summary"
-              hidden={!summaryVisible}
-              style={{ maxWidth: bubbleMaxWidth }}
-              className={`pointer-events-auto absolute bottom-0 w-[min(42.5rem,calc(100vw-8rem))] rounded-2xl border border-[#E8C98F]/15 bg-[#E8C98F]/[0.05] px-4 py-3.5 ${
-                bubbleSide === "right"
-                  ? "left-[calc(100%+0.5rem)] rounded-bl-sm before:absolute before:-left-1.5 before:bottom-5 before:h-3 before:w-3 before:rotate-45 before:border-b before:border-l before:border-[#E8C98F]/15 before:bg-[#171B11]"
-                  : "right-[calc(100%+0.5rem)] rounded-br-sm after:absolute after:-right-1.5 after:bottom-5 after:h-3 after:w-3 after:rotate-45 after:border-r after:border-t after:border-[#E8C98F]/15 after:bg-[#171B11]"
-              }`}
-            >
-              <div className="flex items-baseline justify-between gap-3">
-                <p className="text-[9px] tracking-[0.2em] text-[#E8C98F]/55">
-                  {activeTheme
-                    ? `主题总结 · ${activeTheme.label} · ${layer.year}`
-                    : `变化总结 · ${layer.year}`}
-                </p>
-                <span className="shrink-0 text-[8.5px] tracking-[0.1em] text-[#F2E8D5]/25">
-                  {activeTheme ? "主题视角" : "年度视角"}
-                </span>
-              </div>
-              <p className="mt-2 font-serif text-[11.5px] leading-[1.8] text-[#F2E8D5]/60">
-                {layerSummary}
-              </p>
-            </div>
-          </div>
         </section>
 
         <aside className="relative rounded-xl border border-[#F2E8D5]/10 bg-[#12160F]/70 p-6 backdrop-blur-sm">

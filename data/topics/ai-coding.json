@@ -1,0 +1,1592 @@
+{
+  "slug": "ai-coding",
+  "topic": "AI 编程",
+  "range": [
+    2022,
+    2026
+  ],
+  "summary": "2022–2026 年共汇总 122 条可回溯讨论，按标题与摘录中的关键词分为 2 类；每段主题说明都对应本层原始条目。",
+  "themePalette": {
+    "工具实践": "#2F6F6B",
+    "效率变化": "#8A6D3B"
+  },
+  "layers": [
+    {
+      "year": 2022,
+      "sampleCount": 1,
+      "themes": [
+        {
+          "label": "工具实践",
+          "share": 1.0,
+          "summary": "2022 年，1 条讨论归入「工具实践」，占本层样本 100%，主要涉及「copilot」、「工具」、「代码」。",
+          "itemIds": [
+            "zhihu:-992937321542977098"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "GitHub原生AI代码生成工具Copilot,官方支持Visual Studio 2022",
+              "url": "https://zhuanlan.zhihu.com/p/491451017?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 22,
+              "itemId": "zhihu:-992937321542977098",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "GitHub原生AI代码生成工具Copilot,官方支持Visual Studio 2022",
+              "text": "人工智能程序员 GitHub Copilot，在 Visual Studio 2022 中推出，不过用户必须在主页注册报名，才有机会访问试用。 机器之心报道，编辑：陈萍、杜伟。 现在，微软、OpenAI、GitHub 三家联合打造的 AI ",
+              "author": "机器之心",
+              "votes": 22,
+              "date": "2022-04-01",
+              "url": "https://zhuanlan.zhihu.com/p/491451017?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-992937321542977098",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "GitHub原生AI代码生成工具Copilot,官方支持Visual Studio 2022",
+              "url": "https://zhuanlan.zhihu.com/p/491451017?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 22,
+              "itemId": "zhihu:-992937321542977098",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "GitHub原生AI代码生成工具Copilot,官方支持Visual Studio 2022",
+                  "text": "人工智能程序员 GitHub Copilot，在 Visual Studio 2022 中推出，不过用户必须在主页注册报名，才有机会访问试用。 机器之心报道，编辑：陈萍、杜伟。 现在，微软、OpenAI、GitHub 三家联合打造的 AI ",
+                  "author": "机器之心",
+                  "votes": 22,
+                  "date": "2022-04-01",
+                  "url": "https://zhuanlan.zhihu.com/p/491451017?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-992937321542977098",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "这一年唯一一条讨论落在工具实践里，提到 copilot、工具和代码；样本有限，只能当作一个起点。"
+        }
+      ],
+      "newTerms": [],
+      "fadedTerms": [],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "insufficient",
+        "headline": "2022 年样本有限，暂难判断长期趋势",
+        "explanation": "2022 年，1 条讨论归入「工具实践」，占本层样本 100%，主要涉及「copilot」、「工具」、「代码」。全年仅有 1 条有效样本，这一判断的稳定性有限。",
+        "tension": null,
+        "watch": null,
+        "evidenceIds": [
+          "zhihu:-992937321542977098"
+        ],
+        "confidence": "low"
+      },
+      "questions": [
+        {
+          "title": "GitHub原生AI代码生成工具Copilot,官方支持Visual Studio 2022",
+          "url": "https://zhuanlan.zhihu.com/p/491451017?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 22,
+          "itemId": "zhihu:-992937321542977098",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "GitHub原生AI代码生成工具Copilot,官方支持Visual Studio 2022",
+          "text": "人工智能程序员 GitHub Copilot，在 Visual Studio 2022 中推出，不过用户必须在主页注册报名，才有机会访问试用。 机器之心报道，编辑：陈萍、杜伟。 现在，微软、OpenAI、GitHub 三家联合打造的 AI ",
+          "author": "机器之心",
+          "votes": 22,
+          "date": "2022-04-01",
+          "url": "https://zhuanlan.zhihu.com/p/491451017?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-992937321542977098",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "2022 年只有一条有效样本，讨论集中在工具实践上，主要涉及 copilot、工具和代码。样本太少，暂时看不出长期趋势。"
+    },
+    {
+      "year": 2023,
+      "sampleCount": 13,
+      "themes": [
+        {
+          "label": "工具实践",
+          "share": 1.0,
+          "summary": "2023 年，13 条讨论归入「工具实践」，占本层样本 100%，主要涉及「copilot」、「代码」、「工具」。",
+          "itemIds": [
+            "zhihu:-7125138749646799637",
+            "zhihu:-8645977768663888453",
+            "zhihu:3070307099898240362",
+            "zhihu:-726575298631522113",
+            "zhihu:-8384721481185807220",
+            "zhihu:-5411891312798548105",
+            "zhihu:-4372920902017955013",
+            "zhihu:-331654930016597355",
+            "zhihu:128557732290220347",
+            "zhihu:-7452859245566967687",
+            "zhihu:7922106780430362438",
+            "zhihu:9221359302845636102",
+            "zhihu:4533334115527346769"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "GitHub Copilot主创离职创业!抱怨项目奖金仅2万刀,自立门户打造日常生活AI助手",
+              "url": "https://zhuanlan.zhihu.com/p/643553142?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 81,
+              "itemId": "zhihu:-7125138749646799637",
+              "contentType": "Article"
+            },
+            {
+              "title": "微软Microsoft 365 Copilot上线,30美元/月,如何评价该产品?对微软业务有何意义?",
+              "url": "https://www.zhihu.com/question/628841476/answer/3274555741?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 73,
+              "itemId": "zhihu:-8645977768663888453",
+              "contentType": "Answer"
+            },
+            {
+              "title": "微软深夜连甩三大炸弹!Bing Chat更名Copilot,自研芯片问世,还加入GPTs功能",
+              "url": "https://zhuanlan.zhihu.com/p/667096161?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 55,
+              "itemId": "zhihu:3070307099898240362",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "GitHub Copilot主创离职创业!抱怨项目奖金仅2万刀,自立门户打造日常生活AI助手",
+              "text": "传奇产品Copilot，团队只有6个人 根据今年2月的数据，Copliot已经参与了GitHub上46%的代码文件。 而且不仅于此，微软作为GitHub母公司也采用并推广了这个新人机合作模式，把Office、Windows的AI助手统一命名",
+              "author": "量子位",
+              "votes": 81,
+              "date": "2023-07-14",
+              "url": "https://zhuanlan.zhihu.com/p/643553142?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-7125138749646799637",
+              "contentType": "Article"
+            },
+            {
+              "title": "微软Microsoft 365 Copilot上线,30美元/月,如何评价该产品?对微软业务有何意义?",
+              "text": "不过其实也谈不上全面上线，因为目前依然只面向企业用户，而且要至少 300 人规模才可以预订使用，目前针对这个使用门槛已经引起了非常多吐槽，认为微软抛弃了小企业和个人用户，正在加大 AI 工具导致的技术鸿沟。 显然，虽然大企业都在说让 AI ",
+              "author": "段小草",
+              "votes": 73,
+              "date": "2023-11-02",
+              "url": "https://www.zhihu.com/question/628841476/answer/3274555741?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-8645977768663888453",
+              "contentType": "Answer"
+            },
+            {
+              "title": "微软深夜连甩三大炸弹!Bing Chat更名Copilot,自研芯片问世,还加入GPTs功能",
+              "text": "从今天起，Bing Chat全线更名——Copilot。 和ChatGPT一样，现在的微软Copilot也拥有自己的专属网站。 但与之不同的是，像GPT-4、DALL·E 3这样的功能，在Copilot上统统都是免费的！ 要想使用这一切，你",
+              "author": "量子位",
+              "votes": 55,
+              "date": "2023-11-16",
+              "url": "https://zhuanlan.zhihu.com/p/667096161?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:3070307099898240362",
+              "contentType": "Article"
+            },
+            {
+              "title": "Cursor:集成IDE+ChatGPT(免费使用)",
+              "text": "一觉起来打开cursor发现系统已经自动更新了，现在版本是v0.2了，但是，是免费使用的！大家可以直接去官网下载使用，支持windows, linux, mac版本。风格现在与vscode类似！ 上一段官网的视频 —————————————",
+              "author": "大师兄",
+              "votes": 55,
+              "date": "2023-04-10",
+              "url": "https://zhuanlan.zhihu.com/p/620623561?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-726575298631522113",
+              "contentType": "Article"
+            },
+            {
+              "title": "GPT-4加强版Copilot来了!动嘴就能编程,测试申请已开启,网友:程序员已死",
+              "text": "丰色 发自 凹非 寺量子位 | 公众号 QbitAI 用自然语言进行编程的时代真的要来了—— GitHub CEO托马斯·多姆克在官方博客上宣布： 代码辅助工具Copilot进行重大升级，接入GPT-4，更名Copilot X。 因此，原来",
+              "author": "量子位",
+              "votes": 27,
+              "date": "2023-03-23",
+              "url": "https://zhuanlan.zhihu.com/p/616349309?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-8384721481185807220",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "GitHub Copilot主创离职创业!抱怨项目奖金仅2万刀,自立门户打造日常生活AI助手",
+              "url": "https://zhuanlan.zhihu.com/p/643553142?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 81,
+              "itemId": "zhihu:-7125138749646799637",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "GitHub Copilot主创离职创业!抱怨项目奖金仅2万刀,自立门户打造日常生活AI助手",
+                  "text": "传奇产品Copilot，团队只有6个人 根据今年2月的数据，Copliot已经参与了GitHub上46%的代码文件。 而且不仅于此，微软作为GitHub母公司也采用并推广了这个新人机合作模式，把Office、Windows的AI助手统一命名",
+                  "author": "量子位",
+                  "votes": 81,
+                  "date": "2023-07-14",
+                  "url": "https://zhuanlan.zhihu.com/p/643553142?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-7125138749646799637",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "微软Microsoft 365 Copilot上线,30美元/月,如何评价该产品?对微软业务有何意义?",
+              "url": "https://www.zhihu.com/question/628841476/answer/3274555741?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 73,
+              "itemId": "zhihu:-8645977768663888453",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "微软Microsoft 365 Copilot上线,30美元/月,如何评价该产品?对微软业务有何意义?",
+                  "text": "不过其实也谈不上全面上线，因为目前依然只面向企业用户，而且要至少 300 人规模才可以预订使用，目前针对这个使用门槛已经引起了非常多吐槽，认为微软抛弃了小企业和个人用户，正在加大 AI 工具导致的技术鸿沟。 显然，虽然大企业都在说让 AI ",
+                  "author": "段小草",
+                  "votes": 73,
+                  "date": "2023-11-02",
+                  "url": "https://www.zhihu.com/question/628841476/answer/3274555741?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-8645977768663888453",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "微软深夜连甩三大炸弹!Bing Chat更名Copilot,自研芯片问世,还加入GPTs功能",
+              "url": "https://zhuanlan.zhihu.com/p/667096161?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 55,
+              "itemId": "zhihu:3070307099898240362",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "微软深夜连甩三大炸弹!Bing Chat更名Copilot,自研芯片问世,还加入GPTs功能",
+                  "text": "从今天起，Bing Chat全线更名——Copilot。 和ChatGPT一样，现在的微软Copilot也拥有自己的专属网站。 但与之不同的是，像GPT-4、DALL·E 3这样的功能，在Copilot上统统都是免费的！ 要想使用这一切，你",
+                  "author": "量子位",
+                  "votes": 55,
+                  "date": "2023-11-16",
+                  "url": "https://zhuanlan.zhihu.com/p/667096161?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:3070307099898240362",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "Cursor:集成IDE+ChatGPT(免费使用)",
+              "url": "https://zhuanlan.zhihu.com/p/620623561?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 55,
+              "itemId": "zhihu:-726575298631522113",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "Cursor:集成IDE+ChatGPT(免费使用)",
+                  "text": "一觉起来打开cursor发现系统已经自动更新了，现在版本是v0.2了，但是，是免费使用的！大家可以直接去官网下载使用，支持windows, linux, mac版本。风格现在与vscode类似！ 上一段官网的视频 —————————————",
+                  "author": "大师兄",
+                  "votes": 55,
+                  "date": "2023-04-10",
+                  "url": "https://zhuanlan.zhihu.com/p/620623561?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-726575298631522113",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "GPT-4加强版Copilot来了!动嘴就能编程,测试申请已开启,网友:程序员已死",
+              "url": "https://zhuanlan.zhihu.com/p/616349309?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 27,
+              "itemId": "zhihu:-8384721481185807220",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "GPT-4加强版Copilot来了!动嘴就能编程,测试申请已开启,网友:程序员已死",
+                  "text": "丰色 发自 凹非 寺量子位 | 公众号 QbitAI 用自然语言进行编程的时代真的要来了—— GitHub CEO托马斯·多姆克在官方博客上宣布： 代码辅助工具Copilot进行重大升级，接入GPT-4，更名Copilot X。 因此，原来",
+                  "author": "量子位",
+                  "votes": 27,
+                  "date": "2023-03-23",
+                  "url": "https://zhuanlan.zhihu.com/p/616349309?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-8384721481185807220",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "13 条讨论都在工具实践这一层，copilot、代码和工具被反复提到；样本仍然偏少，判断需要保留。"
+        }
+      ],
+      "newTerms": [],
+      "fadedTerms": [],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "insufficient",
+        "headline": "2023 年样本有限，暂难判断长期趋势",
+        "explanation": "2023 年，13 条讨论归入「工具实践」，占本层样本 100%，主要涉及「copilot」、「代码」、「工具」。上一年仅有 1 条有效样本，同比变化只适合作为方向提示。",
+        "tension": null,
+        "watch": null,
+        "evidenceIds": [
+          "zhihu:-7125138749646799637",
+          "zhihu:-8645977768663888453",
+          "zhihu:3070307099898240362",
+          "zhihu:-726575298631522113",
+          "zhihu:-8384721481185807220",
+          "zhihu:-5411891312798548105",
+          "zhihu:-4372920902017955013",
+          "zhihu:-331654930016597355",
+          "zhihu:128557732290220347",
+          "zhihu:-7452859245566967687",
+          "zhihu:7922106780430362438",
+          "zhihu:9221359302845636102"
+        ],
+        "confidence": "low"
+      },
+      "questions": [
+        {
+          "title": "GitHub Copilot主创离职创业!抱怨项目奖金仅2万刀,自立门户打造日常生活AI助手",
+          "url": "https://zhuanlan.zhihu.com/p/643553142?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 81,
+          "itemId": "zhihu:-7125138749646799637",
+          "contentType": "Article"
+        },
+        {
+          "title": "微软Microsoft 365 Copilot上线,30美元/月,如何评价该产品?对微软业务有何意义?",
+          "url": "https://www.zhihu.com/question/628841476/answer/3274555741?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 73,
+          "itemId": "zhihu:-8645977768663888453",
+          "contentType": "Answer"
+        },
+        {
+          "title": "微软深夜连甩三大炸弹!Bing Chat更名Copilot,自研芯片问世,还加入GPTs功能",
+          "url": "https://zhuanlan.zhihu.com/p/667096161?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 55,
+          "itemId": "zhihu:3070307099898240362",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "GitHub Copilot主创离职创业!抱怨项目奖金仅2万刀,自立门户打造日常生活AI助手",
+          "text": "传奇产品Copilot，团队只有6个人 根据今年2月的数据，Copliot已经参与了GitHub上46%的代码文件。 而且不仅于此，微软作为GitHub母公司也采用并推广了这个新人机合作模式，把Office、Windows的AI助手统一命名",
+          "author": "量子位",
+          "votes": 81,
+          "date": "2023-07-14",
+          "url": "https://zhuanlan.zhihu.com/p/643553142?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-7125138749646799637",
+          "contentType": "Article"
+        },
+        {
+          "title": "微软Microsoft 365 Copilot上线,30美元/月,如何评价该产品?对微软业务有何意义?",
+          "text": "不过其实也谈不上全面上线，因为目前依然只面向企业用户，而且要至少 300 人规模才可以预订使用，目前针对这个使用门槛已经引起了非常多吐槽，认为微软抛弃了小企业和个人用户，正在加大 AI 工具导致的技术鸿沟。 显然，虽然大企业都在说让 AI ",
+          "author": "段小草",
+          "votes": 73,
+          "date": "2023-11-02",
+          "url": "https://www.zhihu.com/question/628841476/answer/3274555741?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-8645977768663888453",
+          "contentType": "Answer"
+        },
+        {
+          "title": "微软深夜连甩三大炸弹!Bing Chat更名Copilot,自研芯片问世,还加入GPTs功能",
+          "text": "从今天起，Bing Chat全线更名——Copilot。 和ChatGPT一样，现在的微软Copilot也拥有自己的专属网站。 但与之不同的是，像GPT-4、DALL·E 3这样的功能，在Copilot上统统都是免费的！ 要想使用这一切，你",
+          "author": "量子位",
+          "votes": 55,
+          "date": "2023-11-16",
+          "url": "https://zhuanlan.zhihu.com/p/667096161?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:3070307099898240362",
+          "contentType": "Article"
+        },
+        {
+          "title": "Cursor:集成IDE+ChatGPT(免费使用)",
+          "text": "一觉起来打开cursor发现系统已经自动更新了，现在版本是v0.2了，但是，是免费使用的！大家可以直接去官网下载使用，支持windows, linux, mac版本。风格现在与vscode类似！ 上一段官网的视频 —————————————",
+          "author": "大师兄",
+          "votes": 55,
+          "date": "2023-04-10",
+          "url": "https://zhuanlan.zhihu.com/p/620623561?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-726575298631522113",
+          "contentType": "Article"
+        },
+        {
+          "title": "GPT-4加强版Copilot来了!动嘴就能编程,测试申请已开启,网友:程序员已死",
+          "text": "丰色 发自 凹非 寺量子位 | 公众号 QbitAI 用自然语言进行编程的时代真的要来了—— GitHub CEO托马斯·多姆克在官方博客上宣布： 代码辅助工具Copilot进行重大升级，接入GPT-4，更名Copilot X。 因此，原来",
+          "author": "量子位",
+          "votes": 27,
+          "date": "2023-03-23",
+          "url": "https://zhuanlan.zhihu.com/p/616349309?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-8384721481185807220",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "2023 年样本增加到 13 条，仍然全部归入工具实践，copilot、代码和工具是主要话题。相比上一年的 1 条，变化方向只能作为提示，还谈不上稳定趋势。"
+    },
+    {
+      "year": 2024,
+      "sampleCount": 15,
+      "themes": [
+        {
+          "label": "工具实践",
+          "share": 0.8667,
+          "summary": "2024 年，13 条讨论归入「工具实践」，占本层样本 87%，主要涉及「copilot」、「工具」、「代码」。",
+          "itemIds": [
+            "zhihu:7137250165077894860",
+            "zhihu:4196874468688717993",
+            "zhihu:4384446022175711769",
+            "zhihu:5133568808346585080",
+            "zhihu:2469444138244758742",
+            "zhihu:5483635541447126654",
+            "zhihu:-8626795772694623602",
+            "zhihu:636107666777595001",
+            "zhihu:8702369976801301327",
+            "zhihu:-9203183883033897636",
+            "zhihu:-7254164194737347527",
+            "zhihu:3659710760710278541",
+            "zhihu:-1837545384622354906"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "别被\"5分钟写个App\"误导:Cursor深度实践",
+              "url": "https://zhuanlan.zhihu.com/p/11761260687?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 369,
+              "itemId": "zhihu:7137250165077894860",
+              "contentType": "Article"
+            },
+            {
+              "title": "微软 Build 2024 开发者大会宣布 Team Copilot 年内推出预览版,将带来哪些影响?",
+              "url": "https://www.zhihu.com/question/656780039/answer/3505980471?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 27,
+              "itemId": "zhihu:4196874468688717993",
+              "contentType": "Answer"
+            },
+            {
+              "title": "盘点 6 款 2024 热门 AI 代码编辑器,值得收藏!",
+              "url": "https://zhuanlan.zhihu.com/p/10072219525?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 17,
+              "itemId": "zhihu:-8626795772694623602",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "别被\"5分钟写个App\"误导:Cursor深度实践",
+              "text": "・Cursor 作为一个虚拟的编程伙伴，也跟人类一样需要能理解我们写的代码，才能更好地给出建议。所以在 AI 时代，编写清晰易读代码的重要性进一步提高了。 ・足够清晰的代码组织会让我们在使用@指令时更容易找到合适的 context，这在深入",
+              "author": "字节",
+              "votes": 369,
+              "date": "2024-12-10",
+              "url": "https://zhuanlan.zhihu.com/p/11761260687?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:7137250165077894860",
+              "contentType": "Article"
+            },
+            {
+              "title": "微软 Build 2024 开发者大会宣布 Team Copilot 年内推出预览版,将带来哪些影响?",
+              "text": "而且还提供了非常清晰的代码变动可视化界面，让你自始至终都对项目有满满的掌控感。 截止目前，GitHub Copilot仍处于内测阶段，之后将在GitHub插件市场中发布。 不仅如此，对开发者来说，更酷的是——你可以定制自己的Copilot插",
+              "author": "新智元",
+              "votes": 27,
+              "date": "2024-05-22",
+              "url": "https://www.zhihu.com/question/656780039/answer/3505980471?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:4196874468688717993",
+              "contentType": "Answer"
+            },
+            {
+              "title": "盘点 6 款 2024 热门 AI 代码编辑器,值得收藏!",
+              "text": "官方网址： cursor.com/ 是否梯子：否 Cursor 是一款基于 VS Code 的轻量级代码编辑器，其最大的特点是集成了先进的AI技术，能够提供智能代码补全和删除功能。通过深度学习算法，Cursor能够理解开发者的编码习惯和项目",
+              "author": "Chris",
+              "votes": 17,
+              "date": "2024-12-01",
+              "url": "https://zhuanlan.zhihu.com/p/10072219525?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-8626795772694623602",
+              "contentType": "Article"
+            },
+            {
+              "title": "2024年最火的AI编程技能,从Cursor基础学起!",
+              "text": "最近，Cursor火了，这个已经是目前最好用的AI编程工具了。雨飞最近也一直在使用cursor辅助编程，带你一起快速上手。 一、Cursor安装 Curosr官网： cursor.com/ 直接在官网点击下载就可以，这个网站需要一定的技巧，",
+              "author": "知乎用户",
+              "votes": 8,
+              "date": "2024-10-11",
+              "url": "https://zhuanlan.zhihu.com/p/917931592?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:4384446022175711769",
+              "contentType": "Article"
+            },
+            {
+              "title": "AI编程在硅谷杀疯了,但国内还长得出自己的Cursor么",
+              "text": "2024年夏天，经历了3次重大功能更新和40余次功能迭代之后，AI代码编辑器Cursor在北美制造了一场程序员狂潮，并且也随即成为大洋彼岸中国程序员们的编程工具首选。 面对强大的GitHub Copilot，Cursor带来的交互方式的变化",
+              "author": "硅星人",
+              "votes": 5,
+              "date": "2024-11-25",
+              "url": "https://zhuanlan.zhihu.com/p/8824320338?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:5133568808346585080",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "别被\"5分钟写个App\"误导:Cursor深度实践",
+              "url": "https://zhuanlan.zhihu.com/p/11761260687?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 369,
+              "itemId": "zhihu:7137250165077894860",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "别被\"5分钟写个App\"误导:Cursor深度实践",
+                  "text": "・Cursor 作为一个虚拟的编程伙伴，也跟人类一样需要能理解我们写的代码，才能更好地给出建议。所以在 AI 时代，编写清晰易读代码的重要性进一步提高了。 ・足够清晰的代码组织会让我们在使用@指令时更容易找到合适的 context，这在深入",
+                  "author": "字节",
+                  "votes": 369,
+                  "date": "2024-12-10",
+                  "url": "https://zhuanlan.zhihu.com/p/11761260687?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:7137250165077894860",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "微软 Build 2024 开发者大会宣布 Team Copilot 年内推出预览版,将带来哪些影响?",
+              "url": "https://www.zhihu.com/question/656780039/answer/3505980471?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 27,
+              "itemId": "zhihu:4196874468688717993",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "微软 Build 2024 开发者大会宣布 Team Copilot 年内推出预览版,将带来哪些影响?",
+                  "text": "而且还提供了非常清晰的代码变动可视化界面，让你自始至终都对项目有满满的掌控感。 截止目前，GitHub Copilot仍处于内测阶段，之后将在GitHub插件市场中发布。 不仅如此，对开发者来说，更酷的是——你可以定制自己的Copilot插",
+                  "author": "新智元",
+                  "votes": 27,
+                  "date": "2024-05-22",
+                  "url": "https://www.zhihu.com/question/656780039/answer/3505980471?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:4196874468688717993",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "盘点 6 款 2024 热门 AI 代码编辑器,值得收藏!",
+              "url": "https://zhuanlan.zhihu.com/p/10072219525?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 17,
+              "itemId": "zhihu:-8626795772694623602",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "盘点 6 款 2024 热门 AI 代码编辑器,值得收藏!",
+                  "text": "官方网址： cursor.com/ 是否梯子：否 Cursor 是一款基于 VS Code 的轻量级代码编辑器，其最大的特点是集成了先进的AI技术，能够提供智能代码补全和删除功能。通过深度学习算法，Cursor能够理解开发者的编码习惯和项目",
+                  "author": "Chris",
+                  "votes": 17,
+                  "date": "2024-12-01",
+                  "url": "https://zhuanlan.zhihu.com/p/10072219525?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-8626795772694623602",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2024年最火的AI编程技能,从Cursor基础学起!",
+              "url": "https://zhuanlan.zhihu.com/p/917931592?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 8,
+              "itemId": "zhihu:4384446022175711769",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2024年最火的AI编程技能,从Cursor基础学起!",
+                  "text": "最近，Cursor火了，这个已经是目前最好用的AI编程工具了。雨飞最近也一直在使用cursor辅助编程，带你一起快速上手。 一、Cursor安装 Curosr官网： cursor.com/ 直接在官网点击下载就可以，这个网站需要一定的技巧，",
+                  "author": "知乎用户",
+                  "votes": 8,
+                  "date": "2024-10-11",
+                  "url": "https://zhuanlan.zhihu.com/p/917931592?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:4384446022175711769",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "AI编程在硅谷杀疯了,但国内还长得出自己的Cursor么",
+              "url": "https://zhuanlan.zhihu.com/p/8824320338?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 5,
+              "itemId": "zhihu:5133568808346585080",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "AI编程在硅谷杀疯了,但国内还长得出自己的Cursor么",
+                  "text": "2024年夏天，经历了3次重大功能更新和40余次功能迭代之后，AI代码编辑器Cursor在北美制造了一场程序员狂潮，并且也随即成为大洋彼岸中国程序员们的编程工具首选。 面对强大的GitHub Copilot，Cursor带来的交互方式的变化",
+                  "author": "硅星人",
+                  "votes": 5,
+                  "date": "2024-11-25",
+                  "url": "https://zhuanlan.zhihu.com/p/8824320338?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:5133568808346585080",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "13 条讨论归入工具实践，占 87%，主要涉及 copilot、工具和代码；Build、PC 开始出现，但能否持续还需观察。"
+        },
+        {
+          "label": "效率变化",
+          "share": 0.1333,
+          "summary": "2024 年，2 条讨论归入「效率变化」，占本层样本 13%，主要涉及「开发」、「效率」。",
+          "itemIds": [
+            "zhihu:8124841875931408590",
+            "zhihu:4150112018155200480"
+          ],
+          "color": "#8A6D3B",
+          "questions": [
+            {
+              "title": "微软全球资深副总裁张祺:揭秘Copilot智能副驾全家桶,一个人就能用AI创业",
+              "url": "https://zhuanlan.zhihu.com/p/694928999?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 16,
+              "itemId": "zhihu:4150112018155200480",
+              "contentType": "Article"
+            },
+            {
+              "title": "2024年AI 编程现在可以做到什么程度?",
+              "url": "https://zhuanlan.zhihu.com/p/13363035731?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 15,
+              "itemId": "zhihu:8124841875931408590",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "微软全球资深副总裁张祺:揭秘Copilot智能副驾全家桶,一个人就能用AI创业",
+              "text": "还有一条，我认为是更重要的线，是追随某一项技术的开发者数量的增长曲线——长期以来，在GitHub上达成上万星标的成就往往以“年”为单位。但这一次，追随LLM和AIGC平台的开发者数量增长也是近乎于一条垂直曲线。这些都意味着，AI大航海时代，",
+              "author": "智东西",
+              "votes": 16,
+              "date": "2024-04-28",
+              "url": "https://zhuanlan.zhihu.com/p/694928999?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:4150112018155200480",
+              "contentType": "Article"
+            },
+            {
+              "title": "2024年AI 编程现在可以做到什么程度?",
+              "text": "这种发展路径不仅依赖于AI模型本身的进步，更需要整个开发生态系统的协同演进。只有做好这些基础准备，才能在未来模型能力突破时快速释放AI编程的潜力。 我最希望的时候，脑机接口和AI编码的集成，动动意念就能够完成某些功能的开发，让人人都是开发者",
+              "author": "知乎用户",
+              "votes": 15,
+              "date": "2024-12-18",
+              "url": "https://zhuanlan.zhihu.com/p/13363035731?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:8124841875931408590",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "微软全球资深副总裁张祺:揭秘Copilot智能副驾全家桶,一个人就能用AI创业",
+              "url": "https://zhuanlan.zhihu.com/p/694928999?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 16,
+              "itemId": "zhihu:4150112018155200480",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "微软全球资深副总裁张祺:揭秘Copilot智能副驾全家桶,一个人就能用AI创业",
+                  "text": "还有一条，我认为是更重要的线，是追随某一项技术的开发者数量的增长曲线——长期以来，在GitHub上达成上万星标的成就往往以“年”为单位。但这一次，追随LLM和AIGC平台的开发者数量增长也是近乎于一条垂直曲线。这些都意味着，AI大航海时代，",
+                  "author": "智东西",
+                  "votes": 16,
+                  "date": "2024-04-28",
+                  "url": "https://zhuanlan.zhihu.com/p/694928999?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:4150112018155200480",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2024年AI 编程现在可以做到什么程度?",
+              "url": "https://zhuanlan.zhihu.com/p/13363035731?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 15,
+              "itemId": "zhihu:8124841875931408590",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2024年AI 编程现在可以做到什么程度?",
+                  "text": "这种发展路径不仅依赖于AI模型本身的进步，更需要整个开发生态系统的协同演进。只有做好这些基础准备，才能在未来模型能力突破时快速释放AI编程的潜力。 我最希望的时候，脑机接口和AI编码的集成，动动意念就能够完成某些功能的开发，让人人都是开发者",
+                  "author": "知乎用户",
+                  "votes": 15,
+                  "date": "2024-12-18",
+                  "url": "https://zhuanlan.zhihu.com/p/13363035731?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:8124841875931408590",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "另有 2 条讨论归入效率变化，占 13%，主要涉及开发和效率；样本不多，只能作为方向参考。"
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "Build",
+          "why": "本年在 3 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:4196874468688717993",
+            "zhihu:5483635541447126654",
+            "zhihu:-7254164194737347527"
+          ]
+        },
+        {
+          "term": "PC",
+          "why": "本年在 3 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:5483635541447126654",
+            "zhihu:-7254164194737347527",
+            "zhihu:-1837545384622354906"
+          ]
+        }
+      ],
+      "fadedTerms": [
+        {
+          "term": "ChatGPT",
+          "why": "上一年有 5 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:3070307099898240362",
+            "zhihu:-726575298631522113",
+            "zhihu:-5411891312798548105",
+            "zhihu:-4372920902017955013",
+            "zhihu:4533334115527346769"
+          ]
+        },
+        {
+          "term": "GPT",
+          "why": "上一年有 4 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:3070307099898240362",
+            "zhihu:-8384721481185807220",
+            "zhihu:-5411891312798548105",
+            "zhihu:-4372920902017955013"
+          ]
+        }
+      ],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "new_variable",
+        "headline": "「Build」进入讨论视野",
+        "explanation": "2024 年，13 条讨论归入「工具实践」，占本层样本 87%，主要涉及「copilot」、「工具」、「代码」。新词「Build」、「PC」进入讨论，而「ChatGPT」、「GPT」等说法退场。",
+        "tension": null,
+        "watch": "观察「Build」是否在后续年份持续出现",
+        "evidenceIds": [
+          "zhihu:7137250165077894860",
+          "zhihu:4196874468688717993",
+          "zhihu:4384446022175711769",
+          "zhihu:5133568808346585080",
+          "zhihu:2469444138244758742",
+          "zhihu:5483635541447126654",
+          "zhihu:-8626795772694623602",
+          "zhihu:636107666777595001",
+          "zhihu:8702369976801301327",
+          "zhihu:-9203183883033897636",
+          "zhihu:-7254164194737347527",
+          "zhihu:3659710760710278541"
+        ],
+        "confidence": "medium"
+      },
+      "questions": [
+        {
+          "title": "别被\"5分钟写个App\"误导:Cursor深度实践",
+          "url": "https://zhuanlan.zhihu.com/p/11761260687?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 369,
+          "itemId": "zhihu:7137250165077894860",
+          "contentType": "Article"
+        },
+        {
+          "title": "微软 Build 2024 开发者大会宣布 Team Copilot 年内推出预览版,将带来哪些影响?",
+          "url": "https://www.zhihu.com/question/656780039/answer/3505980471?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 27,
+          "itemId": "zhihu:4196874468688717993",
+          "contentType": "Answer"
+        },
+        {
+          "title": "盘点 6 款 2024 热门 AI 代码编辑器,值得收藏!",
+          "url": "https://zhuanlan.zhihu.com/p/10072219525?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 17,
+          "itemId": "zhihu:-8626795772694623602",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "别被\"5分钟写个App\"误导:Cursor深度实践",
+          "text": "・Cursor 作为一个虚拟的编程伙伴，也跟人类一样需要能理解我们写的代码，才能更好地给出建议。所以在 AI 时代，编写清晰易读代码的重要性进一步提高了。 ・足够清晰的代码组织会让我们在使用@指令时更容易找到合适的 context，这在深入",
+          "author": "字节",
+          "votes": 369,
+          "date": "2024-12-10",
+          "url": "https://zhuanlan.zhihu.com/p/11761260687?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:7137250165077894860",
+          "contentType": "Article"
+        },
+        {
+          "title": "微软 Build 2024 开发者大会宣布 Team Copilot 年内推出预览版,将带来哪些影响?",
+          "text": "而且还提供了非常清晰的代码变动可视化界面，让你自始至终都对项目有满满的掌控感。 截止目前，GitHub Copilot仍处于内测阶段，之后将在GitHub插件市场中发布。 不仅如此，对开发者来说，更酷的是——你可以定制自己的Copilot插",
+          "author": "新智元",
+          "votes": 27,
+          "date": "2024-05-22",
+          "url": "https://www.zhihu.com/question/656780039/answer/3505980471?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:4196874468688717993",
+          "contentType": "Answer"
+        },
+        {
+          "title": "盘点 6 款 2024 热门 AI 代码编辑器,值得收藏!",
+          "text": "官方网址： cursor.com/ 是否梯子：否 Cursor 是一款基于 VS Code 的轻量级代码编辑器，其最大的特点是集成了先进的AI技术，能够提供智能代码补全和删除功能。通过深度学习算法，Cursor能够理解开发者的编码习惯和项目",
+          "author": "Chris",
+          "votes": 17,
+          "date": "2024-12-01",
+          "url": "https://zhuanlan.zhihu.com/p/10072219525?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-8626795772694623602",
+          "contentType": "Article"
+        },
+        {
+          "title": "微软全球资深副总裁张祺:揭秘Copilot智能副驾全家桶,一个人就能用AI创业",
+          "text": "还有一条，我认为是更重要的线，是追随某一项技术的开发者数量的增长曲线——长期以来，在GitHub上达成上万星标的成就往往以“年”为单位。但这一次，追随LLM和AIGC平台的开发者数量增长也是近乎于一条垂直曲线。这些都意味着，AI大航海时代，",
+          "author": "智东西",
+          "votes": 16,
+          "date": "2024-04-28",
+          "url": "https://zhuanlan.zhihu.com/p/694928999?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:4150112018155200480",
+          "contentType": "Article"
+        },
+        {
+          "title": "2024年AI 编程现在可以做到什么程度?",
+          "text": "这种发展路径不仅依赖于AI模型本身的进步，更需要整个开发生态系统的协同演进。只有做好这些基础准备，才能在未来模型能力突破时快速释放AI编程的潜力。 我最希望的时候，脑机接口和AI编码的集成，动动意念就能够完成某些功能的开发，让人人都是开发者",
+          "author": "知乎用户",
+          "votes": 15,
+          "date": "2024-12-18",
+          "url": "https://zhuanlan.zhihu.com/p/13363035731?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:8124841875931408590",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "2024 年讨论仍然以工具实践为主，占 87%，copilot、工具和代码是常见说法。新出现的 Build、PC 值得留意，ChatGPT、GPT 等说法则退场了。"
+    },
+    {
+      "year": 2025,
+      "sampleCount": 37,
+      "themes": [
+        {
+          "label": "工具实践",
+          "share": 1.0,
+          "summary": "2025 年，37 条讨论归入「工具实践」，占本层样本 100%，主要涉及「copilot」、「编程」、「cursor」。",
+          "itemIds": [
+            "zhihu:1250223158674459183",
+            "zhihu:-6824629218752093845",
+            "zhihu:7925165904277185790",
+            "zhihu:-1770717106184183845",
+            "zhihu:4925130559801094926",
+            "zhihu:-6045409574251058811",
+            "zhihu:4920978824343043299",
+            "zhihu:6508606288295423028",
+            "zhihu:3260826534439857922",
+            "zhihu:-302892508026143838",
+            "zhihu:-5964769110335177575",
+            "zhihu:-2989573514008133517",
+            "zhihu:5988509860927135009",
+            "zhihu:4473164402224403649",
+            "zhihu:-2690556006604576645",
+            "zhihu:-3259205263840807458",
+            "zhihu:-2643589021483073659",
+            "zhihu:-5086658385038795141",
+            "zhihu:-3680454872155085328",
+            "zhihu:12476558533234185",
+            "zhihu:-3772967114911907652",
+            "zhihu:-2912707200882029357",
+            "zhihu:5421546734901113075",
+            "zhihu:-2210979916888851184",
+            "zhihu:-6103204507854967834",
+            "zhihu:6214959312058087250",
+            "zhihu:-895506573194674190",
+            "zhihu:-3508854174310340884",
+            "zhihu:-4668577488439388975",
+            "zhihu:493861569223481289",
+            "zhihu:-4299262618542471118",
+            "zhihu:8456414330207009345",
+            "zhihu:-1134942717057395657",
+            "zhihu:5956205405899951102",
+            "zhihu:-27592870221893928",
+            "zhihu:3581572644405744199",
+            "zhihu:6355664532699385872"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "Claude Code + Cursor + OpenSpec:2025 年最强 AI 编程铁三角完整实战指南(已帮你省掉 90% 踩坑时间)",
+              "url": "https://zhuanlan.zhihu.com/p/1978793644497580719?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 367,
+              "itemId": "zhihu:1250223158674459183",
+              "contentType": "Article"
+            },
+            {
+              "title": "哪个ai写代码最强?",
+              "url": "https://www.zhihu.com/question/14694918319/answer/1890534395900851501?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 117,
+              "itemId": "zhihu:-6824629218752093845",
+              "contentType": "Answer"
+            },
+            {
+              "title": "“聊天式编程”让代码听你的话:Cursor打造极致心流体验",
+              "url": "https://zhuanlan.zhihu.com/p/1888953823621519355?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 115,
+              "itemId": "zhihu:7925165904277185790",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "Claude Code + Cursor + OpenSpec:2025 年最强 AI 编程铁三角完整实战指南(已帮你省掉 90% 踩坑时间)",
+              "text": "作者：一个靠这套组合月接 6 个外包的全栈游民 阅读时长：12 分钟 点赞过 5000 我就开源我的完整 openspec/ 模板仓库 前言：为什么 2025 年你必须学会这套组合？ 2024 年底我还在单用 Cursor，经常被 Clau",
+              "author": "Michael",
+              "votes": 367,
+              "date": "2025-12-01",
+              "url": "https://zhuanlan.zhihu.com/p/1978793644497580719?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:1250223158674459183",
+              "contentType": "Article"
+            },
+            {
+              "title": "哪个ai写代码最强?",
+              "text": "Github Copilot（后面简称“GC”）作为一款开创性的AI编码助手，早在2021年6月，就由世界上最大的同性交友网站GitHub发布。其核心设计理念是作为“程序员的AI副驾“，基于正在编写的代码上下文和任何附带注释，提供实时代码建",
+              "author": "吕阿华",
+              "votes": 117,
+              "date": "2025-04-01",
+              "url": "https://www.zhihu.com/question/14694918319/answer/1890534395900851501?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-6824629218752093845",
+              "contentType": "Answer"
+            },
+            {
+              "title": "“聊天式编程”让代码听你的话:Cursor打造极致心流体验",
+              "text": "作者：blithe 最近半年深度体验了Cursor，享受到了很多乐趣，这篇文章将分享对于Cursor的一些实践与思考。 “聊天式”编程已经到来 在2023年1月，四位麻省理工学院（MIT）本科生创立的AI编程工具Cursor横空出世，以“重",
+              "author": "腾讯技术工程",
+              "votes": 115,
+              "date": "2025-03-28",
+              "url": "https://zhuanlan.zhihu.com/p/1888953823621519355?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:7925165904277185790",
+              "contentType": "Article"
+            },
+            {
+              "title": "让代码听你的话:Cursor助你打造极致心流体验",
+              "text": "以下内容来自腾讯工程师 blithe 导语：最近半年深度体验了Cursor，享受到了很多乐趣，这篇文章将分享对于Cursor的一些实践与思考。 “聊天式”编程已经到来 在2023年1月，四位麻省理工学院（MIT）本科生创立的AI编程工具Cu",
+              "author": "鹅厂架构师",
+              "votes": 112,
+              "date": "2025-04-08",
+              "url": "https://zhuanlan.zhihu.com/p/1892607798283588788?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1770717106184183845",
+              "contentType": "Article"
+            },
+            {
+              "title": "万字长文--全网独家首次解密cursor核心原理:如何手把手打造AI Native IDE",
+              "text": "Cursor在短短一年内负载增长了100倍，数据层每秒处理超过100万次查询，每天提供数十亿次代码补全。与联合创始人Sualeh Asif深入探讨其构建方式。 AI 编程应用 Cursor 是一个非常典型的现象级产品。2023 年 3 月刚",
+              "author": "小橘子",
+              "votes": 92,
+              "date": "2025-06-11",
+              "url": "https://zhuanlan.zhihu.com/p/1916114024749336273?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:4925130559801094926",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "Claude Code + Cursor + OpenSpec:2025 年最强 AI 编程铁三角完整实战指南(已帮你省掉 90% 踩坑时间)",
+              "url": "https://zhuanlan.zhihu.com/p/1978793644497580719?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 367,
+              "itemId": "zhihu:1250223158674459183",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "Claude Code + Cursor + OpenSpec:2025 年最强 AI 编程铁三角完整实战指南(已帮你省掉 90% 踩坑时间)",
+                  "text": "作者：一个靠这套组合月接 6 个外包的全栈游民 阅读时长：12 分钟 点赞过 5000 我就开源我的完整 openspec/ 模板仓库 前言：为什么 2025 年你必须学会这套组合？ 2024 年底我还在单用 Cursor，经常被 Clau",
+                  "author": "Michael",
+                  "votes": 367,
+                  "date": "2025-12-01",
+                  "url": "https://zhuanlan.zhihu.com/p/1978793644497580719?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:1250223158674459183",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "哪个ai写代码最强?",
+              "url": "https://www.zhihu.com/question/14694918319/answer/1890534395900851501?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 117,
+              "itemId": "zhihu:-6824629218752093845",
+              "contentType": "Answer",
+              "quotes": [
+                {
+                  "title": "哪个ai写代码最强?",
+                  "text": "Github Copilot（后面简称“GC”）作为一款开创性的AI编码助手，早在2021年6月，就由世界上最大的同性交友网站GitHub发布。其核心设计理念是作为“程序员的AI副驾“，基于正在编写的代码上下文和任何附带注释，提供实时代码建",
+                  "author": "吕阿华",
+                  "votes": 117,
+                  "date": "2025-04-01",
+                  "url": "https://www.zhihu.com/question/14694918319/answer/1890534395900851501?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-6824629218752093845",
+                  "contentType": "Answer"
+                }
+              ]
+            },
+            {
+              "title": "“聊天式编程”让代码听你的话:Cursor打造极致心流体验",
+              "url": "https://zhuanlan.zhihu.com/p/1888953823621519355?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 115,
+              "itemId": "zhihu:7925165904277185790",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "“聊天式编程”让代码听你的话:Cursor打造极致心流体验",
+                  "text": "作者：blithe 最近半年深度体验了Cursor，享受到了很多乐趣，这篇文章将分享对于Cursor的一些实践与思考。 “聊天式”编程已经到来 在2023年1月，四位麻省理工学院（MIT）本科生创立的AI编程工具Cursor横空出世，以“重",
+                  "author": "腾讯技术工程",
+                  "votes": 115,
+                  "date": "2025-03-28",
+                  "url": "https://zhuanlan.zhihu.com/p/1888953823621519355?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:7925165904277185790",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "让代码听你的话:Cursor助你打造极致心流体验",
+              "url": "https://zhuanlan.zhihu.com/p/1892607798283588788?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 112,
+              "itemId": "zhihu:-1770717106184183845",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "让代码听你的话:Cursor助你打造极致心流体验",
+                  "text": "以下内容来自腾讯工程师 blithe 导语：最近半年深度体验了Cursor，享受到了很多乐趣，这篇文章将分享对于Cursor的一些实践与思考。 “聊天式”编程已经到来 在2023年1月，四位麻省理工学院（MIT）本科生创立的AI编程工具Cu",
+                  "author": "鹅厂架构师",
+                  "votes": 112,
+                  "date": "2025-04-08",
+                  "url": "https://zhuanlan.zhihu.com/p/1892607798283588788?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1770717106184183845",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "万字长文--全网独家首次解密cursor核心原理:如何手把手打造AI Native IDE",
+              "url": "https://zhuanlan.zhihu.com/p/1916114024749336273?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 92,
+              "itemId": "zhihu:4925130559801094926",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "万字长文--全网独家首次解密cursor核心原理:如何手把手打造AI Native IDE",
+                  "text": "Cursor在短短一年内负载增长了100倍，数据层每秒处理超过100万次查询，每天提供数十亿次代码补全。与联合创始人Sualeh Asif深入探讨其构建方式。 AI 编程应用 Cursor 是一个非常典型的现象级产品。2023 年 3 月刚",
+                  "author": "小橘子",
+                  "votes": 92,
+                  "date": "2025-06-11",
+                  "url": "https://zhuanlan.zhihu.com/p/1916114024749336273?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:4925130559801094926",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "37 条讨论都在工具实践里，copilot、编程和 cursor 被频繁提到；IDE、Coding 是新出现的说法，后续是否延续值得观察。"
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "IDE",
+          "why": "本年在 8 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:4925130559801094926",
+            "zhihu:-302892508026143838",
+            "zhihu:5988509860927135009",
+            "zhihu:4473164402224403649",
+            "zhihu:-3680454872155085328",
+            "zhihu:-3772967114911907652",
+            "zhihu:-6103204507854967834",
+            "zhihu:-4668577488439388975"
+          ]
+        },
+        {
+          "term": "Coding",
+          "why": "本年在 5 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:4473164402224403649",
+            "zhihu:-2690556006604576645",
+            "zhihu:-5086658385038795141",
+            "zhihu:5421546734901113075",
+            "zhihu:6214959312058087250"
+          ]
+        }
+      ],
+      "fadedTerms": [
+        {
+          "term": "PC",
+          "why": "上一年有 3 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:5483635541447126654",
+            "zhihu:-7254164194737347527",
+            "zhihu:-1837545384622354906"
+          ]
+        },
+        {
+          "term": "Copilot+PC",
+          "why": "上一年有 2 条讨论提及，本年未再形成同类命中。",
+          "itemIds": [
+            "zhihu:5483635541447126654",
+            "zhihu:-7254164194737347527"
+          ]
+        }
+      ],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "new_variable",
+        "headline": "「IDE」进入讨论视野",
+        "explanation": "2025 年，37 条讨论归入「工具实践」，占本层样本 100%，主要涉及「copilot」、「编程」、「cursor」。新词「IDE」、「Coding」进入讨论，而「PC」、「Copilot+PC」等说法退场。",
+        "tension": null,
+        "watch": "观察「IDE」是否在后续年份持续出现",
+        "evidenceIds": [
+          "zhihu:1250223158674459183",
+          "zhihu:-6824629218752093845",
+          "zhihu:7925165904277185790",
+          "zhihu:-1770717106184183845",
+          "zhihu:4925130559801094926",
+          "zhihu:-6045409574251058811",
+          "zhihu:4920978824343043299",
+          "zhihu:6508606288295423028",
+          "zhihu:3260826534439857922",
+          "zhihu:-302892508026143838",
+          "zhihu:-5964769110335177575",
+          "zhihu:-2989573514008133517"
+        ],
+        "confidence": "high"
+      },
+      "questions": [
+        {
+          "title": "Claude Code + Cursor + OpenSpec:2025 年最强 AI 编程铁三角完整实战指南(已帮你省掉 90% 踩坑时间)",
+          "url": "https://zhuanlan.zhihu.com/p/1978793644497580719?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 367,
+          "itemId": "zhihu:1250223158674459183",
+          "contentType": "Article"
+        },
+        {
+          "title": "哪个ai写代码最强?",
+          "url": "https://www.zhihu.com/question/14694918319/answer/1890534395900851501?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 117,
+          "itemId": "zhihu:-6824629218752093845",
+          "contentType": "Answer"
+        },
+        {
+          "title": "“聊天式编程”让代码听你的话:Cursor打造极致心流体验",
+          "url": "https://zhuanlan.zhihu.com/p/1888953823621519355?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 115,
+          "itemId": "zhihu:7925165904277185790",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "Claude Code + Cursor + OpenSpec:2025 年最强 AI 编程铁三角完整实战指南(已帮你省掉 90% 踩坑时间)",
+          "text": "作者：一个靠这套组合月接 6 个外包的全栈游民 阅读时长：12 分钟 点赞过 5000 我就开源我的完整 openspec/ 模板仓库 前言：为什么 2025 年你必须学会这套组合？ 2024 年底我还在单用 Cursor，经常被 Clau",
+          "author": "Michael",
+          "votes": 367,
+          "date": "2025-12-01",
+          "url": "https://zhuanlan.zhihu.com/p/1978793644497580719?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:1250223158674459183",
+          "contentType": "Article"
+        },
+        {
+          "title": "哪个ai写代码最强?",
+          "text": "Github Copilot（后面简称“GC”）作为一款开创性的AI编码助手，早在2021年6月，就由世界上最大的同性交友网站GitHub发布。其核心设计理念是作为“程序员的AI副驾“，基于正在编写的代码上下文和任何附带注释，提供实时代码建",
+          "author": "吕阿华",
+          "votes": 117,
+          "date": "2025-04-01",
+          "url": "https://www.zhihu.com/question/14694918319/answer/1890534395900851501?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-6824629218752093845",
+          "contentType": "Answer"
+        },
+        {
+          "title": "“聊天式编程”让代码听你的话:Cursor打造极致心流体验",
+          "text": "作者：blithe 最近半年深度体验了Cursor，享受到了很多乐趣，这篇文章将分享对于Cursor的一些实践与思考。 “聊天式”编程已经到来 在2023年1月，四位麻省理工学院（MIT）本科生创立的AI编程工具Cursor横空出世，以“重",
+          "author": "腾讯技术工程",
+          "votes": 115,
+          "date": "2025-03-28",
+          "url": "https://zhuanlan.zhihu.com/p/1888953823621519355?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:7925165904277185790",
+          "contentType": "Article"
+        },
+        {
+          "title": "让代码听你的话:Cursor助你打造极致心流体验",
+          "text": "以下内容来自腾讯工程师 blithe 导语：最近半年深度体验了Cursor，享受到了很多乐趣，这篇文章将分享对于Cursor的一些实践与思考。 “聊天式”编程已经到来 在2023年1月，四位麻省理工学院（MIT）本科生创立的AI编程工具Cu",
+          "author": "鹅厂架构师",
+          "votes": 112,
+          "date": "2025-04-08",
+          "url": "https://zhuanlan.zhihu.com/p/1892607798283588788?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-1770717106184183845",
+          "contentType": "Article"
+        },
+        {
+          "title": "万字长文--全网独家首次解密cursor核心原理:如何手把手打造AI Native IDE",
+          "text": "Cursor在短短一年内负载增长了100倍，数据层每秒处理超过100万次查询，每天提供数十亿次代码补全。与联合创始人Sualeh Asif深入探讨其构建方式。 AI 编程应用 Cursor 是一个非常典型的现象级产品。2023 年 3 月刚",
+          "author": "小橘子",
+          "votes": 92,
+          "date": "2025-06-11",
+          "url": "https://zhuanlan.zhihu.com/p/1916114024749336273?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:4925130559801094926",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "2025 年 37 条讨论全部归入工具实践，copilot、编程和 cursor 是主要话题。IDE、Coding 进入讨论，PC、Copilot+PC 等说法退场。"
+    },
+    {
+      "year": 2026,
+      "sampleCount": 56,
+      "themes": [
+        {
+          "label": "工具实践",
+          "share": 1.0,
+          "summary": "2026 年，56 条讨论归入「工具实践」，占本层样本 100%，主要涉及「cursor」、「编程」、「代码」。",
+          "itemIds": [
+            "zhihu:5163181528462285363",
+            "zhihu:-1030183190767740188",
+            "zhihu:8219180307805928149",
+            "zhihu:7603364676590445872",
+            "zhihu:-8244202688352976264",
+            "zhihu:-4034960488450849809",
+            "zhihu:5629879665701455095",
+            "zhihu:-7591899364140423708",
+            "zhihu:-3884017736061131125",
+            "zhihu:-8254295314236309853",
+            "zhihu:4016928912347990175",
+            "zhihu:4650995802803635034",
+            "zhihu:6665789442068285837",
+            "zhihu:6474514855270327769",
+            "zhihu:5094569918987995644",
+            "zhihu:-2279808096857431835",
+            "zhihu:8061723854418456075",
+            "zhihu:1684192984705597604",
+            "zhihu:-1234975146679691242",
+            "zhihu:-521859579280427118",
+            "zhihu:-8328711730685167062",
+            "zhihu:-211421712707710111",
+            "zhihu:6286057774797207551",
+            "zhihu:6275931646671049632",
+            "zhihu:4270947382415385617",
+            "zhihu:432953761810870658",
+            "zhihu:-8083160466845840640",
+            "zhihu:-2766337597415784370",
+            "zhihu:-2175053085487590017",
+            "zhihu:2700091468874617685",
+            "zhihu:2993798690377468517",
+            "zhihu:-5842063115155762188",
+            "zhihu:5904922051074368525",
+            "zhihu:-4140453661414065685",
+            "zhihu:-757071887558022180",
+            "zhihu:2640817807651617917",
+            "zhihu:-7141403383078752863",
+            "zhihu:-7317200144126797937",
+            "zhihu:-6916743699169522591",
+            "zhihu:-5673193181370896111",
+            "zhihu:8051706349547133611",
+            "zhihu:2210371389661535514",
+            "zhihu:7444280848260189421",
+            "zhihu:8335736178919356247",
+            "zhihu:1829570832208311576",
+            "zhihu:-7844635603365825213",
+            "zhihu:821623070178181274",
+            "zhihu:350213771042731661",
+            "zhihu:1331617085351672599",
+            "zhihu:2455621347472600470",
+            "zhihu:-2513541900254456797",
+            "zhihu:5848052548073980198",
+            "zhihu:7949406981459660277",
+            "zhihu:-3195868501200506361",
+            "zhihu:-5478052855276855597",
+            "zhihu:3628039251326376659"
+          ],
+          "color": "#2F6F6B",
+          "questions": [
+            {
+              "title": "「从夯到拉」2026年AI编程工具全景测评",
+              "url": "https://zhuanlan.zhihu.com/p/1999804779141030200?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 245,
+              "itemId": "zhihu:8219180307805928149",
+              "contentType": "Article"
+            },
+            {
+              "title": "Spec Coding 已死:AI 编程的未来猜想",
+              "url": "https://zhuanlan.zhihu.com/p/1991848106191500174?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 151,
+              "itemId": "zhihu:5163181528462285363",
+              "contentType": "Article"
+            },
+            {
+              "title": "从 Vibe Coding 到 Spec Coding 再到 Harness Engineer:AI 编程的三次范式跃迁",
+              "url": "https://zhuanlan.zhihu.com/p/2018446123845599997?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 121,
+              "itemId": "zhihu:-1030183190767740188",
+              "contentType": "Article"
+            }
+          ],
+          "quotes": [
+            {
+              "title": "「从夯到拉」2026年AI编程工具全景测评",
+              "text": "个人认为 Github Copilot 的核心优势 是 生态整合，包括： ・上下文感知能力增强：可以深度绑定 GitHub 仓库上下文（比如在用户授权下可以读取当前仓库的 issues、PRs、Discussions、Wiki等元数据），从",
+              "author": "VoidOc",
+              "votes": 245,
+              "date": "2026-01-28",
+              "url": "https://zhuanlan.zhihu.com/p/1999804779141030200?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:8219180307805928149",
+              "contentType": "Article"
+            },
+            {
+              "title": "Spec Coding 已死:AI 编程的未来猜想",
+              "text": "3. 拟人代理派：BMAD-METHOD BMAD 的思路是组建团队。它试图在机器世界复刻人类的敏捷开发团队，引入了 AI 产品经理、AI 架构师、AI 测试员等近 20 种角色。 优势是“上下文分治”。通过角色分工，不同的 Agent 关",
+              "author": "李自在AI",
+              "votes": 151,
+              "date": "2026-01-06",
+              "url": "https://zhuanlan.zhihu.com/p/1991848106191500174?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:5163181528462285363",
+              "contentType": "Article"
+            },
+            {
+              "title": "从 Vibe Coding 到 Spec Coding 再到 Harness Engineer:AI 编程的三次范式跃迁",
+              "text": "从 Vibe Coding 到 Spec Coding 再到 Harness Engineer：AI 编程的三次范式跃迁 2024 年，Vibe Coding 让人人都能「用嘴写代码」；2025 年，Spec Coding 让 AI 编出的",
+              "author": "知乎用户",
+              "votes": 121,
+              "date": "2026-03-20",
+              "url": "https://zhuanlan.zhihu.com/p/2018446123845599997?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-1030183190767740188",
+              "contentType": "Article"
+            },
+            {
+              "title": "Cursor 2026 最佳实践指南",
+              "text": "AI 只是一个辅助工具。开发者最终需要对代码的正确性、安全性和可维护性负责。永远不要盲目信任 AI 的输出，保持代码审查的习惯。 Ⅱ. 规划与执行策略 规划先行 准则：在让 Agent 编写生产代码之前，先使用 Cursor 原生的 Pla",
+              "author": "xuelangping",
+              "votes": 86,
+              "date": "2026-01-20",
+              "url": "https://zhuanlan.zhihu.com/p/1997062193464762772?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:7603364676590445872",
+              "contentType": "Article"
+            },
+            {
+              "title": "2026 年,AI 编程 Agent 的真正分水岭——Harness 详解",
+              "text": "2026 年，AI 编程 Agent 的真正分水岭，到底在哪里？ 一个反直觉的结论 这几个月你应该也发现了，各家模型隔三差五就刷一波榜 GPT-5.4 来了，Opus 4.6 来了，Gemini 3.1 来了，Grok 4 也来了 大家讨论",
+              "author": "Ai学习的老章",
+              "votes": 83,
+              "date": "2026-04-10",
+              "url": "https://zhuanlan.zhihu.com/p/2025881289593557837?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "itemId": "zhihu:-8244202688352976264",
+              "contentType": "Article"
+            }
+          ],
+          "questionGroups": [
+            {
+              "title": "「从夯到拉」2026年AI编程工具全景测评",
+              "url": "https://zhuanlan.zhihu.com/p/1999804779141030200?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 245,
+              "itemId": "zhihu:8219180307805928149",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "「从夯到拉」2026年AI编程工具全景测评",
+                  "text": "个人认为 Github Copilot 的核心优势 是 生态整合，包括： ・上下文感知能力增强：可以深度绑定 GitHub 仓库上下文（比如在用户授权下可以读取当前仓库的 issues、PRs、Discussions、Wiki等元数据），从",
+                  "author": "VoidOc",
+                  "votes": 245,
+                  "date": "2026-01-28",
+                  "url": "https://zhuanlan.zhihu.com/p/1999804779141030200?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:8219180307805928149",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "Spec Coding 已死:AI 编程的未来猜想",
+              "url": "https://zhuanlan.zhihu.com/p/1991848106191500174?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 151,
+              "itemId": "zhihu:5163181528462285363",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "Spec Coding 已死:AI 编程的未来猜想",
+                  "text": "3. 拟人代理派：BMAD-METHOD BMAD 的思路是组建团队。它试图在机器世界复刻人类的敏捷开发团队，引入了 AI 产品经理、AI 架构师、AI 测试员等近 20 种角色。 优势是“上下文分治”。通过角色分工，不同的 Agent 关",
+                  "author": "李自在AI",
+                  "votes": 151,
+                  "date": "2026-01-06",
+                  "url": "https://zhuanlan.zhihu.com/p/1991848106191500174?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:5163181528462285363",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "从 Vibe Coding 到 Spec Coding 再到 Harness Engineer:AI 编程的三次范式跃迁",
+              "url": "https://zhuanlan.zhihu.com/p/2018446123845599997?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 121,
+              "itemId": "zhihu:-1030183190767740188",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "从 Vibe Coding 到 Spec Coding 再到 Harness Engineer:AI 编程的三次范式跃迁",
+                  "text": "从 Vibe Coding 到 Spec Coding 再到 Harness Engineer：AI 编程的三次范式跃迁 2024 年，Vibe Coding 让人人都能「用嘴写代码」；2025 年，Spec Coding 让 AI 编出的",
+                  "author": "知乎用户",
+                  "votes": 121,
+                  "date": "2026-03-20",
+                  "url": "https://zhuanlan.zhihu.com/p/2018446123845599997?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-1030183190767740188",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "Cursor 2026 最佳实践指南",
+              "url": "https://zhuanlan.zhihu.com/p/1997062193464762772?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 86,
+              "itemId": "zhihu:7603364676590445872",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "Cursor 2026 最佳实践指南",
+                  "text": "AI 只是一个辅助工具。开发者最终需要对代码的正确性、安全性和可维护性负责。永远不要盲目信任 AI 的输出，保持代码审查的习惯。 Ⅱ. 规划与执行策略 规划先行 准则：在让 Agent 编写生产代码之前，先使用 Cursor 原生的 Pla",
+                  "author": "xuelangping",
+                  "votes": 86,
+                  "date": "2026-01-20",
+                  "url": "https://zhuanlan.zhihu.com/p/1997062193464762772?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:7603364676590445872",
+                  "contentType": "Article"
+                }
+              ]
+            },
+            {
+              "title": "2026 年,AI 编程 Agent 的真正分水岭——Harness 详解",
+              "url": "https://zhuanlan.zhihu.com/p/2025881289593557837?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "votes": 83,
+              "itemId": "zhihu:-8244202688352976264",
+              "contentType": "Article",
+              "quotes": [
+                {
+                  "title": "2026 年,AI 编程 Agent 的真正分水岭——Harness 详解",
+                  "text": "2026 年，AI 编程 Agent 的真正分水岭，到底在哪里？ 一个反直觉的结论 这几个月你应该也发现了，各家模型隔三差五就刷一波榜 GPT-5.4 来了，Opus 4.6 来了，Gemini 3.1 来了，Grok 4 也来了 大家讨论",
+                  "author": "Ai学习的老章",
+                  "votes": 83,
+                  "date": "2026-04-10",
+                  "url": "https://zhuanlan.zhihu.com/p/2025881289593557837?utm_medium=openapi_platform&utm_source=b38f6831b176",
+                  "itemId": "zhihu:-8244202688352976264",
+                  "contentType": "Article"
+                }
+              ]
+            }
+          ],
+          "voiceSummary": "56 条讨论都集中在工具实践，cursor、编程和代码是常见说法；SpaceX、token 新出现，是否持续还需观察。"
+        }
+      ],
+      "newTerms": [
+        {
+          "term": "SpaceX",
+          "why": "本年在 12 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:-3884017736061131125",
+            "zhihu:4650995802803635034",
+            "zhihu:-1234975146679691242",
+            "zhihu:-521859579280427118",
+            "zhihu:-211421712707710111",
+            "zhihu:-2175053085487590017",
+            "zhihu:-7317200144126797937",
+            "zhihu:8051706349547133611"
+          ]
+        },
+        {
+          "term": "token",
+          "why": "本年在 5 条讨论中出现，上一年未形成同类命中。",
+          "itemIds": [
+            "zhihu:8061723854418456075",
+            "zhihu:-8328711730685167062",
+            "zhihu:6275931646671049632",
+            "zhihu:5904922051074368525",
+            "zhihu:1331617085351672599"
+          ]
+        }
+      ],
+      "fadedTerms": [],
+      "turningPoint": null,
+      "insight": {
+        "changeType": "new_variable",
+        "headline": "「SpaceX」进入讨论视野",
+        "explanation": "2026 年，56 条讨论归入「工具实践」，占本层样本 100%，主要涉及「cursor」、「编程」、「代码」。新词「SpaceX」、「token」进入讨论。",
+        "tension": null,
+        "watch": "观察「SpaceX」是否在后续年份持续出现",
+        "evidenceIds": [
+          "zhihu:5163181528462285363",
+          "zhihu:-1030183190767740188",
+          "zhihu:8219180307805928149",
+          "zhihu:7603364676590445872",
+          "zhihu:-8244202688352976264",
+          "zhihu:-4034960488450849809",
+          "zhihu:5629879665701455095",
+          "zhihu:-7591899364140423708",
+          "zhihu:-3884017736061131125",
+          "zhihu:-8254295314236309853",
+          "zhihu:4016928912347990175",
+          "zhihu:4650995802803635034"
+        ],
+        "confidence": "high"
+      },
+      "questions": [
+        {
+          "title": "「从夯到拉」2026年AI编程工具全景测评",
+          "url": "https://zhuanlan.zhihu.com/p/1999804779141030200?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 245,
+          "itemId": "zhihu:8219180307805928149",
+          "contentType": "Article"
+        },
+        {
+          "title": "Spec Coding 已死:AI 编程的未来猜想",
+          "url": "https://zhuanlan.zhihu.com/p/1991848106191500174?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 151,
+          "itemId": "zhihu:5163181528462285363",
+          "contentType": "Article"
+        },
+        {
+          "title": "从 Vibe Coding 到 Spec Coding 再到 Harness Engineer:AI 编程的三次范式跃迁",
+          "url": "https://zhuanlan.zhihu.com/p/2018446123845599997?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 121,
+          "itemId": "zhihu:-1030183190767740188",
+          "contentType": "Article"
+        }
+      ],
+      "quotes": [
+        {
+          "title": "「从夯到拉」2026年AI编程工具全景测评",
+          "text": "个人认为 Github Copilot 的核心优势 是 生态整合，包括： ・上下文感知能力增强：可以深度绑定 GitHub 仓库上下文（比如在用户授权下可以读取当前仓库的 issues、PRs、Discussions、Wiki等元数据），从",
+          "author": "VoidOc",
+          "votes": 245,
+          "date": "2026-01-28",
+          "url": "https://zhuanlan.zhihu.com/p/1999804779141030200?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:8219180307805928149",
+          "contentType": "Article"
+        },
+        {
+          "title": "Spec Coding 已死:AI 编程的未来猜想",
+          "text": "3. 拟人代理派：BMAD-METHOD BMAD 的思路是组建团队。它试图在机器世界复刻人类的敏捷开发团队，引入了 AI 产品经理、AI 架构师、AI 测试员等近 20 种角色。 优势是“上下文分治”。通过角色分工，不同的 Agent 关",
+          "author": "李自在AI",
+          "votes": 151,
+          "date": "2026-01-06",
+          "url": "https://zhuanlan.zhihu.com/p/1991848106191500174?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:5163181528462285363",
+          "contentType": "Article"
+        },
+        {
+          "title": "从 Vibe Coding 到 Spec Coding 再到 Harness Engineer:AI 编程的三次范式跃迁",
+          "text": "从 Vibe Coding 到 Spec Coding 再到 Harness Engineer：AI 编程的三次范式跃迁 2024 年，Vibe Coding 让人人都能「用嘴写代码」；2025 年，Spec Coding 让 AI 编出的",
+          "author": "知乎用户",
+          "votes": 121,
+          "date": "2026-03-20",
+          "url": "https://zhuanlan.zhihu.com/p/2018446123845599997?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-1030183190767740188",
+          "contentType": "Article"
+        },
+        {
+          "title": "Cursor 2026 最佳实践指南",
+          "text": "AI 只是一个辅助工具。开发者最终需要对代码的正确性、安全性和可维护性负责。永远不要盲目信任 AI 的输出，保持代码审查的习惯。 Ⅱ. 规划与执行策略 规划先行 准则：在让 Agent 编写生产代码之前，先使用 Cursor 原生的 Pla",
+          "author": "xuelangping",
+          "votes": 86,
+          "date": "2026-01-20",
+          "url": "https://zhuanlan.zhihu.com/p/1997062193464762772?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:7603364676590445872",
+          "contentType": "Article"
+        },
+        {
+          "title": "2026 年,AI 编程 Agent 的真正分水岭——Harness 详解",
+          "text": "2026 年，AI 编程 Agent 的真正分水岭，到底在哪里？ 一个反直觉的结论 这几个月你应该也发现了，各家模型隔三差五就刷一波榜 GPT-5.4 来了，Opus 4.6 来了，Gemini 3.1 来了，Grok 4 也来了 大家讨论",
+          "author": "Ai学习的老章",
+          "votes": 83,
+          "date": "2026-04-10",
+          "url": "https://zhuanlan.zhihu.com/p/2025881289593557837?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "itemId": "zhihu:-8244202688352976264",
+          "contentType": "Article"
+        }
+      ],
+      "voiceSummary": "2026 年 56 条讨论全部归入工具实践，cursor、编程和代码是主要话题。SpaceX、token 进入讨论，样本量在这一年明显增加。"
+    }
+  ],
+  "method": {
+    "queries": 20,
+    "recalled": 200,
+    "selected": 122,
+    "note": "由后端从 data/raw 下的真实采集条目动态汇总。主题为关键词分类，新词与转折判断仅在数据满足规则时生成。"
+  },
+  "isMock": false,
+  "provenance": {
+    "source": "data/raw",
+    "analysis": "keyword",
+    "generatedAt": "2026-12-05T15:23:54.513865+00:00"
+  }
+}

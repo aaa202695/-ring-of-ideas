@@ -1,53 +1,93 @@
 # 观念年轮 · Rings of Discourse
 
-输入一个中文话题，查看知乎长期讨论形成的年轮；识别主题迁移、新词、退场词、转折点和年度变化，并以刘看山的口吻生成总结。
+> 输入一个中文话题，看见知乎十年讨论长成的年轮——新词在哪一年冒出来，旧词在哪一年消失，共识在哪一年断裂。
 
-## 技术栈
+知乎黑客松 S3 参赛作品 · 赛道 AI×知识与探索。
 
-- Next.js 15 + React 19 + TypeScript
-- Tailwind CSS
-- Three.js
-- Python 标准库 HTTP API
-- DeepSeek 云端 API（仅离线生成口吻总结）
+## 启动
 
-## 快速启动
-
-```powershell
-Copy-Item .env.example .env
-npm.cmd ci
-powershell -NoProfile -ExecutionPolicy Bypass -File .\start-fullstack.ps1
+```bash
+npm install
+cp .env.example .env.local   # 按需填写，无密钥时使用预置数据
+npm run dev                  # http://localhost:3000
 ```
 
-详细的环境变量、分别启动、验证和口吻总结再生成方式见 [RUN-FULLSTACK.md](RUN-FULLSTACK.md)。
+构建与运行：
+
+```bash
+npm run build
+npm start
+```
+
+代码检查：
+
+```bash
+npm run lint
+```
+
+## 数据采集（离线）
+
+```bash
+cp .env.example .env.local    # 填入 ZHIHU_ACCESS_SECRET
+npm run collect -- --slug=remote-work   # 只采一个话题；省略 --slug 跑全部
+```
+
+- 查询矩阵在 `data/queries.json`（话题 × 年份 × 同义变体）。
+- 原始响应缓存到 `data/cache/zhihu/`（不提交）；命中缓存不再请求。
+- 归一化结果写入 `data/raw/<slug>/<year>.json`，统计写入 `data/raw/<slug>/stats.json`。
+- 去广告 / 去重 / 相关性规则集中在 `lib/filter.ts`，可配置。
+
 
 ## 目录
 
+```
+app/          # Next.js App Router 页面与 API
+components/   # 组件（年轮、年份卡、UI）
+lib/          # 类型、数据读取、知乎 API client、LLM 客户端
+data/         # 预置话题静态 JSON、原始采集数据（cache 不提交）
+scripts/      # 离线采集 / 分析 / 策展 / 校验脚本
+public/       # 静态资源
+```
+
+## 技术栈
+
+Next.js 15（App Router）· TypeScript · Tailwind CSS · Framer Motion · 原生 SVG。无数据库、无 UI 组件库、无登录系统。
+
+## 环境变量
+
+见 `.env.example`：`ZHIHU_ACCESS_SECRET`、`LLM_BASE_URL`、`LLM_API_KEY`、`LLM_MODEL`。仅 Live 模式与离线分析脚本需要；预置话题不依赖网络。
+
+## 完整前后端启动
+
+当前版本通过 `BACKEND_API_URL` 连接同工作区的 Python API。后端启动、知乎开放平台配置、接口说明和验证命令见：
+
 ```text
-app/          Next.js 页面与后端代理
-components/   树形场景、年轮图和交互组件
-lib/          类型、数据读取、年轮与树形生成逻辑
-zhihu_api/    Python HTTP API、规则分析和 DeepSeek 批处理生成器
-tests/        Python 后端与接口测试
-data/         预设话题、原始数据和刘看山口吻缓存
-public/       静态资源和刘看山动画素材
-scripts/      数据采集与校验脚本
+..\RUN-FULLSTACK.md
 ```
 
-## 主要内容
+页面默认从 `/api/backend/catalog` 获取八个话题，点击发送时再按 slug 获取完整话题；输入库外话题则请求 `/api/backend/live`。
 
-- 年度洞察使用确定性规则生成，包含主题占比、新词、退场词、转折点、证据 ID 和置信度。
-- `data/voice-summaries.json` 缓存每个话题、年份和主题的刘看山口吻总结。
-- 口吻总结按内容哈希缓存；数据和提示词未变化时不会调用模型。
-- DeepSeek API Key 只由 Python 后端读取，不进入浏览器代码。
-- 规则总结和口吻总结都有回退路径，云端服务不可用不影响基础页面。
+## 知乎账号 OAuth
 
-## 验证
+登录入口位于首页右上角，服务端路由如下：
 
-```powershell
-python -m unittest discover -s tests -v
-npm.cmd run typecheck
-npm.cmd run lint
-npm.cmd run build
+```text
+/api/auth/zhihu/start
+/api/auth/zhihu/callback
+/api/auth/zhihu/session
+/api/auth/zhihu/logout
 ```
 
-不要在前端开发服务运行时执行 `next build`，两者共用 `.next` 目录。
+需要在部署平台配置以下服务端环境变量：
+
+```text
+ZHIHU_OAUTH_APP_ID
+ZHIHU_OAUTH_APP_KEY
+ZHIHU_ACCESS_SECRET
+ZHIHU_OAUTH_REDIRECT_URI
+```
+
+`ZHIHU_OAUTH_REDIRECT_URI` 应为部署后的公网 HTTPS 地址，例如
+`https://example.com/api/auth/zhihu/callback`，并和知乎项目后台登记值完全一致。`localhost` 只能预览页面，不能完成真实知乎登录。
+
+App Key、Access Secret 和 OAuth Token 均不会返回浏览器。当前 OAuth Token 保存在 Next.js 服务进程内存中，重启后需要重新登录；多实例部署若需要共享登录态，应改为 Redis 或数据库会话。该接口是知乎黑客松联调基线：回调可能不携带 `state`，且当前没有 refresh token、撤销授权或 PKCE。
